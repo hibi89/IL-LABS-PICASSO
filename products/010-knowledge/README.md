@@ -8,3 +8,5 @@
 - tests/ — 합성 입력, 공개 정답과 재현 방법
 - review/ — 독립 평가와 재시험 근거
 - release/ — 통과 버전, 납품 구성과 해시
+
+[현재 상태](STATUS.md) · [설치본 제작과 시험](release/BUILD.md) · [자체 심사](review/ACCEPTANCE.md)

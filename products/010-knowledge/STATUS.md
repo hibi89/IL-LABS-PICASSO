@@ -1,5 +1,2 @@
-# 010 RuleLens
-
-단일 법인 내부 규정의 승인·시점 조회·개정 비교·권한별 근거 인계와 복원. product/010의 products/010-knowledge/ 범위.
-
-[기획 인계](HANDOFF.md) · [공개 시험](tests/public/README.md) · [인수 기준](review/plan.md)
+# RuleLens 010 · R1
+2026-12-23 · 구현 8fe67ff · 시연 및 등록 초안 준비 · 출시 보류. [자체 심사와 남은 항목](review/ACCEPTANCE.md) · [재현](release/BUILD.md) · [원고](release/LISTING.md). 독립 검증과 고객 수락 미실행. 가격 미확정.
