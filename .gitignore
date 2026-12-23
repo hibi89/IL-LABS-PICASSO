@@ -1,0 +1,13 @@
+.env*
+*.pem
+*.key
+*.zip
+*.mp4
+*.exe
+*.mov
+private/
+holdout/
+node_modules/
+.venv/
+__pycache__/
+dist/
