@@ -22,8 +22,15 @@ path=Path(sys.argv[1])
 pw=setup(path)
 client=create(path).test_client()
 assert call(client,"login",name="buy",password=pw).status_code==200
+# Make the same raw file bytes available to both implementations. A Git
+# archive can be LF while a Windows checkout of the same CSV is CRLF.
+fs=files()
+for k,(name,raw) in fs.items():
+    common=(Path(sys.argv[2])/name).read_bytes()
+    assert common.replace(b"\\r\\n",b"\\n")==raw.replace(b"\\r\\n",b"\\n")
+    fs[k]=(name,common)
 for day in ["2026-11-01","2026-12-20"]:
-    assert put(client,files(),day).status_code==200
+    assert put(client,fs,day).status_code==200
 print(pw)
 """
 
@@ -32,7 +39,16 @@ def test(old):
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "test.sqlite"
         pw = subprocess.check_output(
-            [sys.executable, "-B", "-c", SEED, str(path)], cwd=old / "tests", text=True
+            [
+                sys.executable,
+                "-B",
+                "-c",
+                SEED,
+                str(path),
+                str(Path(__file__).resolve().parent / "public"),
+            ],
+            cwd=old / "tests",
+            text=True,
         ).strip()
         baseline = inspect_db(path)
         assert len(baseline) == 6
@@ -48,6 +64,9 @@ def test(old):
         assert call(f, "export", bid=1, version=empty["version"]).status_code == 400
         v = call(f, "view", bid=2).json
         assert v["comparison"]["legacy"] and v["total"]["net"] == 110801
+        from test_units import expected, from_meta, cut
+
+        assert from_meta(v["meta"]) == expected(files(), cut)
         assert call(f, "export", bid=2, version=v["version"]).status_code == 200
         assert put(b, files()).json["duplicate"]
         assert put(b, without_return()).json["id"] == 3

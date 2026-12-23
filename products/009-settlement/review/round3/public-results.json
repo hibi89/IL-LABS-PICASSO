@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-23",
+  "source": "tests/public, unit_browser_check.py, locally generated synthetic runs",
+  "baseline": "5813215deb5844dd66c14f3475ec3b1a60202976",
+  "cut": "2026-12-20",
+  "cases": {
+    "original": {
+      "csv_sha256": {
+        "orders": "61b3f0ca162172c11ea949bc5cf5ec7c331fa63fcdd6972fda6ef858e9aa33eb",
+        "receipts": "8aa911635b8e37566849f7f4926a9619eb237b0dcf7901fe637255c9c6d3100c",
+        "invoices": "48a3298ca8556e64f07b547048f155b2499a7afbcf931d5331b2fb710b3cef72"
+      },
+      "before": {
+        "net_krw": 110801,
+        "decisions": 25,
+        "receipt_cell": "E19",
+        "value": 584,
+        "xlsx_sha256_this_run": "9eba17d8b8cdcfc9cc999d02ef31fb577d75c914c27ffbb35841fe5a2e9393a7",
+        "preview": "before-original.png",
+        "png_sha256": "85556a364de020d657583e7cc9f11f607279b453741f9cbce6660bc04d16c8da"
+      },
+      "after": {
+        "net_krw": 110801,
+        "decisions": 25,
+        "receipt_cell": "E20",
+        "value": "577 EA · 7 BOX",
+        "xlsx_sha256_this_run": "491868dbdef197b7580fa8d8bc8ca78e0f5e3bf2e6875e969c34a7dc65984243",
+        "preview": "after-original.png",
+        "png_sha256": "00e3914ee162747f75b668acecb0d7e2157daac428573edc1b5eb5ba544cbfa9",
+        "cells": [
+          [
+            "원장",
+            "원단위",
+            "파일 전체 수량",
+            "기준일 포함 수량",
+            "마감 후 제외 수량",
+            "전체 행",
+            "포함 행",
+            "제외 행"
+          ],
+          [
+            "발주",
+            "EA",
+            706,
+            706,
+            0,
+            23,
+            23,
+            0
+          ],
+          [
+            "입고",
+            "EA",
+            577,
+            573,
+            4,
+            26,
+            25,
+            1
+          ],
+          [
+            "입고",
+            "BOX",
+            7,
+            7,
+            0,
+            2,
+            2,
+            0
+          ],
+          [
+            "청구",
+            "EA",
+            655,
+            655,
+            0,
+            28,
+            28,
+            0
+          ]
+        ]
+      }
+    },
+    "edited": {
+      "csv_sha256": {
+        "orders": "61b3f0ca162172c11ea949bc5cf5ec7c331fa63fcdd6972fda6ef858e9aa33eb",
+        "receipts": "43c62d69c9a79072d3a281f9107d85c02292ffbdae0c07b79658eb8f573b92d4",
+        "invoices": "48a3298ca8556e64f07b547048f155b2499a7afbcf931d5331b2fb710b3cef72"
+      },
+      "before": {
+        "net_krw": 133551,
+        "decisions": 25,
+        "receipt_cell": "E19",
+        "value": 584,
+        "xlsx_sha256_this_run": "dc4d0da4d693e4eda0051409df2525db074a7eba8d5c9dce9aad607387a7c02c",
+        "preview": "before-edited.png",
+        "png_sha256": "b6ffa5f7283b7cc821577b125488c7bf755613728e55988664cc651432604fad"
+      },
+      "after": {
+        "net_krw": 133551,
+        "decisions": 25,
+        "receipt_cell": "E20",
+        "value": "576 EA · 8 BOX",
+        "xlsx_sha256_this_run": "7a16cd2911464055318a8f37623efde8bbf7255e7d8cf38b53828e9db015ec20",
+        "preview": "after-edited.png",
+        "png_sha256": "5c1926e482e58dff899631bf8db2ab72fbf0a4a8e98489b4a1949cdbdbbdd97f",
+        "cells": [
+          [
+            "원장",
+            "원단위",
+            "파일 전체 수량",
+            "기준일 포함 수량",
+            "마감 후 제외 수량",
+            "전체 행",
+            "포함 행",
+            "제외 행"
+          ],
+          [
+            "발주",
+            "EA",
+            706,
+            706,
+            0,
+            23,
+            23,
+            0
+          ],
+          [
+            "입고",
+            "EA",
+            576,
+            572,
+            4,
+            26,
+            25,
+            1
+          ],
+          [
+            "입고",
+            "BOX",
+            8,
+            8,
+            0,
+            2,
+            2,
+            0
+          ],
+          [
+            "청구",
+            "EA",
+            655,
+            655,
+            0,
+            28,
+            28,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "before_observations": [
+    "original preview ['입고 · receipts.csv · 28행 · 원수량 584'] XLSX E 584 net 110801",
+    "edited preview ['입고 · receipts.csv · 28행 · 원수량 584'] XLSX E 584 net 133551",
+    "AssertionError: ['original preview / saved source quantities', 'original XLSX mixed sum', 'edited preview / saved source quantities', 'edited XLSX mixed sum']"
+  ],
+  "after_observations": [
+    "original preview {'EA': [Decimal('577'), Decimal('573'), Decimal('4')], 'BOX': [Decimal('7'), Decimal('7'), Decimal('0')]} XLSX E 577 EA · 7 BOX net 110801",
+    "edited preview {'EA': [Decimal('576'), Decimal('572'), Decimal('4')], 'BOX': [Decimal('8'), Decimal('8'), Decimal('0')]} XLSX E 576 EA · 8 BOX net 133551",
+    "PASS two imports: signed raw quantities, preview, 390px, saved sources, finance XLSX, external requests 0"
+  ],
+  "mobile_sha256": "35ae5ee928d768199601519b9182b1e679951ee5b1ea7e8e932d28153d910485"
+}

@@ -123,6 +123,47 @@ def reconcile(files, cut, box=10, maps=None):
         return compute(files, day(cut), box, maps or {})
 
 
+def source_profile(rows, cut):
+    """Audit the file as supplied, before policy conversions or matching."""
+
+    def plain(value):
+        if not value:
+            return "0"
+        text = format(value, "f")
+        return text.rstrip("0").rstrip(".") if "." in text else text
+
+    # Maximum 50,000 rows per source, each with 15 integral and 3 fractional digits.
+    totals = defaultdict(lambda: [D(0), D(0), 0, 0])
+    quantities = []
+    with localcontext() as ctx:
+        ctx.prec = 32
+        for row in rows:
+            group = totals[row["uom"]]
+            side = 0 if row["date"] <= cut else 1
+            group[side] += D(row["qty"])
+            group[side + 2] += 1
+        for unit in sorted(totals, key=lambda u: (u != "EA", u)):
+            before, after, n, m = totals[unit]
+            quantities.append(
+                dict(
+                    uom=unit,
+                    all=plain(before + after),
+                    included=plain(before),
+                    excluded=plain(after),
+                    count=n + m,
+                    included_count=n,
+                )
+            )
+    included = sum(q["included_count"] for q in quantities)
+    return dict(
+        first_date=min((r["date"] for r in rows), default=None),
+        last_date=max((r["date"] for r in rows), default=None),
+        included=included,
+        excluded=len(rows) - included,
+        quantities=quantities,
+    )
+
+
 def compute(files, cut, box, maps):
     meta = {}
     groups = defaultdict(list)
@@ -137,18 +178,13 @@ def compute(files, cut, box, maps):
         name, data = files[kind]
         rows, mapping = parse(kind, name, data, maps.get(kind))
 
-        included = sum(r["date"] <= cut for r in rows)
         meta[kind] = dict(
-            first_date=min((r["date"] for r in rows), default=None),
-            last_date=max((r["date"] for r in rows), default=None),
-            included=included,
-            excluded=len(rows) - included,
+            **source_profile(rows, cut),
             file=name,
             sha256=digest(data),
             count=len(rows),
             mapping=mapping,
             preview=rows[:5],
-            qty=str(sum(D(r["qty"]) for r in rows)),
             net=sum(int(r.get("net", 0)) for r in rows),
             vat=sum(int(r.get("vat", 0)) for r in rows),
         )

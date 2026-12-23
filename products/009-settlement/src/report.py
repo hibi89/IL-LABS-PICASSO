@@ -8,7 +8,7 @@ from xlsxwriter import Workbook
 
 from continuity import describe, decorate, DONE, KINDS, TREND
 from engine import summary, FIELDS, LIMIT
-from store import load_items
+from store import load_items, source_meta
 
 DECISIONS = dict(HOLD="보류", REVIEW="검토", OPEN="대기", PARTIAL="부분", MATCH="일치")
 REASONS = dict(
@@ -40,6 +40,15 @@ def decimal_cell(value):
     if abs(d) <= LIMIT and d == Decimal(format(float(d), ".15g")):
         return float(d)
     return str(value)
+
+
+def unit_caption(groups):
+    if groups is None:
+        return "단위 집계 미확인"
+    if not groups:
+        return "거래 행 없음"
+    label = " · ".join(f"{q['all']} {q['uom'] or '단위 미입력'}" for q in groups)
+    return label if len(label) <= 26 else f"원단위 {len(groups)}종 · 아래 표"
 
 
 def report(c, b, path):
@@ -153,7 +162,23 @@ def report(c, b, path):
                     ],
                 ],
             )
-        meta = json.loads(b["meta"])
+        meta = source_meta(c, b)
+        s.set_column(4, 4, 34)
+        s.write_row(
+            s.dim_rowmax + 1,
+            0,
+            [
+                "원장 ID",
+                "파일",
+                "전체 행",
+                "SHA256",
+                "파일 전체 원수량",
+                "파일 전체 공급가",
+                "파일 전체 세액",
+                "열 연결",
+            ],
+            title,
+        )
         for k, m in meta.items():
             add(
                 s,
@@ -162,13 +187,43 @@ def report(c, b, path):
                     m["file"],
                     m["count"],
                     m["sha256"],
-                    decimal_cell(m["qty"]),
+                    unit_caption(m["quantities"]),
                     m["net"],
                     m["vat"],
                     json.dumps(m["mapping"], ensure_ascii=False),
                 ],
-                {4},
             )
+        s.write_row(
+            s.dim_rowmax + 1,
+            0,
+            [
+                "원장",
+                "원단위",
+                "파일 전체 수량",
+                "기준일 포함 수량",
+                "마감 후 제외 수량",
+                "전체 행",
+                "포함 행",
+                "제외 행",
+            ],
+            title,
+        )
+        for k, m in meta.items():
+            for q in m["quantities"] or ():
+                add(
+                    s,
+                    [
+                        KINDS[k],
+                        q["uom"] or "단위 미입력",
+                        decimal_cell(q["all"]),
+                        decimal_cell(q["included"]),
+                        decimal_cell(q["excluded"]),
+                        q["count"],
+                        q["included_count"],
+                        q["count"] - q["included_count"],
+                    ],
+                    {2, 3, 4},
+                )
         add(
             s,
             [

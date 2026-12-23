@@ -22,21 +22,40 @@ const changedFields = {
   tax_code: "과세",
 };
 function sourceDates(meta) {
-  return table(
-    "원장 최초일 최종일 포함 마감후제외",
-    Object.keys(kinds)
-      .map((k) => {
-        const m = meta[k];
-        return tr([
-          kinds[k],
-          m.first_date || "—",
-          m.last_date || "—",
-          m.included ?? "—",
-          m.excluded ?? "—",
-        ]);
-      })
-      .join(""),
+  return (
+    table(
+      "원장 최초일 최종일 포함(행) 제외(행)",
+      Object.keys(kinds)
+        .map((k) => {
+          const m = meta[k];
+          return tr([
+            kinds[k],
+            m.first_date || "—",
+            m.last_date || "—",
+            m.included ?? "—",
+            m.excluded ?? "—",
+          ]);
+        })
+        .join(""),
+    ) + sourceQuantities(meta)
   );
+}
+function sourceQuantities(meta) {
+  const body = Object.keys(kinds)
+    .map((k) => {
+      const groups = meta[k].quantities;
+      if (!groups?.length) {
+        return `<tr><td>${kinds[k]}</td><td colspan="4">${groups ? "거래 행 없음" : "단위 집계 미확인"}</td></tr>`;
+      }
+      return groups
+        .map(
+          (q) =>
+            `<tr data-unit-kind="${k}"><td>${kinds[k]}</td><td>${esc(q.uom || "단위 미입력")}</td><td>${esc(q.all)}</td><td>${esc(q.included)}</td><td>${esc(q.excluded)}</td></tr>`,
+        )
+        .join("");
+    })
+    .join("");
+  return `<section class="unitSummary"><h3>원단위별 수량</h3><p>반품은 음수로 반영합니다. 단위 환산 전 수량이며, 파일 전체는 기준일 포함분과 마감 후 제외분의 합계입니다.</p><div><table aria-label="원단위별 수량"><thead><tr><th>원장</th><th>원단위</th><th>파일 전체</th><th>기준일 포함</th><th>마감 후 제외</th></tr></thead><tbody>${body}</tbody></table></div></section>`;
 }
 function ledgerTable(c) {
   if (!c.previous_cut) return "";

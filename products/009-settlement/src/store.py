@@ -1,7 +1,7 @@
 import json, sqlite3, os, uuid, datetime as dt, shutil, hashlib
 from contextlib import contextmanager
 from werkzeug.security import generate_password_hash
-from engine import digest
+from engine import digest, parse, source_profile
 
 
 def now():
@@ -182,6 +182,34 @@ def restore(path, src, sha):
         return old
     finally:
         temp.unlink(missing_ok=True)
+
+
+def source_meta(c, b):
+    """Provide one view for the UI and XLSX without changing historical records."""
+    meta = json.loads(b["meta"])
+    for kind, m in meta.items():
+        m.pop("qty", None)
+        if "quantities" in m:
+            continue
+        # Never infer units from the mixed legacy scalar or a five-row preview.
+        m["quantities"] = None
+        original = one(
+            c, "select data from originals where bid=? and kind=?", b["id"], kind
+        )
+        if original is None:
+            continue
+        try:
+            data = original["data"]
+            if digest(data) != m["sha256"]:
+                continue
+            rows, _ = parse(kind, m["file"], data, m["mapping"])
+            if len(rows) != m["count"]:
+                continue
+            m.update(source_profile(rows, b["cut"]))
+        except (ValueError, KeyError, TypeError):
+            # An unreadable source is unknown, not zero.
+            continue
+    return meta
 
 
 def load_items(c, bid, warehouse=None):

@@ -12,6 +12,7 @@ from store import (
     backup,
     authenticated_restore,
     load_items,
+    source_meta,
     review,
     dump,
     log,
@@ -360,7 +361,7 @@ def create(path=DB):
                             saved=saved,
                             excluded=json.loads(b["excluded"]),
                             total=json.loads(b["totals"]),
-                            meta=json.loads(b["meta"]),
+                            meta=source_meta(c, b),
                         )
                         cache.clear()
                         cache[key] = dump(payload).encode()

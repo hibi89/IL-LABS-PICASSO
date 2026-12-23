@@ -9,4 +9,4 @@
 - review/ — 독립 평가와 재시험 근거
 - release/ — 통과 버전, 납품 구성과 해시
 
-[설치·실행](release/RUN.md) · [2회차 공개 시험](review/ROUND2.md) · [독립 인수 기록](review/ACCEPTANCE.md)
+[설치·실행](release/RUN.md) · [3회차 전후 비교](review/ROUND3.md) · [2회차 공개 시험](review/ROUND2.md) · [독립 인수 기록](review/ACCEPTANCE.md)

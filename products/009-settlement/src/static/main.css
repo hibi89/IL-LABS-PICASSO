@@ -220,6 +220,53 @@ th {
 td {
   background: #fff;
 }
+.unitSummary {
+  margin: 17px 0;
+  font-variant-numeric: tabular-nums;
+}
+.unitSummary h3 {
+  margin: 0;
+}
+.unitSummary p {
+  font-size: 13px;
+  color: #526781;
+  line-height: 1.55;
+  margin: 5px 0 10px;
+}
+.unitSummary > div {
+  max-height: 270px;
+  overflow: auto;
+  border: 1px solid #dee5ef;
+  border-radius: 8px;
+}
+.unitSummary table {
+  table-layout: fixed;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.unitSummary :is(th, td):nth-child(n + 3) {
+  text-align: right;
+}
+.unitSummary :is(th, td):first-child {
+  width: 14%;
+}
+.unitSummary :is(th, td):nth-child(2) {
+  width: 20%;
+}
+.unitSummary td:nth-child(4) {
+  font-weight: 600;
+}
+.unitSummary tbody tr:last-child td {
+  border-bottom: 0;
+}
+@media (max-width: 550px) {
+  .unitSummary :is(th, td) {
+    padding: 8px 3px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}
 tr[data-id] {
   cursor: pointer;
 }

@@ -179,7 +179,7 @@ function upload() {
       ${Object.entries(d.meta)
         .map(
           ([k, m]) =>
-            `<details><summary>${kinds[k]} · ${esc(m.file)} · ${m.count}행 · 원수량 ${esc(m.qty)} ${k === "invoices" ? "공급가 " + fmt(m.net) + " / 세액 " + fmt(m.vat) : ""}</summary>${table(Object.keys(m.mapping).join(" "), m.preview.map((r) => tr(Object.keys(m.mapping).map((f) => r[f]))).join(""))}</details>`,
+            `<details><summary>${kinds[k]} · ${esc(m.file)} · ${m.count}행${k === "invoices" ? " · 파일 전체 공급가 " + fmt(m.net) + " / 세액 " + fmt(m.vat) : ""}</summary>${table(Object.keys(m.mapping).join(" "), m.preview.map((r) => tr(Object.keys(m.mapping).map((f) => r[f]))).join(""))}</details>`,
         )
         .join("")}
       ${d.empty ? "" : '<label><input type="checkbox" id="yes"> 정정과 반품을 포함한 전체 누적 이력입니다.</label> ' + button("confirm", d.duplicate ? "현재 배치 열기" : "대조 실행", "primary")}`;

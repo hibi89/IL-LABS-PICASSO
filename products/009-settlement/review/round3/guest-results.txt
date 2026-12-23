@@ -1,0 +1,16 @@
+Microsoft Windows [Version 10.0.26100.10251]
+up network adapters : 0
+Python 3.11.9
+No broken requirements found.
+INSTALL_OK
+Windows-10-10.0.26100-SP0 3.11.9
+PASS digest, rejected wrong password, wrong digest, truncation, 8 unchanged tables and events +1 {'users': 5, 'policies': 1, 'batches': 2, 'items': 50, 'originals': 6, 'events': 11, 'comparisons': 2, 'guards': 1, 'layouts': 1}
+PASS 5 accounts, restricted views/exports/backup, pending request, finance 2 workbooks with 5 sheets, 25 rows, totals +110801 / -9199, source units
+PASS new application rejects previous session and reloads saved review
+output SHA256 a7ca708384e274b36f6310a63cff56c0611fc68cf2c95a68d9dfea7b63319d38
+PASS CLI 25 rows +110801
+PASS CLI restore entrypoint with synthetic password via redirected input, bad digest rejected, good digest accepted
+PASS localhost Waitress: workbook 1 sheets 5 decisions 25 net 110801
+PASS localhost Waitress: workbook 2 sheets 5 decisions 25 net -9199
+PASS localhost stock view 403 buyer export 403 old cookie after restart 401 finance login and open guard 1
+TRANSFER_OK
