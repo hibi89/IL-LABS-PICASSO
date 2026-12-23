@@ -1,0 +1,7 @@
+private/
+*.sqlite*
+*.xlsx
+*.bak
+*.csv
+!tests/public/*.csv
+.ruff_cache/
