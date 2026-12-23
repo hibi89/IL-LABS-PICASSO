@@ -1,4 +1,7 @@
-# RuleLens 010 · R3
+# RuleLens 010 · R4
+자체 검증 85.4~92.6 · 판매 보류 · [검토 기록](review/ACCEPTANCE.md) · [권리 점검](review/RIGHTS.md).
+
+## 이전 R3
 자체 검증 76.7~93.5 · 출시 보류 · [검토 기록](review/ACCEPTANCE.md) · [인수 초안](review/SUPPORT.md).
 
 ## 이전 R2a

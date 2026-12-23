@@ -43,3 +43,11 @@ A조는 조달 A에서 기존 방식 후 제품, B조는 교육 B에서 제품 �
 
 ## R3 검토본의 추가 안내
 MSI 안에는 기본 설명서가 있다. 검토한 합성 실행 화면만 사용해 별도 빈 경로에 `python release/field_guide.py SCREEN_DIR NEW_GUIDE.html`을 실행한다. 개인 식별자·키·실원장 화면은 사용 금지. R3은 R2a ZIP의 Guide.html만 이 파일로 대체하고 START.txt에 위치를 덧붙인 다음 SHA256.txt를 다시 계산했다. 앱과 예제는 동일하다. research/cost.html은 로컬 검토용이다. 납품물에는 포함하지 않는다.
+
+## R4 재포장과 검증
+Python 3.11 x64에서 기존 R3 납품의 신뢰된 MSI 관리 추출 경로와 동일 판본의 Example을 사용한다. 추출된 원래 1086개를 먼저 보관 명세와 대조한다. 새 디렉터리에서만 실행하고 이전 시험판과 함께 설치하지 않는다.
+
+    python release/repack_r4.py R3_PROGRAM R3_KIT SYNTHETIC_SCREEN_DIR NEW_OUTPUT
+    python -I tests/isolated_client.py INSTALLED_EXE NEW_OUTPUT/media/Example NEW_AUDIT_JSON
+
+R3_PROGRAM은 RuleLens.exe가 있는 폴더다. SYNTHETIC_SCREEN_DIR에는 승인된 합성 화면만 둔다. 설치 전 VC v14 x64 런타임과 시스템 UCRT는 별도로 필요하다. 시험기는 Windows 11 Pro x64, VC 런타임 14.51.36247.0이었다. 앱 버전은 1.1.0으로 같아도 MSI ProductCode와 배포 지문은 다르다. 인수 기록의 R4 판본을 확인한다. 데모는 기존 한국어 화면 자막을 유지하고 음성·배경음을 제외했다.
