@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.env*
+.venv*/
+*sqlite*
+*.rbl
+*.rrl
+build/
+dist/
+*.spec
+run/

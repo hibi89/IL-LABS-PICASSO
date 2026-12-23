@@ -1,0 +1,10 @@
+IL LABS RuleLens | 1.0.0
+Local UI, original prism vector and generated sample policies. No remote fonts.
+Pretendard Variable — https://github.com/orioncactus/pretendard (Pretendard.txt)
+Python 3.11.9 and bundled components including libffi — https://www.python.org/downloads/release/python-3119/ (Python.txt)
+Tcl/Tk 8.6.12 — https://www.tcl-lang.org/software/tcltk/license.html (Tk.txt)
+SQLite 3.45.1 — https://www.sqlite.org/copyright.html
+OpenSSL 3.0.13 / 4.0.2 — https://openssl-library.org/source/license/index.html (OpenSSL.txt)
+PyInstaller bootloader — https://pyinstaller.org/en/stable/license.html (see bundled COPYING)
+Windows runtime components are subject to Microsoft terms. This inventory is not a third-party rights clearance.
+Build environment packages are listed separately from the executable inventory. No rights to marks are transferred.
