@@ -1,5 +1,7 @@
 # IL LABS · Product Studio
 
+**웹GPT 디자인 검수는 [여기서 시작](design-review/README.md)** · [001~010 화면 목록](design-review/manifest.json) · [FAST 기본 음성](standards/voice/README.md)
+
 [009 MatchDesk 기획 기록](https://github.com/hibi89/IL-LABS-Product-Studio/blob/product/009/products/009-settlement/START.md) · [제작·독립 인수 기준](standards/README.md) · [기획 인계](templates/BRIEF.md) · [인수 기록](templates/REVIEW.md)
 
 시작할 때 웹GPT와 Codex는 `main`의 최신 [공통 기준](standards/README.md)을 읽고, 해당 `product/NNN` 브랜치에서 아래 표의 제품 폴더를 연다. 기획은 `HANDOFF.md`, 현재 인수 요청과 판정은 `review/ACCEPTANCE.md`의 마지막 회차에서 확인한다.

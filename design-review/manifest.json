@@ -1,0 +1,242 @@
+[
+  {
+    "id": "010",
+    "name": "RuleLens · 사내 규정 검색·개정 비교",
+    "version": "R1",
+    "branch": "product/010",
+    "task": "시행일·조항 이동·근거 저장과 기록 열람을 구분하는가",
+    "images": [
+      {
+        "path": "010-R1/06-compare.png",
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "path": "010-R1/07-dark.png",
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "path": "010-R1/10-reopen.png",
+        "width": 1440,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "009",
+    "name": "MatchDesk · 구매·입고·정산 대조",
+    "version": "D6",
+    "branch": "product/009",
+    "task": "수량 차이에서 반품·입고 근거를 확인하기 쉬운가",
+    "images": [
+      {
+        "path": "009-D6/desk.png",
+        "width": 1440,
+        "height": 940
+      },
+      {
+        "path": "009-D6/edited.png",
+        "width": 1440,
+        "height": 1060
+      },
+      {
+        "path": "009-D6/mobile-edited.png",
+        "width": 390,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "008",
+    "name": "조립 제약을 반영한 3D 견적",
+    "version": "R2",
+    "branch": null,
+    "task": "3D 선택과 조립 제약이 견적 변화로 이어지는가",
+    "images": [
+      {
+        "path": "008-R2/ui1366.png",
+        "width": 1366,
+        "height": 820
+      },
+      {
+        "path": "008-R2/dark.png",
+        "width": 1093,
+        "height": 820
+      },
+      {
+        "path": "008-R2/ui390.png",
+        "width": 390,
+        "height": 820
+      }
+    ]
+  },
+  {
+    "id": "007",
+    "name": "바뀐 교육 장면만 재제작",
+    "version": "B2",
+    "branch": null,
+    "task": "교체할 교육 장면과 유지할 장면을 구분하기 쉬운가",
+    "images": [
+      {
+        "path": "007-B2/normal.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "007-B2/dark.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "007-B2/w390.png",
+        "width": 390,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "006",
+    "name": "보고서 수치와 원자료 대조",
+    "version": "R8",
+    "branch": null,
+    "task": "보고서 숫자에서 원본 셀까지 추적하기 쉬운가",
+    "images": [
+      {
+        "path": "006-R8/화면-1366.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "006-R8/화면-1024.png",
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "path": "006-R8/화면-theme.png",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  {
+    "id": "005",
+    "name": "개인 업무 앱의 다지점 전환",
+    "version": "B7",
+    "branch": null,
+    "task": "지점 전환과 설정 범위가 혼동되지 않는가",
+    "images": [
+      {
+        "path": "005-B7/화면-1366.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "005-B7/화면-1024.png",
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "path": "005-B7/화면-theme.png",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  {
+    "id": "004",
+    "name": "권리 조건을 반영한 영상 장면 검색",
+    "version": "B3",
+    "branch": null,
+    "task": "권리 제약과 검색 결과의 사용 가능 여부가 구별되는가",
+    "images": [
+      {
+        "path": "004-B3/normal.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "004-B3/dark.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "004-B3/w390.png",
+        "width": 390,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "003",
+    "name": "도면 변경과 자재 차이",
+    "version": "R3",
+    "branch": null,
+    "task": "도면의 변경 표시와 자재 차이 표의 대응이 분명한가",
+    "images": [
+      {
+        "path": "003-R3/ui1366.png",
+        "width": 1366,
+        "height": 820
+      },
+      {
+        "path": "003-R3/dark.png",
+        "width": 1093,
+        "height": 820
+      },
+      {
+        "path": "003-R3/ui390.png",
+        "width": 390,
+        "height": 820
+      }
+    ]
+  },
+  {
+    "id": "002",
+    "name": "견적 누락 비용 탐지",
+    "version": "B9",
+    "branch": null,
+    "task": "견적 입력 전후 누락 비용과 설정 위치를 찾을 수 있는가",
+    "images": [
+      {
+        "path": "002-B9/화면-1366.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "002-B9/화면-1024.png",
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "path": "002-B9/화면-theme.png",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  {
+    "id": "001",
+    "name": "사양 변경 영향 추적",
+    "version": "R11",
+    "branch": null,
+    "task": "변경된 값과 영향받은 항목을 같은 시선에서 추적하는가",
+    "images": [
+      {
+        "path": "001-R11/화면-1366.png",
+        "width": 1366,
+        "height": 768
+      },
+      {
+        "path": "001-R11/화면-1024.png",
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "path": "001-R11/화면-theme.png",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  }
+]
