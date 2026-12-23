@@ -1,5 +1,7 @@
 # NNN · 제품명 · 기획 인계
 
+[장면별 디자인 제작·검수 기준](../standards/scene-review.md) · 기존 실행본과 98점 목표 시안을 나란히 비교한 뒤 실제 구현본까지 검증한다. 이전에 유효한 값은 날짜를 명시하고 취소선 없이 보존한다.
+
 제품 브랜치와 경로 / 기획일 / 검토한 main 기준 SHA / 기획 담당 / 다음 담당
 
 [공통 기준](https://github.com/hibi89/IL-LABS-Product-Studio/blob/main/standards/README.md) · 제품 폴더의 HANDOFF.md로 작성한다. 조사·설계·시험은 링크로 연결하고 중복해서 옮기지 않는다.

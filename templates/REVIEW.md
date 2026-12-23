@@ -1,5 +1,7 @@
 # NNN · 제품명 · 독립 인수 기록
 
+[장면별 디자인 제작·검수 기준](../standards/scene-review.md) · 기존 실행본과 98점 목표 시안을 나란히 비교한 뒤 실제 구현본까지 검증한다. 이전에 유효한 값은 날짜를 명시하고 취소선 없이 보존한다.
+
 제품 폴더의 `review/ACCEPTANCE.md`에 아래 단위로 추가한다. [공통 기준](https://github.com/hibi89/IL-LABS-Product-Studio/blob/main/standards/README.md)을 적용한다. 과거 기록을 덮어쓰지 않는다. 마지막 회차의 대상 SHA와 일치하는 최신 판정이 인수 상태다.
 
 ## N회차 · 날짜 · 대상 구현
