@@ -157,9 +157,21 @@ class Workflow(unittest.TestCase):
         self.assertEqual(sum(r[2] is None for r in rows), 8)
         self.assertTrue(any(r[5] == "001" and r[7] == '=1+1,"원문"' for r in rows))
         self.assertTrue(any(r[2] == -4000 for r in rows))
-        self.assertFalse(
-            any(x.data_type == "f" or x.hyperlink for s in wb for row in s for x in row)
-        )
+        # MD009-06 adds generated internal destinations in one column only.
+        # User strings, formulas and all external links remain disallowed.
+        jumps = 0
+        for sheet in wb:
+            for row in sheet:
+                for cell in row:
+                    self.assertNotEqual(cell.data_type, "f")
+                    if cell.hyperlink:
+                        jumps += 1
+                        self.assertEqual((sheet.title, cell.column), ("판정", 26))
+                        self.assertIsNone(cell.hyperlink.target)
+                        self.assertRegex(cell.hyperlink.location, r"^'근거'!A[0-9]+$")
+                        dest = int(cell.hyperlink.location.split("!A")[1])
+                        self.assertEqual(wb["근거"].cell(dest, 1).value, row[21].value)
+        self.assertEqual(jumps, 25)
 
     def test_rollback(self):
         put(self.b, files())

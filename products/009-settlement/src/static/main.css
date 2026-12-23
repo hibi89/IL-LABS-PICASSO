@@ -223,7 +223,9 @@ td {
 tr[data-id] {
   cursor: pointer;
 }
-tr[data-id]:hover td,
+tr[data-id]:hover:not(.chosen) td {
+  background: #f8fafc;
+}
 .chosen td {
   background: #edf4ff;
 }
@@ -373,5 +375,240 @@ pre {
   }
   main {
     padding: 14px 3%;
+  }
+}
+
+/* Compact work queue. Keep the last two columns in view without a nested horizontal scroll. */
+.grid.compact table {
+  table-layout: fixed;
+  width: 100%;
+}
+.grid.compact :is(td, th):nth-child(n) {
+  left: auto;
+  min-width: 0;
+  max-width: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  padding: 10px 7px;
+  vertical-align: middle;
+  box-shadow: none;
+}
+.grid.compact td:nth-child(n) {
+  position: static;
+}
+.grid.compact th:nth-child(n) {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.grid.compact :is(td, th):first-child {
+  width: 11%;
+  padding-left: 12px;
+}
+.grid.compact :is(td, th):nth-child(2) {
+  width: 16%;
+}
+.grid.compact :is(td, th):nth-child(3) {
+  width: 15%;
+  text-align: right;
+  font-weight: 600;
+}
+.grid.compact :is(td, th):nth-child(4) {
+  width: 18%;
+}
+.grid.compact :is(td, th):nth-child(5) {
+  width: 17%;
+}
+.grid.compact :is(td, th):nth-child(6) {
+  width: 10%;
+}
+.grid.compact :is(td, th):nth-child(7) {
+  width: 13%;
+}
+.grid.compact td span,
+.grid.compact td small,
+.mapLine small {
+  display: block;
+}
+.grid.compact td small,
+.mapLine small {
+  font-size: 11px;
+  color: #546780;
+  margin-top: 2px;
+}
+.grid.compact .chosen td:first-child {
+  box-shadow: inset 3px 0 #305eac;
+}
+.grid tr[data-id]:focus-visible td {
+  background: #e9f1ff;
+}
+.grid tr[data-id]:focus-visible {
+  outline: 2px solid #305eac;
+  outline-offset: -2px;
+}
+.grid tr[data-id] {
+  scroll-margin-top: 44px;
+}
+.tools .expand {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tools .expand input {
+  width: auto;
+  margin: 0;
+}
+.tools select {
+  max-width: 180px;
+}
+#app .reviewline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 21px;
+  padding: 7px 16px;
+  border-top: 1px solid #dbe2eb;
+  font-size: 13px;
+}
+#app .reviewline span + span {
+  color: #50627b;
+}
+.reviewline button {
+  padding: 5px 10px;
+  margin-left: auto;
+}
+.reviewline .attention,
+.attention strong {
+  color: #834509;
+}
+.attention {
+  border-color: #d7b992;
+}
+.checkPanel {
+  padding: 12px 14px;
+  margin-block: 10px;
+  border: 1px solid #d7e0ec;
+  border-radius: 7px;
+  background: #f8faff;
+}
+.checkPanel.attention {
+  border-left: 3px solid #a4692b;
+  background: #fffaf2;
+}
+.subject {
+  margin: 8px 0 12px;
+  padding: 14px;
+  background: #f3f6fa;
+  border-radius: 8px;
+}
+.subject,
+#detail,
+#preview,
+.mapLine,
+.reviewline,
+dialog summary {
+  overflow-wrap: anywhere;
+}
+.mapLine {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 1fr 1.4fr 1.1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid #e4ebf1;
+}
+.mapLine select {
+  margin: 0;
+  min-width: 0;
+}
+.mapLine [aria-invalid="true"] {
+  border-color: #a2631c;
+}
+.sample {
+  font-family: Consolas, monospace;
+  font-size: 12px;
+}
+#warnings:empty {
+  display: none;
+}
+.ledgerMap {
+  border-bottom: 1px solid #d8e0ed;
+  padding: 9px 0;
+}
+#links > details,
+#preview:not(:empty) {
+  border-top: 1px solid #dbe2eb;
+  margin-top: 18px;
+  padding-top: 14px;
+}
+#preview .scroll,
+#links .scroll {
+  margin: 6px 0 12px;
+}
+#detail .scroll,
+#preview .scroll {
+  overscroll-behavior: contain;
+}
+#detail:focus-visible {
+  outline: 2px solid #416696;
+}
+#detail .line {
+  font-size: 13px;
+}
+#detail h2 {
+  margin: 7px 0;
+}
+nav {
+  margin: 15px 0 0;
+}
+#metrics {
+  margin-bottom: 12px;
+}
+#metrics .foot {
+  padding: 8px 16px;
+}
+#metrics .foot button {
+  padding: 6px 10px;
+}
+@media (max-width: 900px) {
+  .grid.compact table {
+    min-width: 735px;
+  }
+  .grid.compact th:nth-child(n) {
+    left: auto;
+  }
+}
+@media (max-width: 740px) {
+  .mapLine {
+    grid-template-columns: 1fr 1.3fr;
+  }
+  .mapLine .sample {
+    grid-column: 1/-1;
+  }
+  .tools {
+    padding: 9px;
+  }
+  .tools input {
+    width: 136px;
+  }
+  .grid {
+    max-height: 47vh;
+  }
+  #app .reviewline {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  #app .reviewline button {
+    margin-left: 0;
+  }
+  dialog {
+    padding: 15px;
+  }
+  #detail .scroll {
+    max-width: 100%;
   }
 }

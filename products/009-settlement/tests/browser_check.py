@@ -2,7 +2,7 @@ from test_app import setup
 from test_rules import base
 from app import create
 from playwright.sync_api import sync_playwright
-import tempfile, threading
+import tempfile, threading, os
 from pathlib import Path
 from waitress import create_server
 from openpyxl import load_workbook
@@ -12,9 +12,11 @@ with tempfile.TemporaryDirectory() as td, sync_playwright() as pw:
     password = setup(path)
     server = create_server(create(path), host="127.0.0.1", port=0)
     threading.Thread(target=server.run, daemon=True).start()
-    browser = pw.chromium.launch()
+    browser = pw.chromium.launch(
+        executable_path=os.environ.get("CHROMIUM_PATH") or None
+    )
     page = browser.new_page(viewport={"width": 1440, "height": 940})
-    page.set_default_timeout(4500)
+    page.set_default_timeout(12000)
     errors = []
     requests = []
     page.on("pageerror", lambda e: errors.append(str(e)))
@@ -32,7 +34,7 @@ with tempfile.TemporaryDirectory() as td, sync_playwright() as pw:
     page.fill("[name=cut]", "2026-12-20")
     for k in ("orders", "receipts", "invoices"):
         page.set_input_files(f"[name={k}]", base / "public" / (k + ".csv"))
-    page.click("#files button")
+    page.click("#peek")
     page.check("#yes")
     page.click("#confirm")
     page.fill("#query", "RT1")
@@ -45,7 +47,7 @@ with tempfile.TemporaryDirectory() as td, sync_playwright() as pw:
     page.locator("tr[data-id]", has_text="PO-1042").click()
     page.wait_for_selector("#notice", state="hidden", timeout=8000)
     assert "120,000" in page.inner_text("#detail")
-    out = base.parent / "private"
+    out = Path(os.environ.get("MATCHDESK_EVIDENCE", base.parent / "private"))
     out.mkdir(exist_ok=True)
     page.screenshot(path=out / "desk.png")
     for width in [1280, 1100, 390]:

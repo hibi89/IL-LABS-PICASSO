@@ -10,7 +10,7 @@ from store import (
     now,
     account,
     backup,
-    restore,
+    authenticated_restore,
     load_items,
     review,
     dump,
@@ -18,6 +18,8 @@ from store import (
     fail,
 )
 from report import report
+from columns import columns
+from continuity import setup_controls, compare, record, decorate, resolve
 from datetime import timedelta
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +27,10 @@ DB = ROOT / "private" / "desk.sqlite"
 
 
 def create(path=DB):
+    # Extend a previous installation in place. Original batches and events remain immutable.
+    if path.exists():
+        with db(path, True) as c:
+            setup_controls(c)
     app = Flask(__name__)
     app.config.update(
         SECRET_KEY=secrets.token_hex(32),
@@ -89,7 +95,9 @@ def create(path=DB):
         if op == "logout":
             session.clear()
             return {}
-        with db(path, op not in ("login", "state", "view", "events", "preview")) as c:
+        with db(
+            path, op not in ("login", "state", "view", "events", "preview", "columns")
+        ) as c:
             if op == "login":
                 t = time.monotonic()
                 with login_lock:
@@ -187,7 +195,7 @@ def create(path=DB):
                     raise PermissionError
                 log(c, user, "정책 승인", version=p["id"])
                 return {}
-            if op in ("preview", "import"):
+            if op in ("columns", "preview", "import"):
                 allow("buyer")
                 form = request.form
                 fs = {}
@@ -198,6 +206,22 @@ def create(path=DB):
                     if not f.filename.lower().endswith(".csv"):
                         fail(k + " CSV 필요")
                     fs[k] = (Path(f.filename).name, f.read())
+                if op == "columns":
+                    profiles = [
+                        dict(name=r["name"], mapping=json.loads(r["mapping"]))
+                        for r in c.execute(
+                            "select name,mapping from layouts order by name"
+                        )
+                    ]
+                    previous = one(c, "select meta from batches where id=?", latest)
+                    previous = (
+                        {k: v["mapping"] for k, v in json.loads(previous[0]).items()}
+                        if previous
+                        else {}
+                    )
+                    return dict(
+                        schemas=columns(fs), profiles=profiles, previous=previous
+                    )
                 mapping = json.loads(form.get("mapping", "{}"))
                 data = reconcile(fs, form["cut"], policy["box"], mapping)
                 if not any(m["count"] for m in data["meta"].values()):
@@ -214,36 +238,64 @@ def create(path=DB):
                         ]
                     ).encode()
                 )
+                profile = form.get("profile", "").strip()
+                mappings = {k: v["mapping"] for k, v in data["meta"].items()}
+                saved = one(c, "select mapping from layouts where name=?", profile)
+                if len(profile) > 64 or any(ord(t) < 32 for t in profile):
+                    fail("양식 이름은 64자까지 가능합니다.")
+                if saved and json.loads(saved[0]) != mappings:
+                    fail("저장한 양식과 열 연결이 다릅니다. 다른 이름을 사용하세요.")
+                last = one(
+                    c,
+                    "select b.meta,coalesce(cp.fingerprint,b.signature) as fp from batches b left join comparisons cp on b.id=cp.bid where b.id=?",
+                    latest,
+                )
+                last_meta = json.loads(last["meta"]) if last else {}
+                duplicate = bool(last and last["fp"] == sig)
                 if op == "preview":
-                    last = (
-                        json.loads(
-                            one(c, "select meta from batches where id=?", latest)[0]
-                        )
-                        if latest
-                        else {}
-                    )
+                    comp, flags = compare(c, latest, data, policy["id"])
                     return dict(
                         meta=data["meta"],
                         changed=[
                             k
-                            for k, m in last.items()
-                            if m["mapping"] != data["meta"][k]["mapping"]
+                            for k, m in last_meta.items()
+                            if m["mapping"] != mappings[k]
                         ],
                         signature=sig,
                         total=data["total"],
                         previous=latest,
+                        cut=data["cut"],
+                        empty=not data["results"],
+                        duplicate=duplicate,
+                        comparison={k: v for k, v in comp.items() if k != "items"},
+                        open=len(flags),
+                        warning_keys=[f["key"] for f in list(flags.values())[:5]],
+                    )
+                if not data["results"]:
+                    fail(
+                        "기준일에 포함된 거래가 없어 대조와 일반 검토본 생성을 중지했습니다."
                     )
                 if form.get("confirmed") != "yes" or sig != form.get("signature"):
                     fail("누적 이력과 미리보기를 확인하세요.")
-                prev = one(c, "select id from batches where signature=?", sig)
-                if prev:
-                    return dict(id=prev[0], duplicate=True)
+                if profile and not saved:
+                    c.execute(
+                        "insert into layouts values(?,?,?)",
+                        (profile, dump(mappings), user),
+                    )
+                    log(c, user, "양식 저장", name=profile)
+                if duplicate:
+                    return dict(id=latest, duplicate=True)
                 if int(form["previous"]) != latest:
                     raise RuntimeError("새 배치가 있습니다. 다시 미리보기하세요.")
+                comp, flags = compare(c, latest, data, policy["id"])
+                # Restoring earlier ledger content is a new correction, not a pointer to an obsolete approval.
+                signature = sig
+                if one(c, "select id from batches where signature=?", sig):
+                    signature = digest(dump([sig, latest]).encode())
                 bid = c.execute(
                     "insert into batches(signature,cut,policy,user,t,meta,totals,excluded,previous) values(?,?,?,?,?,?,?,?,?)",
                     (
-                        sig,
+                        signature,
                         data["cut"],
                         policy["id"],
                         user,
@@ -254,6 +306,7 @@ def create(path=DB):
                         latest,
                     ),
                 ).lastrowid
+                record(c, bid, sig, comp, flags)
                 for k, (n, raw) in fs.items():
                     c.execute("insert into originals values(?,?,?)", (bid, k, raw))
                 for x in data["results"]:
@@ -271,7 +324,7 @@ def create(path=DB):
                     bid,
                     previous=latest,
                     policy=policy["id"],
-                    signature=sig,
+                    signature=signature,
                 )
                 return dict(id=bid)
             bid = int(p["bid"])
@@ -296,8 +349,12 @@ def create(path=DB):
                             r["id"]: [r["delta"], r["stage"], r["decision"]]
                             for r in load_items(c, b["previous"])
                         }
+                        current = list(load_items(c, bid))
+                        comp, absent = decorate(c, b, current)
                         payload = dict(
-                            rows=list(load_items(c, bid)),
+                            rows=current,
+                            comparison=comp,
+                            missing=absent,
                             version=version,
                             previous=old,
                             saved=saved,
@@ -308,6 +365,9 @@ def create(path=DB):
                         cache.clear()
                         cache[key] = dump(payload).encode()
                     return app.response_class(cache[key], mimetype="application/json")
+            if op == "control":
+                resolve(c, b, user, role, p)
+                return {}
             if op == "events":
                 if wh and not one(
                     c,
@@ -318,6 +378,15 @@ def create(path=DB):
                 ):
                     raise PermissionError
                 return dict(
+                    previous=[]
+                    if wh
+                    else [
+                        dict(r)
+                        for r in c.execute(
+                            "select * from events where bid=? and item=? order by seq desc",
+                            (b["previous"], p["id"]),
+                        )
+                    ],
                     events=[
                         dict(r)
                         for r in c.execute(
@@ -325,7 +394,7 @@ def create(path=DB):
                             (bid, p["id"]),
                         )
                         if not wh or r["user"] == user
-                    ]
+                    ],
                 )
             if op == "review":
                 review(c, b, user, role, p)
@@ -334,6 +403,8 @@ def create(path=DB):
                 allow("finance")
                 if p["version"] != version:
                     raise RuntimeError("검토 변경 발생. 새로고침 후 확인하세요.")
+                if not one(c, "select 1 from items where bid=?", bid):
+                    fail("대조 대상이 없는 배치입니다. 일반 검토본을 만들 수 없습니다.")
                 name = f"MatchDesk-{bid}-{uuid.uuid4().hex[:12]}.xlsx"
                 with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
                     target = Path(tmp) / name
@@ -357,20 +428,23 @@ def create(path=DB):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["restore"]:
+        if len(sys.argv) != 4 or Path(sys.argv[2]).name != sys.argv[2]:
+            sys.exit("Usage: python src/app.py restore FILE.bak SHA256")
+        src = DB.parent / sys.argv[2]
+        prompt = "Current admin: " if DB.exists() else "Backup admin: "
+        try:
+            old = authenticated_restore(DB, src, sys.argv[3], getpass.getpass(prompt))
+        except (OSError, ValueError, sqlite3.Error) as exc:
+            sys.exit(f"Restore stopped: {exc}")
+        print("Restore verified. Server remains stopped.")
+        if old:
+            print("Previous backup:", old[0].name, old[1])
+        sys.exit()
+    if len(sys.argv) != 1:
+        sys.exit("Unknown command")
     if not DB.exists() or DB.stat().st_size == 0:
         init(DB, getpass.getpass("Initial admin password (12-128): "))
-    if sys.argv[1:2] == ["restore"]:
-        with db(DB) as c:
-            if not check_password_hash(
-                one(c, "select pw from users where name='admin'")[0],
-                getpass.getpass("Admin: "),
-            ):
-                sys.exit("Access denied")
-        src = DB.parent / Path(sys.argv[2]).name
-        if src.suffix != ".bak":
-            sys.exit("Expected .bak")
-        print(restore(DB, src, sys.argv[3]))
-        sys.exit()
     from waitress import serve
 
     print("http://127.0.0.1:8791")

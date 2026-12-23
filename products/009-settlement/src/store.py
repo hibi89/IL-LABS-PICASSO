@@ -79,6 +79,9 @@ def init(path, pw):
             "insert into policies values(1,10,'MD-1','MD-1','합성 정책')",
         ]:
             c.execute(stmt)
+        from continuity import setup_controls
+
+        setup_controls(c)
         account(c, "admin", "admin", pw, "setup")
 
 
@@ -96,6 +99,14 @@ def inspect_db(path):
                 count += 1
                 h.update(repr(tuple(r)).encode())
             hashes[t] = [count, h.hexdigest()]
+        for t in ("comparisons", "guards", "layouts"):
+            if one(c, "select 1 from sqlite_master where type='table' and name=?", t):
+                h = hashlib.sha256()
+                count = 0
+                for r in c.execute("select * from " + t + " order by rowid"):
+                    h.update(repr(tuple(r)).encode())
+                    count += 1
+                hashes[t] = [count, h.hexdigest()]
         from engine import summary
 
         for b in c.execute("select * from batches"):
@@ -132,18 +143,45 @@ def backup(path):
     return out, digest(out.read_bytes()), inspect_db(out)
 
 
+def authenticated_restore(path, src, sha, password):
+    """Authenticate against the live admin, or the verified backup on a clean installation."""
+    from werkzeug.security import check_password_hash
+
+    if src.suffix.lower() != ".bak" or not src.is_file() or src.is_symlink():
+        fail("지정한 백업 파일을 확인하세요.")
+    if digest(src.read_bytes()) != sha:
+        fail("백업 지문 불일치")
+    authority = path if path.exists() else src
+    if authority.stat().st_size == 0:
+        fail("빈 DB를 덮어쓸 수 없습니다.")
+    with db(authority) as c:
+        row = one(c, "select pw from users where name='admin' and role='admin'")
+        if not row or not check_password_hash(row[0], password):
+            raise PermissionError("관리자 인증 실패")
+    return restore(path, src, sha)
+
+
 def restore(path, src, sha):
     if digest(src.read_bytes()) != sha:
         fail("백업 지문 불일치")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if any(
+        path.with_name(path.name + s).exists() for s in ("-wal", "-shm", "-journal")
+    ):
+        fail("실행 중인 DB 또는 복구할 저널이 있습니다. 서버 상태를 확인하세요.")
     temp = path.with_name(uuid.uuid4().hex + ".sqlite")
-    shutil.copyfile(src, temp)
-    if digest(temp.read_bytes()) != sha or inspect_db(temp) != inspect_db(src):
-        fail("복원 검증 실패")
-    old = backup(path) if path.exists() else None
-    os.replace(temp, path)
-    with db(path, True) as c:
-        log(c, "admin", "오프라인 복원", sha=sha)
-    return old
+    try:
+        shutil.copyfile(src, temp)
+        if digest(temp.read_bytes()) != sha or inspect_db(temp) != inspect_db(src):
+            fail("복원 검증 실패")
+        with db(temp, True) as c:
+            log(c, "admin", "오프라인 복원", sha=sha)
+        inspect_db(temp)
+        old = backup(path) if path.exists() else None
+        os.replace(temp, path)
+        return old
+    finally:
+        temp.unlink(missing_ok=True)
 
 
 def load_items(c, bid, warehouse=None):
@@ -191,6 +229,14 @@ def review(c, b, user, role, p):
         or bid != one(c, "select max(id) from batches")[0]
     ):
         raise RuntimeError("새 버전이 있습니다. 새로고침 후 변경 이력을 확인하세요.")
+    if one(
+        c,
+        "select 1 from guards where bid=? and item=? and status!=?",
+        bid,
+        item,
+        "확인 완료",
+    ):
+        fail("원장 변경을 구매와 회계가 먼저 확인하세요.")
     reason = p["reason"].strip()
     proof = p.get("proof", "").strip()
     if not reason or max(len(reason), len(proof)) > 500:

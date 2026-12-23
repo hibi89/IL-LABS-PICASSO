@@ -52,6 +52,9 @@ def parse(kind, name, data, mapping=None):
     reader = csv.reader(io.StringIO(text, newline=""), strict=True)
     try:
         head = next(reader, [])
+        from columns import validate_mapping
+
+        validate_mapping(kind, name, head, mapping)
         names = [(mapping or {}).get(f, f) for f in fields]
         for f in names:
             if head.count(f) != 1 or names.count(f) != 1:
@@ -134,7 +137,12 @@ def compute(files, cut, box, maps):
         name, data = files[kind]
         rows, mapping = parse(kind, name, data, maps.get(kind))
 
+        included = sum(r["date"] <= cut for r in rows)
         meta[kind] = dict(
+            first_date=min((r["date"] for r in rows), default=None),
+            last_date=max((r["date"] for r in rows), default=None),
+            included=included,
+            excluded=len(rows) - included,
             file=name,
             sha256=digest(data),
             count=len(rows),
