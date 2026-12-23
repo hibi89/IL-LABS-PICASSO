@@ -1,4 +1,4 @@
-# RuleLens 1.0.0 · 재현
+# RuleLens 1.1.0 · 재현
 제품 디렉터리에서 Python 3.11.9 x64의 빈 가상환경을 사용한다. 셸은 PowerShell이다. 검증은 합성 자료로만 수행한다. 운영 폴더를 지정하지 않는다.
 
 ```powershell
@@ -24,7 +24,7 @@ src.accept는 actors의 개인 계정에 임시 암호를 발급하고 세 원�
 C:/RL/buildenv/Scripts/python.exe release/build_windows.py payload --work C:/RL/work --icon C:/RL/RuleLens.ico
 C:/RL/buildenv/Scripts/python.exe release/build_windows.py package --work C:/RL/work --out C:/RL/kit
 Expand-Archive C:/RL/kit/Delivery.zip C:/RL/check
-msiexec /a C:\RL\check\RuleLens-1.0.0-x64.msi /qn TARGETDIR=C:\RL\image
+msiexec /a C:\RL\check\RuleLens-1.1.0-x64.msi /qn TARGETDIR=C:\RL\image
 ```
 관리 이미지 추출 종료 코드 0 확인 후 installed.json의 설치 트리 상대경로와 파일 지문을 대조한다. MSI 패키지 ID와 빌드 시각은 달라질 수 있다. 실제 배포 전에는 새로운 제품 버전과 설치 ID를 발급하고 서명·업그레이드 및 제거 정책을 별도 검토한다.
 

@@ -54,7 +54,7 @@ def notices(target):
     shutil.copyfile(ROOT/"src/static/OFL.txt",target/"Pretendard.txt")
     for document in (RELEASE/"notices").glob("*.txt"):
         shutil.copyfile(document, target/document.name)
-    (target/"COMPONENTS.txt").write_text("RuleLens 1.0.0 | IL LABS\nPython "+sys.version.split()[0]+
+    (target/"COMPONENTS.txt").write_text("RuleLens 1.1.0 | IL LABS\nPython "+sys.version.split()[0]+
         " | Tcl/Tk 8.6 | SQLite | Pretendard Variable\nBuild and runtime packages\n"+"\n".join(items)+"\n",encoding="utf-8")
 
 
@@ -74,7 +74,7 @@ def package(work, out):
             raise RuntimeError("unexpected payload file "+p.name)
     manifest={p.relative_to(target).as_posix():checksum(p) for p in sorted(target.rglob("*")) if p.is_file()}
     (out/"installed.json").write_text(json.dumps(manifest,sort_keys=True,indent=2)+"\n",encoding="utf-8")
-    setup=media/"RuleLens-1.0.0-x64.msi"
+    setup=media/"RuleLens-1.1.0-x64.msi"
     make_msi(target,setup)
     shutil.copyfile(RELEASE/"Guide.html",media/"Guide.html")
     shutil.copyfile(RELEASE/"START.txt",media/"START.txt")

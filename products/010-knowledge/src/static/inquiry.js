@@ -102,7 +102,39 @@ async function lookup(){
     state.result=hit;draw(hit);
   }catch(err){if(n===state.request){put("result","");throw err}}
 }
+function overview(hit){
+  const a=hit.before,b=hit.after,p=hit.conditions;
+  if(!p||!a?.length)return null;
+  const comparison=p.mode==="COMPARE";
+  const single=a.length===1&&b.length===1;
+  const conflict=hit.status==="CONFLICT";
+  const fork=a.length===1&&b.length===2&&hit.links?.filter(l=>l.kind==="SPLIT"&&l.old_id===a[0].id).length===2;
+  if(!conflict&&!fork&&(hit.certainty!=="YES"||!(comparison?single:a.length===1)))return null;
+  const group=conflict?a:fork?b:a.concat(b);
+  if(!group.length||group.length>2||group.some(x=>!x.unit||!x.value||!/^[-]?\d{1,12}$/.test(x.value)))return null;
+  const same=single&&a[0].fact===b[0].fact&&a[0].unit===b[0].unit;
+  const pair=comparison&&single&&same&&hit.certainty==="YES";
+  if(comparison&&!pair&&!fork)return null;
+  
+  
+  const label=conflict?h`${a[0].title} · 적용 우선순위 확인 필요`:fork?h`${queryTitle(a[0])}에서 두 조항으로 분할`:pair?h`${a[0].title} · ${sourceFact(a[0])} → ${sourceFact(b[0])}`:h`${a[0].title} · ${sourceFact(a[0])}`;
+  const excerptLabel=r=>{
+    const terms=["취소","신청","통보","정산","반납","보고","등록","해지"].filter(term=>r.text.includes(term));
+    return terms.length===1?"“"+terms[0]+"”":r.fact;
+  };
+  const shortQuote=r=>r.text.length<=62&&!/[\r\n]/.test(r.text);
+  const subtitle=pair?h`${shortQuote(b[0])?b[0].text:queryTitle(a[0])+" → "+queryTitle(b[0])}`:fork?h`분할된 조항별 적용 조건을 원문에서 확인하세요.`:!conflict&&shortQuote(a[0])?a[0].text:hit.reason;
+  const chart=pair&&group.every(x=>x.unit==="DAY"&&Number(x.value)>0&&Number(x.value)<=31);
+  const max=chart?Math.max(...group.map(x=>Number(x.value))):0;
+  return h`<div class="insight"><div><h2>${label}</h2><p>${subtitle}</p></div>
+    <div class="numbers">${group.map((x,i)=>h`<div class="datum"><small>${conflict?scope(x)+" · "+x.number:fork?x.number+" · "+(excerptLabel(x)):((i?p.d2:p.d1)+" · "+x.number)}</small>${sourceFact(x)}
+    ${chart?h`<div class="ticks" aria-hidden="true">${Array.from({length:max},(_,j)=>h`<i class="${j<Number(x.value)?"filled":""}"></i>`)}</div>`:""}</div>`)}</div></div>`;
+}
 function summary(hit,actions=""){
+  const detail=overview(hit);
+  if(detail)return h`<section class="decision focus-result ${tone(hit)}"><div class="decision-label">${icon(message(hit)?"warning":"done",18)}<strong>${hit.label}</strong>${hit.match?h`<span class="marker">${hit.match}</span>`:""}</div>
+    ${detail}<div class="review-bar"><span>${icon(message(hit)?"lock":"file",16)} ${message(hit)?"확정 보류 · 소관 부서 확인 필요":state.record?"저장 시점 원문 · 읽기 전용":hit.conditions.mode==="COMPARE"?h`${getLabel(events,hit.conditions.event)} 기준　·　${hit.reason}`:"해당 시점에 적용되는 승인 원문"}</span><div class="actions">${actions}</div></div></section>`;
+
   return h`<div class="decision ${tone(hit)}"><div class="decision-body">
     <div class="decision-label">${icon(message(hit)?"warning":hit.certainty==="YES"?"done":"info",19)}
       <h2>${hit.label}</h2>${hit.match?h`<span class="marker">${hit.match}</span>`:""}</div>
@@ -128,7 +160,7 @@ function draw(hit, saved=false){
   }
   const compare=hit.conditions.mode==="COMPARE";
   put("result",h`${saved?conditionLine(hit):""}${summary(hit,actions(hit,saved))}
-    ${compare?comparePanel(hit):h`<div class="split"><section class="list-panel">
+    ${compare?comparePanel(hit):h`<div class="split ${hit.status==="CONFLICT"?"clash":rows.length===1?"singular":""}"><section class="list-panel">
       <div class="panel-title"><h3>적용 원문 <span class="count">${rows.length}</span></h3>
         <span>종료일 미포함</span></div><div class="table-wrap"><table class="results">
       ${th(["상태","규정·조 번호","제목","시행 구간","대상","담당"])}
@@ -181,12 +213,12 @@ function selectRow(index,saved=false){
 }
 function marked(part,key,idx,raw){
   const chunks=part?.diff?.[key]?.[idx];
-  return chunks?chunks.map(([v,on])=>on?(idx?h`<ins>${v}</ins>`:h`<del>${v}</del>`):v):raw;
+  return chunks?chunks.map(([v,on])=>on?(idx?h`<ins>${v}</ins>`:h`<strong class="previous-value">${v}</strong>`):v):raw;
 }
 function comparePanel(hit){
   const side=(rows,date,index)=>h`<section class="edition"><div class="panel-title">
       <h3>${index?"이후":"과거"} <span class="mono">${date}</span></h3>
-      <span>${index?"추가 표시 +":"삭제 표시 −"}</span></div>
+      <span>${index?"이후 시점 원문":"이전 시점 원문"}</span></div>
     ${rows.length?rows.map(r=>{
       const part=hit.parts.find(p=>p[index?"after":"before"]===r.id);
       const changes=Object.keys(part?.diff||{}).filter(k=>!["title","text"].includes(k));
@@ -199,7 +231,7 @@ function comparePanel(hit){
         <details><summary>원본과 승인 이력</summary>${trace(r,hit.approval)}</details></article>`;
     }):empty(index?"명시적 폐지":"도입 전","승인된 연결 근거는 아래에서 확인하세요.","diff")}
   </section>`;
-  return h`<div class="compare-grid">${side(hit.before,hit.conditions.d1,0)}${side(hit.after,hit.conditions.d2,1)}</div>
+  return h`<div class="compare-grid ${hit.before.length===1&&hit.after.length===2&&hit.links?.some(l=>l.kind==="SPLIT")?"branching":""}">${side(hit.before,hit.conditions.d1,0)}${side(hit.after,hit.conditions.d2,1)}</div>
     <div class="link-box"><b>${icon("diff")} 개정 근거</b>
     ${hit.links.length?hit.links.map(e=>h`<div class="link-item"><span>${e.old_id||"신설"} → ${e.new_id||"폐지"}</span>
       <span>${getLabel({SAME:"승계",SPLIT:"분할",MERGE:"통합",ADD:"신설",DROP:"폐지"},e.kind)} · ${e.review==="CONFIRMED"?"승인":"검토 대기"}</span>

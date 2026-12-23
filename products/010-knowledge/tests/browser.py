@@ -225,10 +225,22 @@ class Desk:
         self.hit("compare-date")
         p.locator(".compare-grid").wait_for()
         assert all(v in p.locator("#result").inner_text() for v in ("제4조","제7조","14","출장 목적","이동"))
-        assert p.locator("del").count()>0 and p.locator("ins").count()>0
+        def verify_comparison():
+            original=p.locator(".edition").first
+            current=p.locator(".edition").last
+            assert original.locator(".previous-value").count()>0 and current.locator("ins").count()>0
+            assert not p.locator(".edition del, .edition s").count()
+            assert original.locator("blockquote").text_content()=="출장 종료 후 14일 안에 영수증을 제출한다."
+            assert current.locator("blockquote").text_content()=="출장 종료 후 7일 안에 영수증과 출장 목적을 제출한다."
+            assert p.locator(".edition *").evaluate_all("els=>els.every(e=>!getComputedStyle(e).textDecorationLine.includes('line-through'))")
+            assert p.locator(".datum .metric").all_text_contents()==["14일","7일"]
+            assert p.locator(".ticks").first.locator(".filled").count()==14
+            assert p.locator(".ticks").last.locator(".filled").count()==7
+        verify_comparison()
         self.snap("06-compare")
         ref=self.save("chief")
         self.hit("theme")
+        verify_comparison()
         self.snap("07-dark")
         self.hit("theme")
         conflict=self.query("Q14")
@@ -245,6 +257,7 @@ class Desk:
         assert "청람열쇠" in self.query("Q21")
         self.login("chief")
         assert "14" in self.open_by_id(ref)
+        verify_comparison()
         self.snap("10-reopen")
         self.assert_public()
         return [ref,conflict_id,review_id]

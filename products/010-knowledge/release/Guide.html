@@ -1,10 +1,10 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RuleLens · 실무 안내</title>
 <style>*{box-sizing:border-box}body{margin:auto;max-width:1050px;padding:4% 6%;font:16px/1.8 "Malgun Gothic",sans-serif;color:#17263b;word-break:keep-all;overflow-wrap:anywhere}header{border-bottom:3px solid;padding-bottom:22px}header b,small,a{color:#315789}h1{font-size:36px;line-height:1.28;letter-spacing:-.05em}h2{border-top:1px solid #c2cede;margin-top:42px;padding-top:20px;font-size:23px}h3{margin-bottom:0}li{margin:10px 0}aside{background:#eef5fb;border-left:4px solid #3263a7;padding:14px 22px;margin:16px 0}nav{display:flex;gap:20px;flex-wrap:wrap;margin:15px 0}td,th{padding:10px;border-bottom:1px solid #dae1ec;text-align:left;vertical-align:top}th{min-width:114px}table{border-collapse:collapse;width:100%}code{font:15px Consolas;background:#eef2f7}strong{color:#134a8c}section{break-inside:avoid}@media print{nav{display:none}body{font-size:11pt}h2,h3{break-after:avoid}}</style>
-<header><b>IL LABS　 /　 RULELENS　 1.0.0</b><h1>문의 날짜와 규정 적용일이 다를 때</h1>원문 게시부터 회신 근거 인계, 장애 복원까지 한 대의 PC에서 처리하는 방법입니다.</header>
+<header><b>IL LABS　 /　 RULELENS　 1.1.0</b><h1>문의 날짜와 규정 적용일이 다를 때</h1>원문 게시부터 회신 근거 인계, 장애 복원까지 한 대의 PC에서 처리하는 방법입니다.</header>
 <nav><a href="#install">설치</a><a href="#data">원장 준비</a><a href="#go">게시 순서</a><a href="#read">문의 실습</a><a href="#safe">계정·복원</a><a href="#off">제거</a></nav>
 <h2 id="install">01　설치와 최초 설정</h2>
 <p>Windows 11 Pro x64, 메모리 16GB, SSD, 최신 Edge 또는 Chrome을 기준으로 합니다. 한 법인이 관리하는 전용 Windows 사용자 환경에서 5명이 한 명씩 교대합니다. 네트워크 공유 폴더와 동기화 폴더를 피하고 디스크 암호화와 잠금, 접근 제한을 먼저 적용하세요. 외부 서버·클라우드·추가 Python 설치가 필요하지 않습니다.</p>
-<ol><li>압축을 완전히 풀고 별도 신뢰 경로의 납품 지문과 대조합니다. PowerShell에서 <code>Get-FileHash .\RuleLens-1.0.0-x64.msi</code>를 사용합니다. 동봉 목록은 운송 중 손상 점검용입니다. 검수본은 미서명입니다. 보안 경고가 뜨면 우회하지 말고 조직 담당자에게 문의하세요.</li>
+<ol><li>압축을 완전히 풀고 별도 신뢰 경로의 납품 지문과 대조합니다. PowerShell에서 <code>Get-FileHash .\RuleLens-1.1.0-x64.msi</code>를 사용합니다. 동봉 목록은 운송 중 손상 점검용입니다. 검수본은 미서명입니다. 보안 경고가 뜨면 우회하지 말고 조직 담당자에게 문의하세요.</li>
 <li>MSI를 열고 시작 메뉴에서 IL LABS RuleLens를 실행합니다. 실행 위치는 <code>%LOCALAPPDATA%\Programs\IL-LABS\RuleLens</code>입니다. 전용 창에서 업무 화면 열기를 누르면 임의 포트의 127.0.0.1에 접속합니다. 다른 PC나 이전 주소를 사용하지 마세요.</li>
 <li>새 조직만 조직 만들기를 누릅니다. 기존 자료가 있다면 기존 백업에서 복원을 선택합니다. 조직명, 원장의 열람군과 각 개인 ID를 입력하세요. ID는 2~40자, 암호는 서로 다르게 12~128자로 정합니다. 배포용 기본 암호가 없습니다.</li></ol>
 <table><tr><th>역할</th><th>연습용 열람군</th><th>실제 권한</th></tr>
@@ -45,4 +45,4 @@
 <h2 id="off">06　보존을 결정한 뒤 제거</h2>
 <p>보존 시 최신 백업과 명부를 다른 보호 경로에서 재확인하고 시험 복원을 완료합니다. 각 사용자가 로그아웃하고 전용 창에서 종료를 누릅니다. Windows 설정의 앱 → 설치된 앱에서 IL LABS RuleLens를 제거합니다. <code>%LOCALAPPDATA%\IL-LABS\RuleLens\data</code>에는 업무 자료가 남습니다. 장치 키는 Windows 사용자에 묶이므로 이 폴더만 옮겨서는 복원되지 않습니다.</p>
 <p>폐기 시 보존 기간과 내부 승인을 확인한 담당자만 데이터 폴더, 다운로드 및 임시 사본, 백업과 키를 조직의 매체 폐기 절차로 처리합니다. 일반 삭제는 완전 소거를 보장하지 않습니다.</p>
-<small>IL LABS　/　RuleLens 1.0.0　 ·　내부 인수용　 ·　구성 요소 고지는 Notices 폴더에서 확인하세요.</small></html>
+<small>IL LABS　/　RuleLens 1.1.0　 ·　내부 인수용　 ·　구성 요소 고지는 Notices 폴더에서 확인하세요.</small></html>

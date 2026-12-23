@@ -1,4 +1,4 @@
-IL LABS RuleLens | 1.0.0
+IL LABS RuleLens | 1.1.0
 Local UI, original prism vector and generated sample policies. No remote fonts.
 Pretendard Variable — https://github.com/orioncactus/pretendard (Pretendard.txt)
 Python 3.11.9 and bundled components including libffi — https://www.python.org/downloads/release/python-3119/ (Python.txt)

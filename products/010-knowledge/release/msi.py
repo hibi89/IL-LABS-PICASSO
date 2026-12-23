@@ -4,14 +4,14 @@ import msilib as m
 from msilib import schema, sequence
 import uuid
 
-PRODUCT = "{6F008BBF-9B0E-49AB-AF99-A691058E49EA}"
+PRODUCT = "{F640CED0-D8A6-47F7-94C3-22409474AB47}"
 FAMILY = "{6E3B85CD-E564-4F45-B138-085769AD3BC9}"
 
 
 def make_msi(tree, dest):
     if dest.exists() or not m.AMD64:
         raise ValueError("new x64 installer path required")
-    db=m.init_database(str(dest),schema,"IL LABS RuleLens",PRODUCT,"1.0.0","IL LABS")
+    db=m.init_database(str(dest),schema,"IL LABS RuleLens",PRODUCT,"1.1.0","IL LABS")
     summary=db.GetSummaryInformation(2)
     summary.SetProperty(m.PID_WORDCOUNT,10)  # long names, compressed, standard user
     summary.SetProperty(m.PID_PAGECOUNT,500)
