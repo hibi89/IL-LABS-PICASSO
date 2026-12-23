@@ -1,8 +1,12 @@
 # IL LABS · Product Studio
 
-[009 MatchDesk 기획 시작](https://github.com/hibi89/IL-LABS-Product-Studio/blob/product/009/products/009-settlement/START.md) · [제작 기준](standards/README.md) · [인계 양식](templates/BRIEF.md)
+[009 MatchDesk 기획 기록](https://github.com/hibi89/IL-LABS-Product-Studio/blob/product/009/products/009-settlement/START.md) · [제작·독립 인수 기준](standards/README.md) · [기획 인계](templates/BRIEF.md) · [인수 기록](templates/REVIEW.md)
 
-main에는 관리 구조와 검수 완료본을 보관한다. 제품별 폴더는 등록부이며 기존 소스와 납품 파일은 이관하지 않았다. 작업은 product/번호 세 자리에서 진행하고 검수 후 해당 폴더만 병합한다. 완성 버전에 태그를 붙이고 병합된 작업 브랜치를 정리한다.
+시작할 때 웹GPT와 Codex는 `main`의 최신 [공통 기준](standards/README.md)을 읽고, 해당 `product/NNN` 브랜치에서 아래 표의 제품 폴더를 연다. 기획은 `HANDOFF.md`, 현재 인수 요청과 판정은 `review/ACCEPTANCE.md`의 마지막 회차에서 확인한다.
+
+웹GPT가 고정된 구현 커밋을 직접 실행한다. 일상적인 ZIP 전달은 생략한다. GitHub에는 공유 가능한 판정과 공개 재현만 남긴다.
+
+`main`은 관리 구조와 검수 완료본을 보관한다. 아래 제품 폴더는 등록부다. 기존 소스와 납품 파일은 이관하지 않았다. 검수와 승인 후 해당 제품 폴더만 병합하고 완성 버전에 태그를 붙인다. 작업 브랜치 정리는 별도 승인 범위에서 진행한다.
 
 번호 | 제품 | 아카이브 ID
 ---|---|---
