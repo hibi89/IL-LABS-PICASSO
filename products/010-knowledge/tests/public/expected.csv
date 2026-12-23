@@ -1,0 +1,41 @@
+case_id,status,before_ids,after_ids,certainty,reason
+Q01,FOUND,T1,,YES,종료일 기준 14일
+Q02,FOUND,T2,,YES,시행 당일 7일 및 목적
+Q03,FOUND,T2,,YES,초안과 미래판 배제
+Q04,REVIEW,,,NO,자료 기준일 이후의 사건
+Q05,NONE,,,NO,국내 조항으로 대체 금지
+Q06,MOVED_EDITED,T1,T2,YES,제4조에서 제7조로 이동 및 기한과 증빙 변경
+Q07,ADDED,,N1,YES,재사용한 제4조는 신설
+Q08,MOVED,B1,B2,YES,제5조에서 제9조로 문구 유지
+Q09,DELETED,P1,,YES,명시 폐지 근거 포함
+Q10,NONE,,,NO,폐지일 당일 현행 근거 없음
+Q11,FOUND,R1,,YES,동의어 주 1회
+Q12,EDITED,R1,R2,YES,번호 유지 주 1회에서 2회
+Q13,FOUND,H1,,YES,본사 일반 한도
+Q14,CONFLICT,H1|H2,,NO,두 한도 모두 제시
+Q15,FOUND,M1|M2,,YES,정규값 같고 두 출처 유지
+Q16,NONE,,,NO,공백 시작
+Q17,NONE,,,NO,공지 전 가려짐
+Q18,FOUND,C1,,YES,공지 당일부터 소급 근거 조회
+Q19,REVIEW,D1,,NO,경과조치 수동 검토
+Q20,NONE,,,NO,중립 응답
+Q21,FOUND,F2,,YES,허가된 현재판
+Q22,MOVED_EDITED,F1,F2,YES,허가된 비교
+Q23,NONE,,,NO,중립 응답
+Q24,NONE,,,NO,군 분리
+Q25,FOUND,S1,,YES,인사 열람군
+Q26,REVIEW,X1,X2|X3,NO,분할과 조건 분리 검토
+Q27,REVIEW,K1,K2,NO,연결 승인 대기
+Q28,REVIEW,V1|V2,,NO,같은 계보 효력 중복
+Q29,FOUND,V2,,YES,종료일 미포함
+Q30,UNCHANGED,E1,E1,YES,동일 원문
+Q31,REVIEW,,,NO,기준 사건 필요
+Q32,INVALID,,,NO,존재하지 않는 날짜
+Q33,FOUND,E1,,YES,사전 주제와 사건 일치
+Q34,REVIEW,T2,,NO,사전 밖 동일 조항 후보
+Q35,NONE,,,NO,사건 다름
+Q36,INVALID,,,NO,비교 방향 오류
+Q37,FOUND,T1,,YES,공백 정규화
+Q38,NONE,,,NO,중립 응답
+Q39,REVIEW,,,NO,대상 필요
+Q40,REVIEW,L1,L2,NO,연결과 중간 효력 근거 부족

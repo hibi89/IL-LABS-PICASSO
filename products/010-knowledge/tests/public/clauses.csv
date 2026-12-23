@@ -1,0 +1,30 @@
+id,doc,version,lineage,number,title,text,owner,locator,published,start,end,state,acl,topic,event,scope,fact,value,unit,review
+T1,여비,A,TR1,제4조,국내 출장,출장 종료 후 14일 안에 영수증을 제출한다.,총무,A-p2,2026-01-01,2026-01-01,2026-12-01,APPROVED,ALL,TRAVEL,TRIP_END,ALL,claim_days,14,DAY,OK
+T2,여비,B,TR1,제7조,국내 출장,출장 종료 후 7일 안에 영수증과 출장 목적을 제출한다.,총무,B-p3,2026-11-15,2026-12-01,2027-01-01,APPROVED,ALL,TRAVEL,TRIP_END,ALL,claim_days,7,DAY,OK
+T3,여비,C,TR1,제7조,국내 출장,출장 종료 후 5일 안에 영수증과 출장 목적을 제출한다.,총무,C-p3,2026-12-15,2027-01-01,,APPROVED,ALL,TRAVEL,TRIP_END,ALL,claim_days,5,DAY,OK
+TD,여비,D,TR1,제7조,국내 출장,출장 종료 후 3일 안에 제출한다.,총무,D-p3,2026-12-02,2026-12-03,,DRAFT,ALL,TRAVEL,TRIP_END,ALL,claim_days,3,DAY,OK
+N1,여비,B,G1,제4조,기념품,기념품은 행사당 한 개만 제공한다.,총무,B-p2,2026-11-15,2026-12-01,,APPROVED,ALL,GIFT,EVENT,ALL,gift_count,1,EA,OK
+R1,근무,A,RM,제2조,재택,재택 근무는 주 1회까지 허용한다.,인사,A-p1,2026-01-01,2026-01-01,2026-12-01,APPROVED,ALL,REMOTE,WORK,ALL,weekly,1,TIMES,OK
+R2,근무,B,RM,제2조,재택,재택 근무는 주 2회까지 허용한다.,인사,B-p1,2026-11-28,2026-12-01,,APPROVED,ALL,REMOTE,WORK,ALL,weekly,2,TIMES,OK
+B1,교통,A,BUS,제5조,교통비,대중교통 운임은 실비로 지급한다.,총무,A-p4,2026-01-01,2026-01-01,2026-10-01,APPROVED,ALL,TRANSIT,TRIP_END,ALL,bus,ACTUAL,MODE,OK
+B2,교통,B,BUS,제9조,교통비,대중교통 운임은 실비로 지급한다.,총무,B-p7,2026-09-20,2026-10-01,,APPROVED,ALL,TRANSIT,TRIP_END,ALL,bus,ACTUAL,MODE,OK
+P1,교통,A,PK,제8조,주차비,방문 주차비는 하루 1만원까지 지급한다.,총무,A-p5,2026-01-01,2026-01-01,2026-10-01,APPROVED,ALL,PARK,TRIP_END,ALL,parking,10000,KRW,OK
+H1,여비,A,HT,제8조,숙박비,숙박비는 1박 9만원까지 지급한다.,총무,A-p6,2026-01-01,2026-01-01,,APPROVED,ALL,HOTEL,TRIP_END,ALL,night,90000,KRW,OK
+H2,지점비용,V1,HTB,제2조,숙박비,숙박비는 1박 11만원까지 지급한다.,부산,V1-p1,2026-10-01,2026-10-01,,APPROVED,ALL,HOTEL,TRIP_END,BUSAN,night,110000,KRW,OK
+M1,복지,V1,MD,제3조,야근 식대,야근 식대 한도는 1만원이다.,인사,V1-p2,2026-01-01,2026-01-01,,APPROVED,ALL,MEAL,WORK,ALL,dinner,10000,KRW,OK
+M2,지점비용,V1,MDB,제3조,야근 식대,야근 식대는 10000원까지 지급한다.,부산,V1-p2,2026-01-01,2026-01-01,,APPROVED,ALL,MEAL,WORK,BUSAN,dinner,10000,KRW,OK
+E1,증빙,V1,RC,제1조,영수증,"영수증, 명세서 중 한 가지를 보관한다.",회계,V1-p1,2026-03-01,2026-03-01,,APPROVED,ALL,RECEIPT,CLAIM,ALL,proof,ONE,MODE,OK
+L1,복지,V1,LD,제6조,세탁비,세탁비 월 한도는 2만원이다.,총무,V1-p4,2026-01-01,2026-01-01,2026-11-01,APPROVED,ALL,LAUNDRY,CLAIM,ALL,laundry,20000,KRW,OK
+L2,복지,V2,LD,제6조,세탁비,세탁비 월 한도는 3만원이다.,총무,V2-p4,2026-11-20,2026-12-01,,APPROVED,ALL,LAUNDRY,CLAIM,ALL,laundry,30000,KRW,OK
+C1,통신,V1,COST,제1조,통신비,통신비는 월 4만원을 지원한다.,총무,V1-p1,2026-12-10,2026-11-01,,APPROVED,ALL,PHONE,CLAIM,ALL,phone,40000,KRW,OK
+D1,교육,V1,ED,제1조,수습 교육,수습 교육은 부칙의 기존 입사자 예외를 확인한다.,인사,V1-p1,2026-10-01,2026-10-01,,APPROVED,ALL,TRAIN,HIRE,ALL,training,,DAY,MANUAL
+F1,위임,A,AUTH1,제1조,결재 한도,청람열쇠 구매 전결은 500만원까지 허용한다.,회계,A-p1,2026-01-01,2026-01-01,2026-12-01,APPROVED,FIN,AUTH,ORDER,ALL,limit,5000000,KRW,OK
+F2,위임,B,AUTH1,제2조,결재 한도,청람열쇠 구매 전결은 300만원까지 허용한다.,회계,B-p2,2026-11-15,2026-12-01,,APPROVED,FIN,AUTH,ORDER,ALL,limit,3000000,KRW,OK
+S1,휴가,A,SP1,제2조,특별 휴가,은하표식 특별 휴가는 3일이다.,인사,A-p1,2026-01-01,2026-01-01,,APPROVED,HR,LEAVE,HIRE,ALL,days,3,DAY,OK
+X1,근무,A,FX,제10조,유연 근무,유연 근무 신청은 3일 전에 한다.,인사,A-p5,2026-01-01,2026-01-01,2026-12-01,APPROVED,ALL,FLEX,WORK,ALL,notice,3,DAY,OK
+X2,근무,B,FXA,제11조,유연 근무,유연 근무 신청은 2일 전에 한다.,인사,B-p5,2026-11-20,2026-12-01,,APPROVED,ALL,FLEX,WORK,ALL,notice,2,DAY,OK
+X3,근무,B,FXB,제12조,유연 근무,유연 근무 취소는 하루 전에 한다.,인사,B-p6,2026-11-20,2026-12-01,,APPROVED,ALL,FLEX,WORK,ALL,cancel,1,DAY,OK
+K1,기록,A,KEEP1,제5조,보관 기간,계약서 보관 기간은 3년이다.,총무,A-p3,2026-01-01,2026-01-01,2026-12-01,APPROVED,ALL,KEEP,CLAIM,ALL,years,3,YEAR,OK
+K2,기록,B,KEEP1,제5조,보관 기간,계약서 보관 기간은 5년이다.,총무,B-p3,2026-11-01,2026-12-01,,APPROVED,ALL,KEEP,CLAIM,ALL,years,5,YEAR,OK
+V1,이전,A,RELO,제8조,이전비,이전비는 10만원까지 지급한다.,인사,A-p4,2026-01-01,2026-01-01,2026-12-15,APPROVED,ALL,MOVE,HIRE,ALL,reloc,100000,KRW,OK
+V2,이전,B,RELO,제9조,이전비,이전비는 20만원까지 지급한다.,인사,B-p4,2026-12-01,2026-12-01,,APPROVED,ALL,MOVE,HIRE,ALL,reloc,200000,KRW,OK

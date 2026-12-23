@@ -1,0 +1,6 @@
+actor,role,groups
+staff,reader,ALL
+fin,reader,ALL|FIN
+writer,editor,ALL|FIN|HR
+chief,approver,ALL|FIN|HR
+ops,operator,
