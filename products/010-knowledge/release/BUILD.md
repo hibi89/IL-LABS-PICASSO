@@ -40,3 +40,6 @@ python -m tests.bench --exe $exe --out run/load --scale 1000
 
 ## 교차 실험
 A조는 조달 A에서 기존 방식 후 제품, B조는 교육 B에서 제품 후 기존 방식을 쓴다. 각 묶음 20건을 방식별로 수행한다. 진행자만 oracle과 세 원장을 보관한다. 기존 방식에는 각 열람군별 register, links와 Word로 연 텍스트만 제공한다. 수신자가 다시 열거나 근거 없음 확인 후 종료한다. timing에 구간별 인초와 오류 여부(1/0), 재열기 여부를 입력한다. 최초 구축·교육과 월 유지시간은 별도 합산하며 미참여·분모 0은 공란으로 둔다. 가격 계산은 research/pricing.md P3를 따른다.
+
+## R3 검토본의 추가 안내
+MSI 안에는 기본 설명서가 있다. 검토한 합성 실행 화면만 사용해 별도 빈 경로에 `python release/field_guide.py SCREEN_DIR NEW_GUIDE.html`을 실행한다. 개인 식별자·키·실원장 화면은 사용 금지. R3은 R2a ZIP의 Guide.html만 이 파일로 대체하고 START.txt에 위치를 덧붙인 다음 SHA256.txt를 다시 계산했다. 앱과 예제는 동일하다. research/cost.html은 로컬 검토용이다. 납품물에는 포함하지 않는다.
