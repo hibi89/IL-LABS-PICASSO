@@ -1,0 +1,451 @@
+{
+  "original": "de1d8dee65e56a05c52e6a230a86ccb4891d25191524225967712f26dcc08483",
+  "sameProjection": true,
+  "synthetic": true,
+  "samples": [
+    {
+      "views": 34,
+      "pendingAtFirstRead": 20,
+      "window": {
+        "olderMs": 30623,
+        "youngerMs": 10603,
+        "old": "expired",
+        "young": "saved"
+      },
+      "waiting": [
+        {
+          "pendingReads": 1,
+          "observedMs": 15.08
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.63
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.35
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.6
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 15.26
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.85
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.74
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.47
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.9
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.44
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.37
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.52
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.86
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 13.84
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 13.29
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.3
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.27
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.72
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.12
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.9
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.29
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 2.21
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.91
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.63
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.6
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.34
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.84
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.26
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.61
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.27
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.9
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.35
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 3.99
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.56
+        }
+      ]
+    },
+    {
+      "views": 34,
+      "pendingAtFirstRead": 20,
+      "window": {
+        "olderMs": 30636,
+        "youngerMs": 10609,
+        "old": "expired",
+        "young": "saved"
+      },
+      "waiting": [
+        {
+          "pendingReads": 1,
+          "observedMs": 10.85
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.14
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.14
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 15.5
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.04
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 12.36
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.47
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 13.06
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.56
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.52
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.46
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.49
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.59
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.82
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 14.53
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.03
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.63
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.84
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.61
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.16
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.73
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.3
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.91
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.46
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.88
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.67
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.26
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.68
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.26
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.77
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.51
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.5
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 2.09
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.39
+        }
+      ]
+    },
+    {
+      "views": 34,
+      "pendingAtFirstRead": 20,
+      "window": {
+        "olderMs": 30653,
+        "youngerMs": 10601,
+        "old": "expired",
+        "young": "saved"
+      },
+      "waiting": [
+        {
+          "pendingReads": 1,
+          "observedMs": 12.66
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 14.14
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.43
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.6
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.95
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.39
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.65
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.09
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.23
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 13.62
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.42
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.77
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.03
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 10.87
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.95
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.82
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 13.26
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.88
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 9.55
+        },
+        {
+          "pendingReads": 1,
+          "observedMs": 11.5
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.7
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.67
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.37
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.77
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.29
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.72
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.3
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.31
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.41
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.33
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.37
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.36
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 1.47
+        },
+        {
+          "pendingReads": 0,
+          "observedMs": 5.27
+        }
+      ]
+    }
+  ]
+}

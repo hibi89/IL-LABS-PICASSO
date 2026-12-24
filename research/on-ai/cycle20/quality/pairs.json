@@ -1,0 +1,402 @@
+{
+  "node": "v24.22.3",
+  "pairs": [
+    {
+      "name": "interrupt",
+      "order": "AAABB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "AABAB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "AABBA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "ABAAB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "ABABA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "ABBAA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "BAAAB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "BAABA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "BABAA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "interrupt",
+      "order": "BBAAA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "AAABB",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "AABAB",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "AABBA",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "ABAAB",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "ABABA",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "ABBAA",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "BAAAB",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "BAABA",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "BABAA",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "partial",
+      "order": "BBAAA",
+      "same": 0,
+      "fresh": 1,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "two-independent",
+      "order": "AABB",
+      "same": 1,
+      "fresh": 1,
+      "secondYesNoNewWrites": 2
+    },
+    {
+      "name": "two-independent",
+      "order": "ABAB",
+      "same": 1,
+      "fresh": 1,
+      "secondYesNoNewWrites": 2
+    },
+    {
+      "name": "two-independent",
+      "order": "ABBA",
+      "same": 1,
+      "fresh": 1,
+      "secondYesNoNewWrites": 2
+    },
+    {
+      "name": "two-independent",
+      "order": "BAAB",
+      "same": 1,
+      "fresh": 1,
+      "secondYesNoNewWrites": 2
+    },
+    {
+      "name": "two-independent",
+      "order": "BABA",
+      "same": 1,
+      "fresh": 1,
+      "secondYesNoNewWrites": 2
+    },
+    {
+      "name": "two-independent",
+      "order": "BBAA",
+      "same": 1,
+      "fresh": 1,
+      "secondYesNoNewWrites": 2
+    },
+    {
+      "name": "hangup",
+      "order": "AABB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "hangup",
+      "order": "ABAB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "hangup",
+      "order": "ABBA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "hangup",
+      "order": "BAAB",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "hangup",
+      "order": "BABA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    },
+    {
+      "name": "hangup",
+      "order": "BBAA",
+      "same": 1,
+      "fresh": 0,
+      "secondYesNoNewWrites": 1
+    }
+  ],
+  "tally": {
+    "afterPairs": {
+      "schema": "second-count.reviews.v1",
+      "samePending": 22,
+      "sameReviewed": 0,
+      "newPending": 16,
+      "newReviewed": 0
+    },
+    "replaysRefusedAfterServerReopen": 64,
+    "window": {
+      "olderMs": 30623,
+      "youngerMs": 10603,
+      "old": "expired",
+      "young": "saved"
+    },
+    "redial": {
+      "newCallFirstYesSaved": false,
+      "afterNewProposalAndYes": 1,
+      "approvedActions": 0
+    },
+    "final": {
+      "schema": "second-count.reviews.v1",
+      "samePending": 24,
+      "sameReviewed": 0,
+      "newPending": 16,
+      "newReviewed": 0
+    }
+  },
+  "settling": [
+    {
+      "pendingReads": 1,
+      "observedMs": 15.08
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 10.63
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.35
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 9.6
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 15.26
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 10.85
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 9.74
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 10.47
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.9
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 10.44
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 11.37
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.52
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.86
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 13.84
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 13.29
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.3
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 11.27
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.72
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 12.12
+    },
+    {
+      "pendingReads": 1,
+      "observedMs": 11.9
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.29
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 2.21
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.91
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.63
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.6
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.34
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.84
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.26
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.61
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.27
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.9
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.35
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 3.99
+    },
+    {
+      "pendingReads": 0,
+      "observedMs": 1.56
+    }
+  ],
+  "scope": "Signed loopback only with local training records. Different call IDs, no live speech or subscriber identity.",
+  "source": {
+    "digest": "bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8",
+    "compared": 35,
+    "script": "df3a944c25e0fd71567f09cfc7dd4264d7c36678d157233c08823925a5ff91bf",
+    "plan": "11a605625c334506d5ebe04e76346323a68df66bfc6623e718df11984d8ee424"
+  }
+}
