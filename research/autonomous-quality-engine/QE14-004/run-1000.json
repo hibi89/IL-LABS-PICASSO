@@ -1,0 +1,362 @@
+{
+  "actions": 20,
+  "calls": 41,
+  "closed": true,
+  "cpu_ns": 343750000,
+  "engine": "1d2979412227b53b6d7a51c7727ae6ce4d040598c7a49df6079a9da473df0a24",
+  "engine_script": "ad9d0e093067caffd1bd50d32162aea8b54a0b538375a79ded3edaed12224ef5",
+  "evidence": "b5f578d3759e05ff022ae2b1f2f7062b0056a92b78b2fd943ec7067953db7ad4",
+  "initial_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+  "interrupted": [
+    61,
+    62
+  ],
+  "not_run": [],
+  "peak_bytes": 31694848,
+  "probes": 21,
+  "processes": 42,
+  "python": "3.11.9",
+  "reason": "confirmed",
+  "row_path": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1000,
+    1000,
+    1000,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001
+  ],
+  "rows_a": 1000,
+  "rows_b": 1,
+  "sources": {
+    "example": "2d478fedc69925538480178f2beeb35c42d10adccfa78cfa8c48272c828bc971",
+    "independent": "dc39eae16c4e99997b9ae7f52782050fa9e6bf085b2803b3063983642d2c9cce",
+    "manual": "c7d19d2356a29dc72bfbca1bae78f6f3e97008fdca28e350288453295bacc580"
+  },
+  "sqlite": "3.45.1",
+  "status": "PASS",
+  "steps_ns": [
+    420779000,
+    372862600,
+    482307000,
+    366240700,
+    443549500,
+    365515400,
+    550498700,
+    444663200,
+    498309700,
+    392309800,
+    565888600,
+    389853800,
+    692328000,
+    363785800,
+    502518100,
+    355770500,
+    683216800,
+    628723000,
+    657823100,
+    688428300,
+    691625100,
+    778525900,
+    595410300,
+    625840000,
+    487165200,
+    709411200,
+    649137100,
+    1067024200,
+    565725700,
+    1099007800,
+    659917600,
+    1060160200,
+    617123600,
+    1065868700,
+    588553500,
+    983331600,
+    675099600,
+    1248580400,
+    477278900,
+    1437835400,
+    640995400,
+    1298999500
+  ],
+  "trace": [
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "invalid",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "REJECTED",
+        "point": "422"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "duplicate",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "REJECTED",
+        "point": "422"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "mismatch",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "REJECTED",
+        "point": "not_committed"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "preview-a",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "cancel",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "CANCELLED",
+        "point": "first_row"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "logging",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "CANCELLED",
+        "point": "before_commit"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "id": "lost-before",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "INTERRUPTED",
+        "point": "first_row"
+      },
+      "state_id": "68dd39e12e2ee70021d3c451b771650428d438ee1550d743583524a8b200fda0",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "7cbc7cce7618944b2a637fb2daa000b0b4f42e3855019e77ffeb54a7b2531ca2",
+      "id": "lost-after",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "INTERRUPTED",
+        "point": "commit"
+      },
+      "state_id": "7cbc7cce7618944b2a637fb2daa000b0b4f42e3855019e77ffeb54a7b2531ca2",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "7cbc7cce7618944b2a637fb2daa000b0b4f42e3855019e77ffeb54a7b2531ca2",
+      "id": "same-batch",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "already_present"
+      },
+      "state_id": "7cbc7cce7618944b2a637fb2daa000b0b4f42e3855019e77ffeb54a7b2531ca2",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "7cbc7cce7618944b2a637fb2daa000b0b4f42e3855019e77ffeb54a7b2531ca2",
+      "id": "preview-b",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "7cbc7cce7618944b2a637fb2daa000b0b4f42e3855019e77ffeb54a7b2531ca2",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "529887f14a9ce81dc09e5ea4d7956cf75a9d2da53f2ce78fa334767989f9afac",
+      "id": "migrate-b",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "529887f14a9ce81dc09e5ea4d7956cf75a9d2da53f2ce78fa334767989f9afac",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "a59d69a79f854781d372916633a239cbb684fc529c4a51e1e2972c63e59e196f",
+      "id": "backup",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "a59d69a79f854781d372916633a239cbb684fc529c4a51e1e2972c63e59e196f",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "5f488d82cf0265864b89f9f38e4d8efe31a485e0f6f86fb494fb2e489d0a5693",
+      "id": "restore-now",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "5f488d82cf0265864b89f9f38e4d8efe31a485e0f6f86fb494fb2e489d0a5693",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "5f488d82cf0265864b89f9f38e4d8efe31a485e0f6f86fb494fb2e489d0a5693",
+      "id": "same",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "5f488d82cf0265864b89f9f38e4d8efe31a485e0f6f86fb494fb2e489d0a5693",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "63bee9783bd876b13554d8367a78503c3b6d97e79578933680745d882f0f4061",
+      "id": "edit-live",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "63bee9783bd876b13554d8367a78503c3b6d97e79578933680745d882f0f4061",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "63bee9783bd876b13554d8367a78503c3b6d97e79578933680745d882f0f4061",
+      "id": "retry-edit",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "63bee9783bd876b13554d8367a78503c3b6d97e79578933680745d882f0f4061",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "63bee9783bd876b13554d8367a78503c3b6d97e79578933680745d882f0f4061",
+      "id": "stale",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "REJECTED",
+        "point": "409"
+      },
+      "state_id": "63bee9783bd876b13554d8367a78503c3b6d97e79578933680745d882f0f4061",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "00d1c13b9a6c17d146c1157798a77a369a980dde85dd7045dca6eb3c7a11cda8",
+      "id": "restore-point",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "00d1c13b9a6c17d146c1157798a77a369a980dde85dd7045dca6eb3c7a11cda8",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "00d1c13b9a6c17d146c1157798a77a369a980dde85dd7045dca6eb3c7a11cda8",
+      "id": "different",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "REJECTED",
+        "point": "different"
+      },
+      "state_id": "00d1c13b9a6c17d146c1157798a77a369a980dde85dd7045dca6eb3c7a11cda8",
+      "state_matches": true,
+      "status": "PASS"
+    },
+    {
+      "expected_id": "d7ecb714bf83b95e5964cc12250133ca69f6f868f4b037ef3308899abf0e62e5",
+      "id": "edit-copy",
+      "reason": "confirmed",
+      "reply_matches": true,
+      "response": {
+        "kind": "APPLIED",
+        "point": "done"
+      },
+      "state_id": "d7ecb714bf83b95e5964cc12250133ca69f6f868f4b037ef3308899abf0e62e5",
+      "state_matches": true,
+      "status": "PASS"
+    }
+  ],
+  "verdict": "PASS",
+  "wall_ns": 28052294400,
+  "worker_ns": 22796875000,
+  "worker_peak": 37855232
+}
