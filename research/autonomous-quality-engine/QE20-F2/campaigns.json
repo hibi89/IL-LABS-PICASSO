@@ -1,0 +1,333 @@
+{
+  "original": {
+    "status": "OBSERVED_PASS",
+    "counts": {
+      "PASS": 64
+    },
+    "costs": {
+      "calls": 65,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "budget": 112,
+      "remaining": 47,
+      "callback_ns": 63199000,
+      "callback_cpu_ns": 78125000
+    },
+    "minimum": null,
+    "repair": null,
+    "plan_id": "e71555e5a4d027dda5d3c2a5be94bef100ee32dc13c95d5938e21b3f081a91e7",
+    "evidence_id": "60278a00b1579c9ea0660ee54dcd3b9fd8d7da70b672a1486dc9504e1e71d8f7",
+    "result_id": "b80e27c96df59c95c64d854e45e6757b915bc72f96975b99ea0d50838e04c856",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "e71555e5a4d027dda5d3c2a5be94bef100ee32dc13c95d5938e21b3f081a91e7",
+      "evidence_id": "a8a9375c484104447eddbe5419d63bbf2611e238ed6c254581f3dca403ea7a98",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "OBSERVED_PASS",
+      "section": "final",
+      "calls": 65,
+      "checked_records": 65,
+      "plan_id": "e71555e5a4d027dda5d3c2a5be94bef100ee32dc13c95d5938e21b3f081a91e7",
+      "evidence_id": "60278a00b1579c9ea0660ee54dcd3b9fd8d7da70b672a1486dc9504e1e71d8f7",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 0,
+    "flags": 0
+  },
+  "mutation": {
+    "status": "HOLD",
+    "counts": {
+      "FAIL": 16,
+      "PASS": 48
+    },
+    "costs": {
+      "calls": 94,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5,
+        "verification": 24
+      },
+      "budget": 112,
+      "remaining": 18,
+      "callback_ns": 3657115200,
+      "callback_cpu_ns": 390625000
+    },
+    "minimum": {
+      "reason": "reproduced",
+      "case": {
+        "korean": false,
+        "narrow": false,
+        "reverse": false,
+        "second": false,
+        "late": true,
+        "blank": false
+      },
+      "changes": [
+        "late"
+      ],
+      "minimality": "smallest_within_changes",
+      "calls": 5,
+      "scope": "144f99c77b284d6083c3adcbb773c6b23530e5fd363a65ea561c99ec469b197c",
+      "trials": [
+        {
+          "phase": "control",
+          "changes": [],
+          "case_id": "d97d825a53df203bf63f1a7b2ca4a91c1d34de07eec2d002babe00de49299d99",
+          "observed": false
+        },
+        {
+          "phase": "original",
+          "changes": [
+            "korean",
+            "late",
+            "narrow",
+            "second"
+          ],
+          "case_id": "ce34a36ba196289e3ad02b54291552e150f70eee289fdf25361c4d73656d130d",
+          "observed": true
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "korean"
+          ],
+          "case_id": "51a556699f61111494667390f5c7a35e25cec84d6b80a17770ac589f3787371c",
+          "observed": false
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "late"
+          ],
+          "case_id": "daed8de344211770c7b26edb6962068ce607f92743882bc636a70ca9e6573767",
+          "observed": true
+        },
+        {
+          "phase": "replay",
+          "changes": [
+            "late"
+          ],
+          "case_id": "daed8de344211770c7b26edb6962068ce607f92743882bc636a70ca9e6573767",
+          "observed": true
+        }
+      ],
+      "impact": null,
+      "signals": []
+    },
+    "repair": {
+      "status": "VERIFIED_CANDIDATE",
+      "before": "5974a8ff34db41ca43ce609143aeeb53a295ccbba390180f56da0f82b3453118",
+      "after": "ba31da1e010af73a616f1cb0cc55ce59a9b6eab0eb321f89ba4a259bff7c0d27",
+      "suite_id": "fa63da3c26e5f421da6975b66c73fb18e7f9a1f1b057d88fdaa4a721babbbafe",
+      "unchanged": true,
+      "integrity": true,
+      "stable": true,
+      "reproduced": true,
+      "calls": 24,
+      "observations": [
+        [
+          {
+            "id": "late",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "731755843b0eb877d8119bd2ca7a456c86c7b069c571dd136c42c02c5ec78a94"
+          },
+          {
+            "id": "one",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "5d57350e534c7cdb2253793880e9862ae2dd95718a48f82842f1a15bb135091c"
+          },
+          {
+            "id": "none",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "c37dfd86f744206a1d139ce289ab9a28e0c85f82139240584f1bdd266a000c20"
+          },
+          {
+            "id": "order",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2c13544e88ad59225c02ea79012c0e5e0c95636a4c3a68bcdf51ce996e2b293a"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          },
+          {
+            "id": "cap",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          }
+        ],
+        [
+          {
+            "id": "late",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "24869b75e7bd96cd8dbcd5eca6168de179de3c663b99f81207273b86159a6444"
+          },
+          {
+            "id": "one",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          },
+          {
+            "id": "none",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "c37dfd86f744206a1d139ce289ab9a28e0c85f82139240584f1bdd266a000c20"
+          },
+          {
+            "id": "order",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2c13544e88ad59225c02ea79012c0e5e0c95636a4c3a68bcdf51ce996e2b293a"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          },
+          {
+            "id": "cap",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          }
+        ],
+        [
+          {
+            "id": "late",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "731755843b0eb877d8119bd2ca7a456c86c7b069c571dd136c42c02c5ec78a94"
+          },
+          {
+            "id": "one",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "5d57350e534c7cdb2253793880e9862ae2dd95718a48f82842f1a15bb135091c"
+          },
+          {
+            "id": "none",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "c37dfd86f744206a1d139ce289ab9a28e0c85f82139240584f1bdd266a000c20"
+          },
+          {
+            "id": "order",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2c13544e88ad59225c02ea79012c0e5e0c95636a4c3a68bcdf51ce996e2b293a"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          },
+          {
+            "id": "cap",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          }
+        ],
+        [
+          {
+            "id": "late",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "24869b75e7bd96cd8dbcd5eca6168de179de3c663b99f81207273b86159a6444"
+          },
+          {
+            "id": "one",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          },
+          {
+            "id": "none",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "c37dfd86f744206a1d139ce289ab9a28e0c85f82139240584f1bdd266a000c20"
+          },
+          {
+            "id": "order",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2c13544e88ad59225c02ea79012c0e5e0c95636a4c3a68bcdf51ce996e2b293a"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          },
+          {
+            "id": "cap",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "b39e7684f2ee825738dcff3a454ce40eed8ff5a5a460db9dc226695124506a5c"
+          }
+        ]
+      ],
+      "merged": false,
+      "impact": {
+        "status": "UNASSESSED",
+        "reason": "source_unavailable"
+      }
+    },
+    "plan_id": "399286acbbba363679961b09910dc4bdb966511c46cb40e2df4cc0eb9c22d162",
+    "evidence_id": "d2960ccf096b9faff0542ef1f2fc2aed25b38821a3a0ff6d5056a8148786c1be",
+    "result_id": "0d4db34ac73ea7c195b881505129fbaab7256bfbadaea63006d2750fc589d833",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "399286acbbba363679961b09910dc4bdb966511c46cb40e2df4cc0eb9c22d162",
+      "evidence_id": "613403558f67b7164a3fa7f61a0977085e6793c404121e537ee76af2b5fe91a2",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "HOLD",
+      "section": "final",
+      "calls": 94,
+      "checked_records": 94,
+      "plan_id": "399286acbbba363679961b09910dc4bdb966511c46cb40e2df4cc0eb9c22d162",
+      "evidence_id": "d2960ccf096b9faff0542ef1f2fc2aed25b38821a3a0ff6d5056a8148786c1be",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 24,
+    "flags": 0
+  }
+}
