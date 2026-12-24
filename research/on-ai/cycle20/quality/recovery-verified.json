@@ -1,0 +1,12 @@
+{
+  "sha256": "97b811c50102b92aaf773a037c1a493c52ab1954c1d3f50724183535ac03d07c",
+  "regenerated": [
+    "snapshot",
+    "all",
+    "faults",
+    "delayed",
+    "catchup"
+  ],
+  "using": "3.11.9",
+  "cleanExtract": true
+}

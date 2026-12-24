@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "name": "Components-20.zip",
+    "entries": 66,
+    "length": 320006,
+    "sha256": "685b102398b5249bd42d409d9919f67b0d4921c47d980d2ab71ba94f0ddef9db"
+  },
+  "components": {
+    "unique": 70,
+    "positions": 91,
+    "verified": 70,
+    "observed": 66,
+    "files": 6603,
+    "absent": 2,
+    "differences": 0,
+    "noticeTexts": 48
+  },
+  "included": 68,
+  "upstream": 2,
+  "upstreamCommit": "b0a9dd9ceda36f63e2326ce530c10e6916f4b8a2"
+}
