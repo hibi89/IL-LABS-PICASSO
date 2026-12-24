@@ -147,6 +147,7 @@ def broad(rows):
             yield k+'_duplicate',copy,True
 
 def benchmark(out):
+    from tests.qe_reasons import reasons
     with tempfile.TemporaryDirectory() as temp:
         folder=Path(temp)/'accept'
         run(FIX,folder)
@@ -174,13 +175,15 @@ def benchmark(out):
             combined_v2=old or extra or general_report['verdict']=='HOLD'
             check=consistency(rows)
             final=combined_v2 or check['verdict']=='HOLD'
-            results.append(dict(final=final, consistency_cases=check['next_cases'],name=name,defect=broken,old_detected=old,extra_detected=extra,
+            why=reasons(rows)
+            results.append(dict(after=final or why["verdict"]=="HOLD",reason_cases=why["next_cases"],
+                                final=final, consistency_cases=check['next_cases'],name=name,defect=broken,old_detected=old,extra_detected=extra,
                                 combined_v2=combined_v2, general_cases=general_report['next_cases'],
                                 combined=old or extra,details=report['next_cases']))
         (out/'comparison.json').write_text(pretty(results),encoding='utf-8')
         print('Public',base,'Probes',len(results),'Old',sum(x['old_detected'] for x in results),
-              'Final',sum(x['final'] for x in results), flush=True)
-        assert not any(x['final'] for x in results if not x['defect'])
+              'Before',sum(x['final'] for x in results),'After',sum(x['after'] for x in results), flush=True)
+        assert not any(x['after'] for x in results if not x['defect'])
 
 
 def live(out):

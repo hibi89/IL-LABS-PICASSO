@@ -5,12 +5,13 @@ from pathlib import Path
 
 from quality_engine.contracts import pretty
 from tests.qe_pilot import FIX, consistency, extract, general, grade, judge, target
+from tests.qe_reasons import reasons
 
 
 def review(file):
     grade(FIX,file)
     rows=json.loads(file.read_bytes())
-    reports=[judge(target(),extract(rows)),general(rows),consistency(rows)]
+    reports=[judge(target(),extract(rows)),general(rows),consistency(rows),reasons(rows)]
     return {str(r['axes'][0])+'-'+str(n):r['next_cases'] for n,r in enumerate(reports)}
 
 
