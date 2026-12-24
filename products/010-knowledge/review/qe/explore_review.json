@@ -1,0 +1,144 @@
+[
+  {
+    "index": 12,
+    "case": "Q02",
+    "old": {
+      "status": "FOUND",
+      "reason": "현재 열람 범위에서 적용되는 승인 근거입니다.",
+      "before_ids": [
+        "T2"
+      ],
+      "after_ids": [],
+      "label": "근거 확인"
+    },
+    "new": {
+      "status": "FOUND",
+      "reason": "현재 열람 범위에서 적용되는 승인 근거입니다.",
+      "before_ids": [
+        "T2"
+      ],
+      "after_ids": [],
+      "label": "근거 확인"
+    }
+  },
+  {
+    "index": 40,
+    "case": "Q03",
+    "old": {
+      "status": "FOUND",
+      "reason": "현재 열람 범위에서 적용되는 승인 근거입니다.",
+      "before_ids": [
+        "T2"
+      ],
+      "after_ids": [],
+      "label": "근거 확인"
+    },
+    "new": {
+      "status": "FOUND",
+      "reason": "현재 열람 범위에서 적용되는 승인 근거입니다.",
+      "before_ids": [
+        "T2"
+      ],
+      "after_ids": [],
+      "label": "근거 확인"
+    }
+  },
+  {
+    "index": 124,
+    "case": "Q06",
+    "old": {
+      "status": "MOVED_EDITED",
+      "reason": "조 번호와 제목·본문 또는 조건이 함께 바뀌었습니다.",
+      "before_ids": [
+        "T1"
+      ],
+      "after_ids": [
+        "T2"
+      ],
+      "label": "이동 · 문구 변경"
+    },
+    "new": {
+      "status": "MOVED_EDITED",
+      "reason": "조 번호와 제목·본문 또는 조건이 함께 바뀌었습니다.",
+      "before_ids": [
+        "T1"
+      ],
+      "after_ids": [
+        "T2"
+      ],
+      "label": "이동 · 문구 변경"
+    }
+  },
+  {
+    "index": 138,
+    "case": "Q08",
+    "old": {
+      "status": "MOVED",
+      "reason": "내용은 같고 조 번호가 바뀌었습니다.",
+      "before_ids": [
+        "B1"
+      ],
+      "after_ids": [
+        "B2"
+      ],
+      "label": "이동"
+    },
+    "new": {
+      "status": "UNCHANGED",
+      "reason": "번호와 내용이 같습니다. 선택한 양쪽 근거를 확인하세요.",
+      "before_ids": [
+        "T1"
+      ],
+      "after_ids": [
+        "T1"
+      ],
+      "label": "변경 없음"
+    }
+  },
+  {
+    "index": 152,
+    "case": "Q07",
+    "old": {
+      "status": "ADDED",
+      "reason": "최초 도입을 승인한 연결을 확인했습니다.",
+      "before_ids": [],
+      "after_ids": [
+        "N1"
+      ],
+      "label": "신설"
+    },
+    "new": {
+      "status": "ADDED",
+      "reason": "최초 도입을 승인한 연결을 확인했습니다.",
+      "before_ids": [],
+      "after_ids": [
+        "N1"
+      ],
+      "label": "신설"
+    }
+  },
+  {
+    "index": 166,
+    "case": "Q09",
+    "old": {
+      "status": "DELETED",
+      "reason": "후속 조항 없이 폐지한 승인 이력을 확인했습니다.",
+      "before_ids": [
+        "P1"
+      ],
+      "after_ids": [],
+      "label": "폐지"
+    },
+    "new": {
+      "status": "UNCHANGED",
+      "reason": "번호와 내용이 같습니다. 선택한 양쪽 근거를 확인하세요.",
+      "before_ids": [
+        "T1"
+      ],
+      "after_ids": [
+        "T1"
+      ],
+      "label": "변경 없음"
+    }
+  }
+]
