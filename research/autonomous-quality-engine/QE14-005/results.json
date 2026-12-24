@@ -1,0 +1,3261 @@
+{
+  "python": "3.11.9",
+  "engine": "c4b699114edd654a0cc36ad1d06c310e769d4c1892e2c3bddf6002df167751c8",
+  "scope": {
+    "package": "a4e37f79b1b1ad16c6a14068fe45a4a65edf6ecd1b403e053113f74de68093a2",
+    "independent": "dc39eae16c4e99997b9ae7f52782050fa9e6bf085b2803b3063983642d2c9cce",
+    "example": "2d478fedc69925538480178f2beeb35c42d10adccfa78cfa8c48272c828bc971",
+    "manual": "c7d19d2356a29dc72bfbca1bae78f6f3e97008fdca28e350288453295bacc580"
+  },
+  "trials": [
+    {
+      "rep": 0,
+      "case": "edit",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 11069000
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1561800,
+          "end": 25895300
+        }
+      ],
+      "locks": {
+        "left": 1448400,
+        "right": 25554700
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "6a8fb0719da10efb4e91dab060a6d6a9fa436348e753bccd8d8fb983d6398bd4",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 8128100,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        462430700,
+        412812400,
+        362482900,
+        961171400,
+        400608400,
+        392409100,
+        423228000,
+        356791200,
+        462010900
+      ],
+      "worker_ns": 3609375000,
+      "child_peak": 29679616,
+      "wall_ns": 4389844500,
+      "parent_ns": 140625000,
+      "peak": 28143616
+    },
+    {
+      "rep": 0,
+      "case": "duplicate",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 8359400
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 1127200,
+          "end": 21382500
+        }
+      ],
+      "locks": {
+        "left": 1033700,
+        "right": 21208800
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "d55423f554cf9a9658f99347d01def162b99f17c8a75e8d4c0613f82cf469cfa",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2039500,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        455148500,
+        465417000,
+        355090700,
+        987165800,
+        346644500,
+        307443400,
+        337184000,
+        299077100,
+        298477900
+      ],
+      "worker_ns": 3234375000,
+      "child_peak": 29212672,
+      "wall_ns": 4032203600,
+      "parent_ns": 109375000,
+      "peak": 29544448
+    },
+    {
+      "rep": 0,
+      "case": "approve",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9466100
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1218100,
+          "end": 18642600
+        }
+      ],
+      "locks": {
+        "left": 1118500,
+        "right": 18477800
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "5feb573098dfebd3e3150cc9846fb60b0f4df33d92f5e15015772139db9e7f32",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 1948100,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        332534700,
+        332881600,
+        352412200,
+        824665900,
+        293396300,
+        306802100,
+        343584900,
+        318293900,
+        301236100
+      ],
+      "worker_ns": 2828125000,
+      "child_peak": 29380608,
+      "wall_ns": 3547369800,
+      "parent_ns": 125000000,
+      "peak": 29634560
+    },
+    {
+      "rep": 0,
+      "case": "after",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 10712700
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1272400,
+          "end": 12077600
+        }
+      ],
+      "locks": {
+        "left": 1176700,
+        "right": 11826700
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "dcb7c77f1ed67a0aeb24db29baca0afd87db880e51c53e52aa2fd5713c8dd466",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "8d32e6c7f4b4e5246228e9ab21641b492772bfc252590c79f9b85c2b85bc634d",
+      "check_ns": 2289600,
+      "live": {
+        "scope": "414143e9ae7d925e806c143c9017fa1f68f6679a96c467b076a5cda99cf05e0e",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "8d32e6c7f4b4e5246228e9ab21641b492772bfc252590c79f9b85c2b85bc634d",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        345459300,
+        347973700,
+        302801400,
+        816360000,
+        297998300,
+        319321700,
+        339196600,
+        312657400,
+        296689400
+      ],
+      "worker_ns": 2921875000,
+      "child_peak": 29298688,
+      "wall_ns": 3500837600,
+      "parent_ns": 78125000,
+      "peak": 29708288
+    },
+    {
+      "rep": 0,
+      "case": "edit",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1081500,
+          "end": 20740500
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 10845400
+        }
+      ],
+      "locks": {
+        "left": 20446500,
+        "right": 990600
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "dd39f6840993d8ff25dedb6247de322c511297c1ad3544c7ca0bfcdb8a54a139",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "check_ns": 1968500,
+      "live": {
+        "scope": "db8dae3a59338d7c6e0b530d041958bb53861615b4029cc40a56e24fc0f5a297",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        364094300,
+        361222100,
+        313277700,
+        804611700,
+        289297500,
+        304039300,
+        330573900,
+        327796200,
+        294711700
+      ],
+      "worker_ns": 2859375000,
+      "child_peak": 29093888,
+      "wall_ns": 3528182100,
+      "parent_ns": 93750000,
+      "peak": 29716480
+    },
+    {
+      "rep": 0,
+      "case": "duplicate",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 1666300,
+          "end": 11109100
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9875600
+        }
+      ],
+      "locks": {
+        "left": 10929700,
+        "right": 1533100
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "8300a12ecbe58f9c55e49a8db0922fce7978d55b6f7788e4fa1fd0a7eec594d9",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2074400,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        325325500,
+        364551100,
+        284225200,
+        852933000,
+        292501500,
+        337278800,
+        413039700,
+        332057500,
+        303845600
+      ],
+      "worker_ns": 2906250000,
+      "child_peak": 29483008,
+      "wall_ns": 3631361900,
+      "parent_ns": 62500000,
+      "peak": 29716480
+    },
+    {
+      "rep": 0,
+      "case": "approve",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1209100,
+          "end": 21125400
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": true
+          },
+          "start": 0,
+          "end": 9152000
+        }
+      ],
+      "locks": {
+        "left": 20701400,
+        "right": 1108700
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "224929bcb5bbe7bcc3fc39c5a81867f735c72a0e54b80a973ec0df91291eefce",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "check_ns": 3833100,
+      "live": {
+        "scope": "c94040b786c319144cc4f7946b7e8e72f6f5388f3b2a40db417f71756a186b4b",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 12,
+        "won": 213
+      },
+      "restore_match": true,
+      "restored_observation": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        368699300,
+        404554100,
+        306235600,
+        798327100,
+        318156300,
+        339379200,
+        339079900,
+        334902800,
+        308539200
+      ],
+      "worker_ns": 2828125000,
+      "child_peak": 29376512,
+      "wall_ns": 3655059700,
+      "parent_ns": 109375000,
+      "peak": 29716480
+    },
+    {
+      "rep": 0,
+      "case": "after",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1109700,
+          "end": 13903500
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 10892400
+        }
+      ],
+      "locks": {
+        "left": 13694100,
+        "right": 1015500
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "9fe2414e9b1c583fae33b2644ed7c207c56135fe6b933bbc6b41e15698cc581a",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "check_ns": 2444300,
+      "live": {
+        "scope": "b073d91a88bdc7ef7ecf0b9fdd8535a6253d980b1e9ff5e6af46a544ac09b270",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        348894200,
+        348328100,
+        292526300,
+        789192800,
+        302185000,
+        340317600,
+        355804800,
+        333210600,
+        319025900
+      ],
+      "worker_ns": 2843750000,
+      "child_peak": 29315072,
+      "wall_ns": 3574921600,
+      "parent_ns": 93750000,
+      "peak": 29720576
+    },
+    {
+      "rep": 0,
+      "case": "edit",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 43700,
+          "end": 20382000
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 18312400
+        }
+      ],
+      "locks": {
+        "left": 20043700,
+        "right": 1415000
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "ffa80d015ad229ce24821504d22ae5dd1ef9b3904741f09147ca25bdc474cf9c",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "check_ns": 1952800,
+      "live": {
+        "scope": "db8dae3a59338d7c6e0b530d041958bb53861615b4029cc40a56e24fc0f5a297",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        359984200,
+        356121300,
+        346020700,
+        847253800,
+        287701700,
+        306387200,
+        342016800,
+        302318800,
+        302588300
+      ],
+      "worker_ns": 2593750000,
+      "child_peak": 29216768,
+      "wall_ns": 3577618500,
+      "parent_ns": 93750000,
+      "peak": 29794304
+    },
+    {
+      "rep": 0,
+      "case": "duplicate",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 12591800
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 41200,
+          "end": 8089600
+        }
+      ],
+      "locks": {
+        "left": 12355000,
+        "right": 1333900
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "f791ce09ea8b379dfd3648be0482159e800a20a65d83b2d1b3f393a730359e2b",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2181400,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        399940800,
+        430326200,
+        383855000,
+        960498600,
+        366246700,
+        431343700,
+        398121200,
+        405210500,
+        407107900
+      ],
+      "worker_ns": 3343750000,
+      "child_peak": 29331456,
+      "wall_ns": 4321186100,
+      "parent_ns": 109375000,
+      "peak": 29802496
+    },
+    {
+      "rep": 0,
+      "case": "approve",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 67700,
+          "end": 14684000
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 0,
+          "end": 29082200
+        }
+      ],
+      "locks": {
+        "left": 2136300,
+        "right": 28886100
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "15a531aabfd9d9b21da1e2cbf8b7de8a06b782ac42ba47a0f7f61befa650d1ad",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2133800,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        366745300,
+        418956100,
+        353343100,
+        827545600,
+        336707200,
+        334256000,
+        334944700,
+        325369300,
+        308103000
+      ],
+      "worker_ns": 2953125000,
+      "child_peak": 29327360,
+      "wall_ns": 3782805400,
+      "parent_ns": 93750000,
+      "peak": 29806592
+    },
+    {
+      "rep": 0,
+      "case": "after",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 43200,
+          "end": 11124700
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9048600
+        }
+      ],
+      "locks": {
+        "left": 10874900,
+        "right": 1659100
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "e77c00cf25f3c666771b4ddb71c1a3fb5a6e38399ea3251774b34ce77cd62d19",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "check_ns": 2287400,
+      "live": {
+        "scope": "b073d91a88bdc7ef7ecf0b9fdd8535a6253d980b1e9ff5e6af46a544ac09b270",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        316424600,
+        379050000,
+        293359100,
+        863245000,
+        313086400,
+        313558000,
+        330036600,
+        313118600,
+        313333100
+      ],
+      "worker_ns": 2875000000,
+      "child_peak": 29253632,
+      "wall_ns": 3560803500,
+      "parent_ns": 78125000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "edit",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1083800,
+          "end": 13296300
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9519900
+        }
+      ],
+      "locks": {
+        "left": 13087100,
+        "right": 995300
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "2eedb86bee03462cb5529efb49ac6d30aa29b0138cd072281eae517935038b80",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "check_ns": 2181200,
+      "live": {
+        "scope": "db8dae3a59338d7c6e0b530d041958bb53861615b4029cc40a56e24fc0f5a297",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        314453600,
+        405717200,
+        306552000,
+        829306300,
+        354727300,
+        415510900,
+        387247900,
+        307149900,
+        301727800
+      ],
+      "worker_ns": 3000000000,
+      "child_peak": 29331456,
+      "wall_ns": 3748957000,
+      "parent_ns": 46875000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "duplicate",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 1125100,
+          "end": 27818700
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 12446800
+        }
+      ],
+      "locks": {
+        "left": 27552600,
+        "right": 1030800
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "966405c7c75d202411dd39c688b969246f5f545ed3ea78487191ecfa855785f8",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2090700,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        351946000,
+        398970000,
+        306816500,
+        852541900,
+        293847700,
+        307498100,
+        332117900,
+        321618200,
+        371740700
+      ],
+      "worker_ns": 2796875000,
+      "child_peak": 29442048,
+      "wall_ns": 3683248400,
+      "parent_ns": 109375000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "approve",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1100300,
+          "end": 29461500
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": true
+          },
+          "start": 0,
+          "end": 12950000
+        }
+      ],
+      "locks": {
+        "left": 29238800,
+        "right": 1008500
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "0da389057fa1b8e5ff7bb5071efbcd606990e97d31202bf11ece8b2c8feabca4",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "check_ns": 2146500,
+      "live": {
+        "scope": "c94040b786c319144cc4f7946b7e8e72f6f5388f3b2a40db417f71756a186b4b",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 12,
+        "won": 213
+      },
+      "restore_match": true,
+      "restored_observation": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        395032300,
+        438343900,
+        420144400,
+        952620100,
+        295712900,
+        325878200,
+        323860500,
+        327519900,
+        358016700
+      ],
+      "worker_ns": 3406250000,
+      "child_peak": 29196288,
+      "wall_ns": 4006549600,
+      "parent_ns": 140625000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "after",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1170400,
+          "end": 25224000
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 10731700
+        }
+      ],
+      "locks": {
+        "left": 24929200,
+        "right": 1078900
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "ed8534772f2811173e234bc9467b6bd35e4951315e76493a9de3dd1ca03eea40",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "check_ns": 4082600,
+      "live": {
+        "scope": "b073d91a88bdc7ef7ecf0b9fdd8535a6253d980b1e9ff5e6af46a544ac09b270",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        317454000,
+        341509600,
+        359933600,
+        787925000,
+        301600800,
+        320904200,
+        346143100,
+        299274800,
+        438462400
+      ],
+      "worker_ns": 2796875000,
+      "child_peak": 29347840,
+      "wall_ns": 3671874500,
+      "parent_ns": 109375000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "edit",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 76800,
+          "end": 8749400
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 0,
+          "end": 14245800
+        }
+      ],
+      "locks": {
+        "left": 1404200,
+        "right": 13987500
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "514f978701b001a98691fae6a3dc04dbafd315ebf4ea0fc40bd227b1db03e0aa",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 3671600,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        419424900,
+        423068400,
+        349000500,
+        916200600,
+        363393000,
+        347947800,
+        360356400,
+        391975800,
+        356551600
+      ],
+      "worker_ns": 3328125000,
+      "child_peak": 29356032,
+      "wall_ns": 4098947800,
+      "parent_ns": 156250000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "duplicate",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 42200,
+          "end": 21947200
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 13585800
+        }
+      ],
+      "locks": {
+        "left": 21717800,
+        "right": 1077900
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "30242debc95e68f8bd2a753221a31a3589b3d9f8819c53f6eba95515b83090d9",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2515500,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        434522700,
+        534149800,
+        401859900,
+        982616000,
+        348414300,
+        334240900,
+        382470200,
+        367626000,
+        355940500
+      ],
+      "worker_ns": 3468750000,
+      "child_peak": 29511680,
+      "wall_ns": 4292395400,
+      "parent_ns": 125000000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "approve",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 44900,
+          "end": 27155600
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": true
+          },
+          "start": 0,
+          "end": 11842100
+        }
+      ],
+      "locks": {
+        "left": 26911000,
+        "right": 1628900
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "00b9562cace04cbe814167baea60284a0050098de1c394495535f0e032b0438c",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "check_ns": 3759600,
+      "live": {
+        "scope": "c94040b786c319144cc4f7946b7e8e72f6f5388f3b2a40db417f71756a186b4b",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 12,
+        "won": 213
+      },
+      "restore_match": true,
+      "restored_observation": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        357088700,
+        389428900,
+        367305400,
+        972362500,
+        354934900,
+        355666000,
+        401822700,
+        376881500,
+        349978500
+      ],
+      "worker_ns": 3265625000,
+      "child_peak": 29192192,
+      "wall_ns": 4079185500,
+      "parent_ns": 109375000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "after",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 41700,
+          "end": 12654300
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9173300
+        }
+      ],
+      "locks": {
+        "left": 12437800,
+        "right": 1264100
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "04b78fef09e7c752e5761ae50ec4d878f2186082ca023bd5810ddb1467989417",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "check_ns": 2867300,
+      "live": {
+        "scope": "b073d91a88bdc7ef7ecf0b9fdd8535a6253d980b1e9ff5e6af46a544ac09b270",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        389141100,
+        389973500,
+        370466500,
+        864674500,
+        362111000,
+        395821800,
+        455583000,
+        366020000,
+        354626000
+      ],
+      "worker_ns": 3078125000,
+      "child_peak": 29212672,
+      "wall_ns": 4110793500,
+      "parent_ns": 156250000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "edit",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 8978100
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1408700,
+          "end": 13348300
+        }
+      ],
+      "locks": {
+        "left": 1308900,
+        "right": 13009800
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "7773cde0f6d6d359eefaaeb3239262a668e8442e596c8929ffa10219f6a95752",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2134900,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        345812400,
+        371286300,
+        409056800,
+        938876300,
+        366064200,
+        366582600,
+        378553600,
+        353134600,
+        367264700
+      ],
+      "worker_ns": 3343750000,
+      "child_peak": 29413376,
+      "wall_ns": 4045021000,
+      "parent_ns": 62500000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "duplicate",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 13493400
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 1833800,
+          "end": 25779200
+        }
+      ],
+      "locks": {
+        "left": 1724200,
+        "right": 25540200
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "c0cd3b8a499bd801629c680dc69f8271659260e6a52c8b9cf1d0fde21a6708b1",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 3591900,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        380647200,
+        375653400,
+        395652000,
+        949723300,
+        373414300,
+        359161700,
+        388735600,
+        346773500,
+        342634100
+      ],
+      "worker_ns": 3281250000,
+      "child_peak": 29265920,
+      "wall_ns": 4071761700,
+      "parent_ns": 78125000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "approve",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 10777600
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1877200,
+          "end": 14798100
+        }
+      ],
+      "locks": {
+        "left": 1737300,
+        "right": 14623000
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "5a88d96f96a984f4944dcd6d49831353f4bfaa1207bb3287aae162d1823b8589",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2298200,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        351863500,
+        384666600,
+        404259200,
+        911813300,
+        303516600,
+        316083200,
+        333330700,
+        308480600,
+        298999000
+      ],
+      "worker_ns": 2984375000,
+      "child_peak": 29663232,
+      "wall_ns": 3757757200,
+      "parent_ns": 93750000,
+      "peak": 29806592
+    },
+    {
+      "rep": 1,
+      "case": "after",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 10019600
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 2008100,
+          "end": 11569400
+        }
+      ],
+      "locks": {
+        "left": 1877700,
+        "right": 11235200
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "8cc17c952e2424e5953622e865e32c4205f2f37e24e6229f2bd5354990da1779",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "8d32e6c7f4b4e5246228e9ab21641b492772bfc252590c79f9b85c2b85bc634d",
+      "check_ns": 2259400,
+      "live": {
+        "scope": "414143e9ae7d925e806c143c9017fa1f68f6679a96c467b076a5cda99cf05e0e",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "8d32e6c7f4b4e5246228e9ab21641b492772bfc252590c79f9b85c2b85bc634d",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        339542300,
+        337545000,
+        307912400,
+        843846400,
+        285246600,
+        303752900,
+        325871800,
+        326273600,
+        335995400
+      ],
+      "worker_ns": 2921875000,
+      "child_peak": 29323264,
+      "wall_ns": 3535271800,
+      "parent_ns": 62500000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "edit",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 43200,
+          "end": 26110700
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 11162000
+        }
+      ],
+      "locks": {
+        "left": 25783800,
+        "right": 1349000
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "d456f40aa7650e8b00a06988130f0f579495992ab1dc0d3085850a2ca7d448d5",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "check_ns": 1991300,
+      "live": {
+        "scope": "db8dae3a59338d7c6e0b530d041958bb53861615b4029cc40a56e24fc0f5a297",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        353278500,
+        341302400,
+        291201600,
+        922701100,
+        341969000,
+        302465900,
+        328939300,
+        337623900,
+        414139300
+      ],
+      "worker_ns": 2921875000,
+      "child_peak": 29442048,
+      "wall_ns": 3759538300,
+      "parent_ns": 125000000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "duplicate",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 54700,
+          "end": 26145400
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9520200
+        }
+      ],
+      "locks": {
+        "left": 25965500,
+        "right": 1513600
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "b5434ef23c90d7b57dd5c65b4b0ff70a602076c4bb9d7ed2069823623b0c45f5",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 1980500,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        431828600,
+        363497800,
+        300747100,
+        821787500,
+        296610600,
+        328268100,
+        346750700,
+        301199100,
+        312869700
+      ],
+      "worker_ns": 3031250000,
+      "child_peak": 29659136,
+      "wall_ns": 3676574900,
+      "parent_ns": 93750000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "approve",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 8767300
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 43100,
+          "end": 13099000
+        }
+      ],
+      "locks": {
+        "left": 1430800,
+        "right": 12913400
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "14da0c966ae9e1bfdbdbc4351f18d71b62d537f5ad4a71ede04afe676e130d50",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 1892400,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        313302000,
+        324956500,
+        324597300,
+        826922100,
+        286027600,
+        338290300,
+        361268900,
+        299193600,
+        298834800
+      ],
+      "worker_ns": 2765625000,
+      "child_peak": 29233152,
+      "wall_ns": 3495425000,
+      "parent_ns": 62500000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "after",
+      "order": "free",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 54900,
+          "end": 11343900
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9168100
+        }
+      ],
+      "locks": {
+        "left": 11114100,
+        "right": 1596000
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "db88df53bba0858bcee00fb18fd9ed87936154de1f83c567c65c0db757d52df9",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "check_ns": 4138600,
+      "live": {
+        "scope": "b073d91a88bdc7ef7ecf0b9fdd8535a6253d980b1e9ff5e6af46a544ac09b270",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        344600200,
+        332769500,
+        299500700,
+        847616400,
+        292444500,
+        319312400,
+        319311100,
+        315945900,
+        323896100
+      ],
+      "worker_ns": 2968750000,
+      "child_peak": 29306880,
+      "wall_ns": 3523226500,
+      "parent_ns": 46875000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "edit",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9302700
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1126600,
+          "end": 19305500
+        }
+      ],
+      "locks": {
+        "left": 1036300,
+        "right": 19093100
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "1f84959290f98828c27a4cfb2e656d10ed07be8723fe77d7f02dd7bb5bb4210d",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2126300,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        343814100,
+        339844500,
+        301570500,
+        834892400,
+        296367000,
+        311087100,
+        343267300,
+        335961500,
+        298939100
+      ],
+      "worker_ns": 2921875000,
+      "child_peak": 29474816,
+      "wall_ns": 3529880000,
+      "parent_ns": 93750000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "duplicate",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 18343100
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 1292600,
+          "end": 28068900
+        }
+      ],
+      "locks": {
+        "left": 1189800,
+        "right": 27836000
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "7a868acd56a5d2813fcf3e8ea8a1f305ef9744b797a3585db29a94cbadb33072",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 2017900,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        333596100,
+        352367000,
+        298843300,
+        866569400,
+        296748600,
+        309793100,
+        324650600,
+        309235000,
+        311405500
+      ],
+      "worker_ns": 2890625000,
+      "child_peak": 29204480,
+      "wall_ns": 3530738100,
+      "parent_ns": 78125000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "approve",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 17330200
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1119400,
+          "end": 31320100
+        }
+      ],
+      "locks": {
+        "left": 1027100,
+        "right": 31154200
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "91cc758b2c8720c5dcc038db619f9921430867bf5f412b005589e037cb4db7af",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 1904500,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        339260200,
+        361573700,
+        293905800,
+        794901200,
+        294785300,
+        312949000,
+        320358500,
+        313327800,
+        310031700
+      ],
+      "worker_ns": 2671875000,
+      "child_peak": 29073408,
+      "wall_ns": 3471075100,
+      "parent_ns": 125000000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "after",
+      "order": "left",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9058100
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1130500,
+          "end": 23104500
+        }
+      ],
+      "locks": {
+        "left": 1044900,
+        "right": 22881500
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "left",
+          "right"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "e1927db05c52ea0f269d49892810d2a3eae80308787f8451e4de78c40266e9de",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "8d32e6c7f4b4e5246228e9ab21641b492772bfc252590c79f9b85c2b85bc634d",
+      "check_ns": 2215100,
+      "live": {
+        "scope": "414143e9ae7d925e806c143c9017fa1f68f6679a96c467b076a5cda99cf05e0e",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "8d32e6c7f4b4e5246228e9ab21641b492772bfc252590c79f9b85c2b85bc634d",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        305039300,
+        378750700,
+        326373100,
+        794825600,
+        293758300,
+        322891700,
+        330746200,
+        311604300,
+        303135400
+      ],
+      "worker_ns": 2796875000,
+      "child_peak": 29450240,
+      "wall_ns": 3501702900,
+      "parent_ns": 109375000,
+      "peak": 29806592
+    },
+    {
+      "rep": 2,
+      "case": "edit",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1092600,
+          "end": 20371500
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 9486000
+        }
+      ],
+      "locks": {
+        "left": 20158900,
+        "right": 1009700
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "bb7127ea97066e25c9b99f5e0f05c908be6fd725d6c469ae4fa7434d349b3d7c",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "check_ns": 1998900,
+      "live": {
+        "scope": "db8dae3a59338d7c6e0b530d041958bb53861615b4029cc40a56e24fc0f5a297",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "d440645aff98c456f2332eb2e54cbe1a7f8346bb24cb7568d04c535018f1b49b",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        458714300,
+        445566100,
+        357618700,
+        804543000,
+        291884000,
+        308190500,
+        352581300,
+        333933500,
+        299646900
+      ],
+      "worker_ns": 2984375000,
+      "child_peak": 29650944,
+      "wall_ns": 3816894000,
+      "parent_ns": 140625000,
+      "peak": 29872128
+    },
+    {
+      "rep": 2,
+      "case": "duplicate",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 1955600,
+          "end": 15138000
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": false
+          },
+          "start": 0,
+          "end": 11168200
+        }
+      ],
+      "locks": {
+        "left": 14946000,
+        "right": 1792600
+      },
+      "equal": true,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "add1692b0d8e69e63910093105a8202b2b6483f7703ae177ec34e0fb051419f2",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL"
+      },
+      "restored_id": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "check_ns": 4260700,
+      "live": {
+        "scope": "44d844dd9cbab42d2e4f8acd86d8c934bcf4434e13bf9236b14dfd17bf754cb4",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 18,
+        "won": 320
+      },
+      "restore_match": true,
+      "restored_observation": "194fbf7f1d9e43920c5fc4beb2fd01141c50ca1f8d498cae227463982ff76d3d",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        311887800,
+        382382000,
+        301253400,
+        852230100,
+        470709500,
+        383975400,
+        364518700,
+        326502200,
+        297568800
+      ],
+      "worker_ns": 3031250000,
+      "child_peak": 29425664,
+      "wall_ns": 3821523200,
+      "parent_ns": 109375000,
+      "peak": 29872128
+    },
+    {
+      "rep": 2,
+      "case": "approve",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 1,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1055300,
+          "end": 14760400
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 1,
+            "qty": null
+          },
+          "response": {
+            "status": 200,
+            "version": 2,
+            "approved": true
+          },
+          "start": 0,
+          "end": 12931400
+        }
+      ],
+      "locks": {
+        "left": 14356200,
+        "right": 982800
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "6bdf21a4854fd500568b4ffb1c81352245c283c81f361cbbfd6a7db1380398a2",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "check_ns": 1921800,
+      "live": {
+        "scope": "c94040b786c319144cc4f7946b7e8e72f6f5388f3b2a40db417f71756a186b4b",
+        "n": 1,
+        "batches": 1,
+        "requests": 1,
+        "recovered": false,
+        "quantity": 12,
+        "won": 213
+      },
+      "restore_match": true,
+      "restored_observation": "9df8b90a6aacd4d814eb7db03c07b8da7c37d0fbac53241877114f3f59efd21a",
+      "setup": 2,
+      "processes": 11,
+      "phase_ns": [
+        346027700,
+        353154500,
+        294948700,
+        777846600,
+        291901200,
+        311095000,
+        339911100,
+        317142500,
+        309526100
+      ],
+      "worker_ns": 2781250000,
+      "child_peak": 29306880,
+      "wall_ns": 3461148900,
+      "parent_ns": 78125000,
+      "peak": 29872128
+    },
+    {
+      "rep": 2,
+      "case": "after",
+      "order": "right",
+      "events": [
+        {
+          "id": "left",
+          "op": {
+            "id": "COMMAND01",
+            "version": 2,
+            "qty": 18
+          },
+          "response": {
+            "status": 409
+          },
+          "start": 1115200,
+          "end": 16515700
+        },
+        {
+          "id": "right",
+          "op": {
+            "id": "COMMAND02",
+            "version": 2,
+            "qty": 19
+          },
+          "response": {
+            "status": 200,
+            "version": 3,
+            "approved": false
+          },
+          "start": 0,
+          "end": 8949100
+        }
+      ],
+      "locks": {
+        "left": 16156800,
+        "right": 1025100
+      },
+      "equal": false,
+      "result": {
+        "status": "PASS",
+        "reason": "consistent",
+        "witness": [
+          "right",
+          "left"
+        ],
+        "checked": 2,
+        "endpoints": 1,
+        "precedence": 0,
+        "overlaps": 1,
+        "observation": "9537c237f5031db065d3ed601fb2de2d130dce1f8ce3c8b10d9790b47dcf0f21",
+        "limit": 8192
+      },
+      "negatives": {
+        "quantity": "FAIL",
+        "requests": "FAIL",
+        "ack": "FAIL"
+      },
+      "restored_id": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "check_ns": 2262900,
+      "live": {
+        "scope": "b073d91a88bdc7ef7ecf0b9fdd8535a6253d980b1e9ff5e6af46a544ac09b270",
+        "n": 1,
+        "batches": 1,
+        "requests": 2,
+        "recovered": false,
+        "quantity": 19,
+        "won": 337
+      },
+      "restore_match": true,
+      "restored_observation": "44d40dfc051a75bfe010147802d979a478d40fcbab0ab59f553fc7afcbfce3d1",
+      "setup": 4,
+      "processes": 11,
+      "phase_ns": [
+        313912300,
+        386354900,
+        294082900,
+        798227700,
+        295931900,
+        311853400,
+        333216500,
+        313282100,
+        334530900
+      ],
+      "worker_ns": 2843750000,
+      "child_peak": 29278208,
+      "wall_ns": 3507201300,
+      "parent_ns": 109375000,
+      "peak": 29872128
+    }
+  ]
+}
