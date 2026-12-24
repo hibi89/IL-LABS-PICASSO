@@ -1,0 +1,87 @@
+{
+  "name": "pilot-now",
+  "classification": "false_positive_on_review",
+  "calls": 50,
+  "entries": [
+    {
+      "block": 15,
+      "mask": 8,
+      "source": "T1",
+      "scope": "HQ",
+      "start": "2026-09-30",
+      "end": "2026-10-01",
+      "known": "2026-12-20",
+      "source_id": "fe5040f251751a6b648b0497ed6cc090025a39395000f53a9705cef7bf7513d7",
+      "expected": [
+        "UNCHANGED",
+        "YES"
+      ],
+      "observation": "15ded03afd3631b376c1b23b6f2e77cdc9b848bfad393d6c35978f4da3b0fb9d",
+      "repeats": 2
+    },
+    {
+      "block": 15,
+      "mask": 9,
+      "source": "T1",
+      "scope": "BUSAN",
+      "start": "2026-09-30",
+      "end": "2026-10-01",
+      "known": "2026-12-20",
+      "source_id": "fe5040f251751a6b648b0497ed6cc090025a39395000f53a9705cef7bf7513d7",
+      "expected": [
+        "UNCHANGED",
+        "YES"
+      ],
+      "observation": "08661253ffe6388e0e99ffcc7f99c0bf8f61774cf87f78429f33b405f967c49e",
+      "repeats": 2
+    },
+    {
+      "block": 15,
+      "mask": 10,
+      "source": "T1",
+      "scope": "HQ",
+      "start": "2026-09-30",
+      "end": "2026-10-01",
+      "known": "2026-12-19",
+      "source_id": "fe5040f251751a6b648b0497ed6cc090025a39395000f53a9705cef7bf7513d7",
+      "expected": [
+        "UNCHANGED",
+        "YES"
+      ],
+      "observation": "0611a584c2b4f5b5d886991a950f21add09cbaf231cfdcc238b5f3adaada2822",
+      "repeats": 2
+    },
+    {
+      "block": 18,
+      "mask": 49,
+      "source": "D1",
+      "scope": "HQ",
+      "start": "2026-11-20",
+      "end": "2026-12-01",
+      "known": "2026-12-20",
+      "source_id": "7435ed042530ff9e0da2012278485be52fd3379e71add78e86a94876ea6d7119",
+      "expected": [
+        "REVIEW",
+        "NO"
+      ],
+      "observation": "f2520a5e0de3b69052ff22dd1deecb5c41a60d604c9cc286786f3cf9594f7e9f",
+      "repeats": 2
+    },
+    {
+      "block": 18,
+      "mask": 53,
+      "source": "D1",
+      "scope": "HQ",
+      "start": "2026-11-21",
+      "end": "2026-12-01",
+      "known": "2026-12-20",
+      "source_id": "7435ed042530ff9e0da2012278485be52fd3379e71add78e86a94876ea6d7119",
+      "expected": [
+        "REVIEW",
+        "NO"
+      ],
+      "observation": "a7b8b89ce061f1a023454f1ff07097da2f5c1a96dd4355498031502d22fe6219",
+      "repeats": 2
+    }
+  ]
+}
