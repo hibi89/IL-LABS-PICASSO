@@ -1,0 +1,1213 @@
+{
+  "original": {
+    "status": "OBSERVED_PASS",
+    "counts": {
+      "PASS": 64
+    },
+    "costs": {
+      "calls": 65,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "budget": 128,
+      "remaining": 63,
+      "callback_ns": 42614800,
+      "callback_cpu_ns": 46875000
+    },
+    "minimum": null,
+    "repair": null,
+    "rule_coverage": {
+      "detected": [],
+      "attempted": [],
+      "not_run": []
+    },
+    "additional_minima": [],
+    "plan_id": "74a7d218e5d8fb64f156fdd429fccee55c6a8cccb09dcd6eb70df9d56c85c972",
+    "evidence_id": "322f97dc1ad33f641aa018be90c87f30c3a71f32b0bf5c2f451262a125653013",
+    "result_id": "b0147522aa79d9e7c568c2798c550a87a40b4311c84e0fb871b74219ef3eab0b",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "74a7d218e5d8fb64f156fdd429fccee55c6a8cccb09dcd6eb70df9d56c85c972",
+      "evidence_id": "136c5185f91793cb1cfd67e3780e7df25d8000b41d0ab4f4c7e1887cee00e71f",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "OBSERVED_PASS",
+      "section": "final",
+      "calls": 65,
+      "checked_records": 65,
+      "plan_id": "74a7d218e5d8fb64f156fdd429fccee55c6a8cccb09dcd6eb70df9d56c85c972",
+      "evidence_id": "322f97dc1ad33f641aa018be90c87f30c3a71f32b0bf5c2f451262a125653013",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 0,
+    "graph": "PARTIAL",
+    "rule_counts": {},
+    "both": 0,
+    "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+    "observations": "1c7c20b4c6369c141ed1021b4d278f5b1fd189382887aa00359aefc58498e6e7",
+    "flags": 0
+  },
+  "blind": {
+    "status": "HOLD",
+    "counts": {
+      "UNASSESSED": 64
+    },
+    "costs": {
+      "calls": 65,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "budget": 128,
+      "remaining": 63,
+      "callback_ns": 38556400,
+      "callback_cpu_ns": 15625000
+    },
+    "minimum": null,
+    "repair": null,
+    "rule_coverage": {
+      "detected": [],
+      "attempted": [],
+      "not_run": []
+    },
+    "additional_minima": [],
+    "plan_id": "954579c88af68e01db8722726580585fb8b9ae8374132b2d397229550b36f4c9",
+    "evidence_id": "82080d9242acea044afeb2726f7b409dfc5b5926fa771a9f075dfa07c6efce11",
+    "result_id": "74924b6d40baac5a70df8f85624260ef5abed320b8a2f068376d3ec25f541367",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "954579c88af68e01db8722726580585fb8b9ae8374132b2d397229550b36f4c9",
+      "evidence_id": "f38b13ac8280c3b79ccc7de8294b39870b22fa3077866e5d2c4458c9deeb5793",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "HOLD",
+      "section": "final",
+      "calls": 65,
+      "checked_records": 65,
+      "plan_id": "954579c88af68e01db8722726580585fb8b9ae8374132b2d397229550b36f4c9",
+      "evidence_id": "82080d9242acea044afeb2726f7b409dfc5b5926fa771a9f075dfa07c6efce11",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 0,
+    "graph": "PARTIAL",
+    "rule_counts": {},
+    "both": 0,
+    "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+    "observations": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+    "flags": 0
+  },
+  "binary": {
+    "status": "HOLD",
+    "counts": {
+      "PASS": 40,
+      "FAIL": 24
+    },
+    "costs": {
+      "calls": 70,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5
+      },
+      "budget": 128,
+      "remaining": 58,
+      "callback_ns": 41580800,
+      "callback_cpu_ns": 31250000
+    },
+    "minimum": {
+      "reason": "reproduced",
+      "case": {
+        "korean": false,
+        "inclusive": true,
+        "upper": false,
+        "decimal": false,
+        "quantity": false,
+        "region": false
+      },
+      "changes": [
+        "inclusive"
+      ],
+      "minimality": "smallest_within_changes",
+      "calls": 5,
+      "scope": "d8f726d4de1635142b220a3e79395f2993820da97a18e5b4dda2cd99fc602036",
+      "trials": [
+        {
+          "phase": "control",
+          "changes": [],
+          "case_id": "fdbfab5076071348228c7665430423ff9d9bfb1ccba89bb568a3da0cab934564",
+          "observed": false
+        },
+        {
+          "phase": "original",
+          "changes": [
+            "decimal",
+            "inclusive",
+            "quantity",
+            "region",
+            "upper"
+          ],
+          "case_id": "674f99d05244b8a6d0c881ab916f7a48d1677ac5e609ab38005316d90b0e089f",
+          "observed": true
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "decimal"
+          ],
+          "case_id": "a2e0823b17e83ebecd17fccaec8331c3e907b15ca63b6e35139bba858601bc5f",
+          "observed": false
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "inclusive"
+          ],
+          "case_id": "92f8da80b3a8e390a5668ee6d6de494d2c2a217fe0da803ba0a7b604fc6f0d44",
+          "observed": true
+        },
+        {
+          "phase": "replay",
+          "changes": [
+            "inclusive"
+          ],
+          "case_id": "92f8da80b3a8e390a5668ee6d6de494d2c2a217fe0da803ba0a7b604fc6f0d44",
+          "observed": true
+        }
+      ],
+      "impact": null,
+      "rule_id": null,
+      "index": 0,
+      "origin_id": "a1216813ee573ad1842f8197650c35502d1f46d421c275552e6965a8a00832d1",
+      "signals": []
+    },
+    "repair": null,
+    "rule_coverage": {
+      "detected": [
+        null
+      ],
+      "attempted": [
+        null
+      ],
+      "not_run": []
+    },
+    "additional_minima": [],
+    "plan_id": "a94a3416f43f1ff324c1a3698d40223efe52b20f16db7b9ffa0b9c89f848b592",
+    "evidence_id": "5327d71720fb2f54cf169917ee6417d8c211145f1a5c19f1319055a4cba38386",
+    "result_id": "30cbf3a0a94bf70564a83c08c622fd666dc0a2c42f52a506d1eec853d9e6bece",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "a94a3416f43f1ff324c1a3698d40223efe52b20f16db7b9ffa0b9c89f848b592",
+      "evidence_id": "16df0bf9b1235b2e0b2bc54a94296d5fd5e13b23f81303c8aad6f299de64c132",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "HOLD",
+      "section": "final",
+      "calls": 70,
+      "checked_records": 70,
+      "plan_id": "a94a3416f43f1ff324c1a3698d40223efe52b20f16db7b9ffa0b9c89f848b592",
+      "evidence_id": "5327d71720fb2f54cf169917ee6417d8c211145f1a5c19f1319055a4cba38386",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 0,
+    "graph": "PARTIAL",
+    "rule_counts": {},
+    "both": 0,
+    "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+    "observations": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+    "flags": 0
+  },
+  "partial": {
+    "status": "HOLD",
+    "counts": {
+      "PASS": 40,
+      "FAIL": 24
+    },
+    "costs": {
+      "calls": 106,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 13,
+        "verification": 28
+      },
+      "budget": 128,
+      "remaining": 22,
+      "callback_ns": 274723600,
+      "callback_cpu_ns": 265625000
+    },
+    "minimum": {
+      "reason": "reproduced",
+      "case": {
+        "korean": false,
+        "inclusive": true,
+        "upper": false,
+        "decimal": false,
+        "quantity": false,
+        "region": false
+      },
+      "changes": [
+        "inclusive"
+      ],
+      "minimality": "smallest_within_changes",
+      "calls": 5,
+      "scope": "1a59e6c32c824bc39b9b35637197a6f6771900ed65daccf08153d604f47263a6",
+      "trials": [
+        {
+          "phase": "control",
+          "changes": [],
+          "case_id": "399c25fc51cd175a7ec2cf39f3b7d0e8ebcf57ce90d2d6eedcc6c4ad7d2c425f",
+          "observed": false
+        },
+        {
+          "phase": "original",
+          "changes": [
+            "decimal",
+            "inclusive",
+            "quantity",
+            "region",
+            "upper"
+          ],
+          "case_id": "186a98a4af2a27fc43d0eaf9b58524277fadbfd57ee0eda769180ed591b8e909",
+          "observed": true
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "decimal"
+          ],
+          "case_id": "75243c0938faa39930afe52bfbf9c8be9ab72bc662feb577c66ca5c903e0e40e",
+          "observed": false
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "inclusive"
+          ],
+          "case_id": "7212e71808b6b6256d682124062ffcb36c6ffcc709e4bdc5a670ac6d66d87104",
+          "observed": true
+        },
+        {
+          "phase": "replay",
+          "changes": [
+            "inclusive"
+          ],
+          "case_id": "7212e71808b6b6256d682124062ffcb36c6ffcc709e4bdc5a670ac6d66d87104",
+          "observed": true
+        }
+      ],
+      "impact": null,
+      "rule_id": "boundary",
+      "index": 0,
+      "origin_id": "a1216813ee573ad1842f8197650c35502d1f46d421c275552e6965a8a00832d1",
+      "signals": []
+    },
+    "repair": {
+      "status": "HOLD",
+      "before": "8b118bb9c99c8f4f58ed5898bfdd3de1451e8131abb6c45692daec859fbc9d03",
+      "after": "de5e785bfe725c42d8f50979e1450b52af560e44216f2cab13070a5975165b56",
+      "suite_id": "32c3475b0df289f8976c6e7f4c24ed2651114480842213fc5cbe8a39517b1ce9",
+      "unchanged": true,
+      "integrity": true,
+      "stable": true,
+      "reproduced": true,
+      "calls": 28,
+      "observations": [
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ],
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "0d98f4d78069c81bba58739aa0f6591044c1bd7a2c8ef76a4f817c2c1fe94ed2"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "0d98f4d78069c81bba58739aa0f6591044c1bd7a2c8ef76a4f817c2c1fe94ed2"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ],
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ],
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "0d98f4d78069c81bba58739aa0f6591044c1bd7a2c8ef76a4f817c2c1fe94ed2"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "0d98f4d78069c81bba58739aa0f6591044c1bd7a2c8ef76a4f817c2c1fe94ed2"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ]
+      ],
+      "merged": false,
+      "impact": {
+        "before": "cea6567ce40b0f5b70e195c9db468178216db72c0d8b782d2ff49469354ff493",
+        "after": "fcd141b38f4e04f220b05a536aa43dfd638e929369be22ed29fb22e01f8fbcc4",
+        "status": "PARTIAL",
+        "modified": [],
+        "removed": [],
+        "added": [],
+        "module_changes": [
+          "planner"
+        ],
+        "ambiguous": [],
+        "previous": {
+          "affected": [],
+          "status": "PARTIAL",
+          "unresolved": 62,
+          "cycles": []
+        },
+        "current": {
+          "affected": [],
+          "status": "PARTIAL",
+          "unresolved": 62,
+          "cycles": []
+        },
+        "observed_after": false
+      },
+      "link": {
+        "verified": true,
+        "checks": [
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": true,
+            "matches_observation": true,
+            "verdict": "FAIL",
+            "valid": true
+          },
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": false,
+            "matches_observation": null,
+            "verdict": "PASS",
+            "valid": true
+          },
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": true,
+            "matches_observation": true,
+            "verdict": "FAIL",
+            "valid": true
+          },
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": false,
+            "matches_observation": null,
+            "verdict": "PASS",
+            "valid": true
+          }
+        ],
+        "rule_id": "boundary"
+      }
+    },
+    "rule_coverage": {
+      "detected": [
+        "boundary",
+        "lettercase"
+      ],
+      "attempted": [
+        "boundary",
+        "lettercase"
+      ],
+      "not_run": []
+    },
+    "additional_minima": [
+      {
+        "reason": "reproduced",
+        "case": {
+          "korean": false,
+          "inclusive": false,
+          "upper": true,
+          "decimal": false,
+          "quantity": false,
+          "region": false
+        },
+        "changes": [
+          "upper"
+        ],
+        "minimality": "smallest_within_changes",
+        "calls": 8,
+        "scope": "b63dfb52ce99abbd271e96a5da1a06ebe895b93f92f58ab54412c64c27c33c57",
+        "trials": [
+          {
+            "phase": "control",
+            "changes": [],
+            "case_id": "6f89f874c6be90f892b58a3ddd861bca1ef3a7d802e58a04ac31d3e5cde06435",
+            "observed": false
+          },
+          {
+            "phase": "original",
+            "changes": [
+              "decimal",
+              "inclusive",
+              "quantity",
+              "region",
+              "upper"
+            ],
+            "case_id": "cee186b8de3fb617bd7e81c0a25e847b9d33ee58bca5e74373c50cb9bf72f00a",
+            "observed": true
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "decimal"
+            ],
+            "case_id": "411476c19bbe03b017194cce61a3ed10c3a2aad237ab342f815d54be18b99ba5",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "inclusive"
+            ],
+            "case_id": "a9c0abe3600629f54186232070df334af773a7839c6d3ae524d36b8a58150a8a",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "quantity"
+            ],
+            "case_id": "01c30278a413e9055ef86720b77cfd0d3b7234ef9e2c7df2f5e4f798a4962cba",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "region"
+            ],
+            "case_id": "57ddd36ad08d80bd39708cecc8a7e8725bf16bd6a31e5057c3ec8e2a7c03efd2",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "upper"
+            ],
+            "case_id": "6436fe3769991b65a94c18e1fd193c324279042ec954b6d65ea616345dec58f0",
+            "observed": true
+          },
+          {
+            "phase": "replay",
+            "changes": [
+              "upper"
+            ],
+            "case_id": "6436fe3769991b65a94c18e1fd193c324279042ec954b6d65ea616345dec58f0",
+            "observed": true
+          }
+        ],
+        "impact": null,
+        "rule_id": "lettercase",
+        "index": 0,
+        "origin_id": "a1216813ee573ad1842f8197650c35502d1f46d421c275552e6965a8a00832d1",
+        "signals": []
+      }
+    ],
+    "plan_id": "096dbbd5bcdf8cca265bb8fe98ac362aefb788b18ae95567c5f2d14e1cb285b3",
+    "evidence_id": "3c33bff4a74dcf6310c5cb9501a637e005af220eeefd623b68d72810c6a9d416",
+    "result_id": "f411d110d78e725194ec221c97e563a5b912b93843bbdd868fa69d6a12c9cbe0",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "096dbbd5bcdf8cca265bb8fe98ac362aefb788b18ae95567c5f2d14e1cb285b3",
+      "evidence_id": "3209fdccf57e2a2c2a9571cc0287d4e8f860d27ba5d77ceae42afa07a1f4a662",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "HOLD",
+      "section": "final",
+      "calls": 106,
+      "checked_records": 106,
+      "plan_id": "096dbbd5bcdf8cca265bb8fe98ac362aefb788b18ae95567c5f2d14e1cb285b3",
+      "evidence_id": "3c33bff4a74dcf6310c5cb9501a637e005af220eeefd623b68d72810c6a9d416",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 28,
+    "graph": "PARTIAL",
+    "rule_counts": {
+      "boundary": 16,
+      "lettercase": 16
+    },
+    "both": 8,
+    "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+    "observations": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+    "flags": 0
+  },
+  "full": {
+    "status": "HOLD",
+    "counts": {
+      "PASS": 40,
+      "FAIL": 24
+    },
+    "costs": {
+      "calls": 106,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 13,
+        "verification": 28
+      },
+      "budget": 128,
+      "remaining": 22,
+      "callback_ns": 267169300,
+      "callback_cpu_ns": 140625000
+    },
+    "minimum": {
+      "reason": "reproduced",
+      "case": {
+        "korean": false,
+        "inclusive": true,
+        "upper": false,
+        "decimal": false,
+        "quantity": false,
+        "region": false
+      },
+      "changes": [
+        "inclusive"
+      ],
+      "minimality": "smallest_within_changes",
+      "calls": 5,
+      "scope": "270d9d79e05e966ce379369687b499dd073d191e22c26b159ea98e3da4c9d1c6",
+      "trials": [
+        {
+          "phase": "control",
+          "changes": [],
+          "case_id": "84f885ada023ec1a3688ae51743e8b9b635fe8228a1dda82b2cbedcd2cd453df",
+          "observed": false
+        },
+        {
+          "phase": "original",
+          "changes": [
+            "decimal",
+            "inclusive",
+            "quantity",
+            "region",
+            "upper"
+          ],
+          "case_id": "fce3b2657d076fe52e2003b8359f18224529db539c53779dc7a5cb5dfacf0ab6",
+          "observed": true
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "decimal"
+          ],
+          "case_id": "acd6a13b4c9e25cbe98ac0b8483a41923e8bf911de47ee2303633a2c8f3da64e",
+          "observed": false
+        },
+        {
+          "phase": "shrink",
+          "changes": [
+            "inclusive"
+          ],
+          "case_id": "795bec93fc397e046e956eb5fa9660817f2c8a11812048d38bea41c9f807aaee",
+          "observed": true
+        },
+        {
+          "phase": "replay",
+          "changes": [
+            "inclusive"
+          ],
+          "case_id": "795bec93fc397e046e956eb5fa9660817f2c8a11812048d38bea41c9f807aaee",
+          "observed": true
+        }
+      ],
+      "impact": null,
+      "rule_id": "boundary",
+      "index": 0,
+      "origin_id": "a1216813ee573ad1842f8197650c35502d1f46d421c275552e6965a8a00832d1",
+      "signals": []
+    },
+    "repair": {
+      "status": "VERIFIED_CANDIDATE",
+      "before": "8b118bb9c99c8f4f58ed5898bfdd3de1451e8131abb6c45692daec859fbc9d03",
+      "after": "1d9ceb90ab6cbd1c4fbb267c766f9b9b696c84111ecf7634f85d69c5be2b957f",
+      "suite_id": "32c3475b0df289f8976c6e7f4c24ed2651114480842213fc5cbe8a39517b1ce9",
+      "unchanged": true,
+      "integrity": true,
+      "stable": true,
+      "reproduced": true,
+      "calls": 28,
+      "observations": [
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ],
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "0d98f4d78069c81bba58739aa0f6591044c1bd7a2c8ef76a4f817c2c1fe94ed2"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "0ed2b8a4d771f272014e87b1a13d8dfb4627adbdb221957bb3324de2ea71fc51"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ],
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "FAIL",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ],
+        [
+          {
+            "id": "equal",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "0d98f4d78069c81bba58739aa0f6591044c1bd7a2c8ef76a4f817c2c1fe94ed2"
+          },
+          {
+            "id": "case",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "0ed2b8a4d771f272014e87b1a13d8dfb4627adbdb221957bb3324de2ea71fc51"
+          },
+          {
+            "id": "joint",
+            "role": "trigger",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "translation",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "2a0b056155ac294445f24827f25deae07c022cc708b2a2c973e8cca9089d8167"
+          },
+          {
+            "id": "decimal",
+            "role": "invariant",
+            "status": "PASS",
+            "actual_id": "9883c8e6f98a166122a9b07560d9b771cca1e4d74893cc9d8ef435ed7aa1f020"
+          },
+          {
+            "id": "ordinary",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "1596731c457a2da3366270cfdcc4f9d9b3e2732ca972a3bf1a778589fa706a31"
+          },
+          {
+            "id": "columns",
+            "role": "regression",
+            "status": "PASS",
+            "actual_id": "2775e18b560f4c404997695fe483fd046fc8a0567d844314a4446746b0da61f3"
+          }
+        ]
+      ],
+      "merged": false,
+      "impact": {
+        "before": "cea6567ce40b0f5b70e195c9db468178216db72c0d8b782d2ff49469354ff493",
+        "after": "8c8c6bf39a705e9b6dc335d369d084073e2276d610133efe2eb2c88479f9489e",
+        "status": "PARTIAL",
+        "modified": [
+          "planner._normalization"
+        ],
+        "removed": [],
+        "added": [],
+        "module_changes": [
+          "planner"
+        ],
+        "ambiguous": [],
+        "previous": {
+          "affected": [
+            "planner._normalization",
+            "planner.plan_request"
+          ],
+          "status": "PARTIAL",
+          "unresolved": 62,
+          "cycles": []
+        },
+        "current": {
+          "affected": [
+            "planner._normalization",
+            "planner.plan_request"
+          ],
+          "status": "PARTIAL",
+          "unresolved": 62,
+          "cycles": []
+        },
+        "observed_after": false
+      },
+      "link": {
+        "verified": true,
+        "checks": [
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": true,
+            "matches_observation": true,
+            "verdict": "FAIL",
+            "valid": true
+          },
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": false,
+            "matches_observation": null,
+            "verdict": "PASS",
+            "valid": true
+          },
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": true,
+            "matches_observation": true,
+            "verdict": "FAIL",
+            "valid": true
+          },
+          {
+            "input_id": "174b6d483131f965ed1c0f4ee59321d0bca5b461259ffc2c230bc147b239ffc4",
+            "original": false,
+            "matches_observation": null,
+            "verdict": "PASS",
+            "valid": true
+          }
+        ],
+        "rule_id": "boundary"
+      }
+    },
+    "rule_coverage": {
+      "detected": [
+        "boundary",
+        "lettercase"
+      ],
+      "attempted": [
+        "boundary",
+        "lettercase"
+      ],
+      "not_run": []
+    },
+    "additional_minima": [
+      {
+        "reason": "reproduced",
+        "case": {
+          "korean": false,
+          "inclusive": false,
+          "upper": true,
+          "decimal": false,
+          "quantity": false,
+          "region": false
+        },
+        "changes": [
+          "upper"
+        ],
+        "minimality": "smallest_within_changes",
+        "calls": 8,
+        "scope": "d9de56bb5e0d2c15a75e4eb85eb0cb69fd704a21514e690ce215c08effaa942d",
+        "trials": [
+          {
+            "phase": "control",
+            "changes": [],
+            "case_id": "95411464ca9aa61b9fde1ea07ff0bab48f8dceab63738d77e70c33368ebaaa70",
+            "observed": false
+          },
+          {
+            "phase": "original",
+            "changes": [
+              "decimal",
+              "inclusive",
+              "quantity",
+              "region",
+              "upper"
+            ],
+            "case_id": "0a8ea8dee11a6b4bf7606be4e47d7c94c01f8e3139501cd6c7fa670fab927240",
+            "observed": true
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "decimal"
+            ],
+            "case_id": "66ca9d7e933916be5bbea8ab91105547d9d6f606ea9bdb48634679ff575488bc",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "inclusive"
+            ],
+            "case_id": "cfa7f9d4897ed6c7e0d0b7cdf4df31d546bc792ee4d1d5f21e367d5fdcdfabb0",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "quantity"
+            ],
+            "case_id": "433208bbbd039e8c1f2ec9a9e709e619fd8704192789552f2e3ddd5a425af5db",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "region"
+            ],
+            "case_id": "177692f6f4f88e53fd526a7428bcceb4195c4aa66eab1edcae2f0314464baba8",
+            "observed": false
+          },
+          {
+            "phase": "shrink",
+            "changes": [
+              "upper"
+            ],
+            "case_id": "c055cb5c4808d5c1d8f9ff414695352fd8e1ee27f5e073a0d7712b2167816f26",
+            "observed": true
+          },
+          {
+            "phase": "replay",
+            "changes": [
+              "upper"
+            ],
+            "case_id": "c055cb5c4808d5c1d8f9ff414695352fd8e1ee27f5e073a0d7712b2167816f26",
+            "observed": true
+          }
+        ],
+        "impact": null,
+        "rule_id": "lettercase",
+        "index": 0,
+        "origin_id": "a1216813ee573ad1842f8197650c35502d1f46d421c275552e6965a8a00832d1",
+        "signals": []
+      }
+    ],
+    "plan_id": "39a2001109e1a21482d1f4e3bf1a3bdfc0fd6686dc4da5e3a360063eaca5e2bd",
+    "evidence_id": "33c2fb78680c2542e98a5e9333352bd7b1e7238c9b92feb54fe769b5e083ef18",
+    "result_id": "f95e3ccfdb9da5dd4249700d5f6f5ea1fa3e0974bd49552d431f459121e044d3",
+    "not_run": 0,
+    "pause": {
+      "consistency": "VERIFIED",
+      "state": "PAUSED",
+      "section": "pause-32",
+      "calls": 32,
+      "checked_records": 32,
+      "plan_id": "39a2001109e1a21482d1f4e3bf1a3bdfc0fd6686dc4da5e3a360063eaca5e2bd",
+      "evidence_id": "b275b0c8d34fa43ee7a053b2e5e331cad51b1595abf7b5c1e17aa091958220c6",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "verified": {
+      "consistency": "VERIFIED",
+      "state": "HOLD",
+      "section": "final",
+      "calls": 106,
+      "checked_records": 106,
+      "plan_id": "39a2001109e1a21482d1f4e3bf1a3bdfc0fd6686dc4da5e3a360063eaca5e2bd",
+      "evidence_id": "33c2fb78680c2542e98a5e9333352bd7b1e7238c9b92feb54fe769b5e083ef18",
+      "release": "NOT_AUTHORIZED",
+      "independent": "NOT_RUN"
+    },
+    "unchanged": true,
+    "checks": 28,
+    "graph": "PARTIAL",
+    "rule_counts": {
+      "boundary": 16,
+      "lettercase": 16
+    },
+    "both": 8,
+    "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+    "observations": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+    "flags": 0
+  }
+}

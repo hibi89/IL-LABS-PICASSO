@@ -1,0 +1,184 @@
+{
+  "calls": 1300,
+  "wall": 0.3874506000429392,
+  "cpu": 0.390625,
+  "peak_bytes": 46206976,
+  "tested": 1280,
+  "startup": 0.04974759998731315,
+  "setup": {
+    "shape_ms": 0.4499000497162342,
+    "load_ms": 10.114499949850142,
+    "select_ms": 0.2543000737205148,
+    "total_cpu_ms": 0.0
+  },
+  "exact": 1280,
+  "alerts": 0,
+  "axes": [
+    [
+      "quantity",
+      "region",
+      "korean",
+      "decimal",
+      "inclusive",
+      "upper"
+    ],
+    [
+      "region",
+      "decimal",
+      "quantity",
+      "inclusive",
+      "korean",
+      "upper"
+    ],
+    [
+      "region",
+      "inclusive",
+      "upper",
+      "decimal",
+      "korean",
+      "quantity"
+    ],
+    [
+      "decimal",
+      "upper",
+      "region",
+      "korean",
+      "inclusive",
+      "quantity"
+    ],
+    [
+      "korean",
+      "decimal",
+      "region",
+      "upper",
+      "quantity",
+      "inclusive"
+    ],
+    [
+      "region",
+      "decimal",
+      "upper",
+      "quantity",
+      "korean",
+      "inclusive"
+    ],
+    [
+      "korean",
+      "decimal",
+      "quantity",
+      "inclusive",
+      "region",
+      "upper"
+    ],
+    [
+      "region",
+      "decimal",
+      "korean",
+      "inclusive",
+      "quantity",
+      "upper"
+    ],
+    [
+      "region",
+      "quantity",
+      "inclusive",
+      "decimal",
+      "korean",
+      "upper"
+    ],
+    [
+      "inclusive",
+      "korean",
+      "region",
+      "upper",
+      "quantity",
+      "decimal"
+    ],
+    [
+      "upper",
+      "korean",
+      "inclusive",
+      "quantity",
+      "region",
+      "decimal"
+    ],
+    [
+      "inclusive",
+      "region",
+      "quantity",
+      "korean",
+      "upper",
+      "decimal"
+    ],
+    [
+      "korean",
+      "region",
+      "quantity",
+      "upper",
+      "decimal",
+      "inclusive"
+    ],
+    [
+      "inclusive",
+      "region",
+      "korean",
+      "decimal",
+      "upper",
+      "quantity"
+    ],
+    [
+      "upper",
+      "decimal",
+      "region",
+      "korean",
+      "quantity",
+      "inclusive"
+    ],
+    [
+      "decimal",
+      "region",
+      "korean",
+      "quantity",
+      "upper",
+      "inclusive"
+    ],
+    [
+      "quantity",
+      "korean",
+      "decimal",
+      "upper",
+      "inclusive",
+      "region"
+    ],
+    [
+      "region",
+      "quantity",
+      "korean",
+      "inclusive",
+      "decimal",
+      "upper"
+    ],
+    [
+      "region",
+      "quantity",
+      "upper",
+      "inclusive",
+      "korean",
+      "decimal"
+    ],
+    [
+      "korean",
+      "upper",
+      "quantity",
+      "decimal",
+      "inclusive",
+      "region"
+    ]
+  ],
+  "history": {
+    "sources": [],
+    "bias": {}
+  },
+  "source": "1d9ceb90ab6cbd1c4fbb267c766f9b9b696c84111ecf7634f85d69c5be2b957f",
+  "evidence": "c55aea054a6328f585fe99eb90ed6291cc66c3b4d75bd4f316d2b6f16bcd680f"
+}
