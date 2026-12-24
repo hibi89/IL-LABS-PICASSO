@@ -1,0 +1,122 @@
+{
+  "name": "F2",
+  "engine": "bada3ac8a7526be7631b0d22bea23f8472d8196ce31868155da572671d22c9ca",
+  "full_match": true,
+  "source": "ba31da1e010af73a616f1cb0cc55ce59a9b6eab0eb321f89ba4a259bff7c0d27",
+  "unchanged": true,
+  "files": 1,
+  "tested": 1280,
+  "calls": 1300,
+  "seconds": 0.469898899900727,
+  "cpu": 0.203125,
+  "outcomes": {
+    "original": {
+      "status": "OBSERVED_PASS",
+      "counts": {
+        "PASS": 64
+      },
+      "stops": [
+        32
+      ],
+      "minima": [],
+      "calls": 65,
+      "checks": 0,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "added": 0,
+      "seconds": 2.8608421999961138,
+      "cpu": 0.5625,
+      "peak_bytes": 47931392,
+      "plan": "3cb191733be84d2239a45b2ad76afbc0fd0d428736b3e2d9e228db7753f2c234",
+      "evidence": "c75275bf85ff325c1e1f188438f099fc0c1e498b19fa61e217a31f93b862d5a6",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "5dba4bcb75697b9961255012d2e7177eabe033ddec0a41b774e6a9f8208fcb1e"
+    },
+    "mutation": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 16,
+        "PASS": 48
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "late"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 94,
+      "checks": 24,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5,
+        "verification": 24
+      },
+      "added": 0,
+      "seconds": 7.851832799962722,
+      "cpu": 0.96875,
+      "peak_bytes": 47935488,
+      "plan": "d7fb810f1091ca8c48e0222969b50c03a81d273bf7a5168ab9acd86b3ddb2504",
+      "evidence": "a2f7b0ab6d2cad62a025ff9ce2f6b66f7de9050c2b0f231cf2037de81b449571",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "dc74cca0a6eb3aa8c53e7068358ef654e0a6ed6066d3cfe326a63b337633563a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "fa63da3c26e5f421da6975b66c73fb18e7f9a1f1b057d88fdaa4a721babbbafe",
+      "linked": true
+    },
+    "mutation-all": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 16,
+        "PASS": 48
+      },
+      "stops": [
+        32,
+        107
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "late"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 350,
+      "checks": 280,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5,
+        "verification": 24
+      },
+      "added": 256,
+      "seconds": 50.92808909993619,
+      "cpu": 6.171875,
+      "peak_bytes": 49029120,
+      "plan": "2c338ba369611ca1776b28b32aacdac369182dfa7c03395665d0aff8407098d8",
+      "evidence": "02f2053e032e39871bb485ab8465291bb7ae9fa75da579b8aed75b450190aa48",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "dc74cca0a6eb3aa8c53e7068358ef654e0a6ed6066d3cfe326a63b337633563a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "fa63da3c26e5f421da6975b66c73fb18e7f9a1f1b057d88fdaa4a721babbbafe",
+      "linked": true,
+      "extra": "VERIFIED_OBSERVATIONS"
+    }
+  }
+}

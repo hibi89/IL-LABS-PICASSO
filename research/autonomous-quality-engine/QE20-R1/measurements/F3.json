@@ -1,0 +1,293 @@
+{
+  "name": "F3",
+  "engine": "bada3ac8a7526be7631b0d22bea23f8472d8196ce31868155da572671d22c9ca",
+  "full_match": true,
+  "source": "1d9ceb90ab6cbd1c4fbb267c766f9b9b696c84111ecf7634f85d69c5be2b957f",
+  "unchanged": true,
+  "files": 5,
+  "tested": 1280,
+  "calls": 1300,
+  "seconds": 0.5874822000041604,
+  "cpu": 0.578125,
+  "outcomes": {
+    "original": {
+      "status": "OBSERVED_PASS",
+      "counts": {
+        "PASS": 64
+      },
+      "stops": [
+        32
+      ],
+      "minima": [],
+      "calls": 65,
+      "checks": 0,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "added": 0,
+      "seconds": 3.0869985999306664,
+      "cpu": 0.640625,
+      "peak_bytes": 49987584,
+      "plan": "56ceda02676955673df3010ea0600c46899f8b81237039db41bf61b673ed5cf6",
+      "evidence": "e104b281a4c64c583dbbccee1fa8a57a9d4ec9d9967a03605d7d1db455eb7670",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "1c7c20b4c6369c141ed1021b4d278f5b1fd189382887aa00359aefc58498e6e7"
+    },
+    "blind": {
+      "status": "HOLD",
+      "counts": {
+        "UNASSESSED": 64
+      },
+      "stops": [
+        32
+      ],
+      "minima": [],
+      "calls": 65,
+      "checks": 0,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "added": 0,
+      "seconds": 3.566207400057465,
+      "cpu": 0.609375,
+      "peak_bytes": 50765824,
+      "plan": "66900be531365190cf2e5246efc6ccf4b6f02bb4c1a5b5f5648cc4b53d1bc91d",
+      "evidence": "dede2e650c50139e7e1fe2007ae4d207e85ff832c156e50d1c8d59ef9b433276",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a"
+    },
+    "binary": {
+      "status": "HOLD",
+      "counts": {
+        "PASS": 40,
+        "FAIL": 24
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "inclusive"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 70,
+      "checks": 0,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5
+      },
+      "added": 0,
+      "seconds": 3.1583058999385685,
+      "cpu": 0.75,
+      "peak_bytes": 50765824,
+      "plan": "7d841d96bcafac6f3ec199a7688c8447ed5ba1fa2cea9d1100db15fa5058e1fb",
+      "evidence": "5ba1cc2036c6d6bfdcafcbf93027ee90d8db21aeebbd2a0bc045738dcadde77e",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a"
+    },
+    "partial": {
+      "status": "HOLD",
+      "counts": {
+        "PASS": 40,
+        "FAIL": 24
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          "boundary",
+          [
+            "inclusive"
+          ],
+          "smallest_within_changes"
+        ],
+        [
+          "lettercase",
+          [
+            "upper"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 106,
+      "checks": 28,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 13,
+        "verification": 28
+      },
+      "added": 0,
+      "seconds": 5.409141699899919,
+      "cpu": 1.328125,
+      "peak_bytes": 50864128,
+      "plan": "81c54796a711549de8b5728194f8b629e802c48fa0c7c09744f0f18f3c4cb968",
+      "evidence": "1d19ed8d57989c2f8d324c679f7a5ddb36af426bf83324d1aebdd9a060d8fddf",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+      "fixed": "HOLD",
+      "suite": "32c3475b0df289f8976c6e7f4c24ed2651114480842213fc5cbe8a39517b1ce9",
+      "linked": true
+    },
+    "partial-all": {
+      "status": "HOLD",
+      "counts": {
+        "PASS": 40,
+        "FAIL": 24
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          "boundary",
+          [
+            "inclusive"
+          ],
+          "smallest_within_changes"
+        ],
+        [
+          "lettercase",
+          [
+            "upper"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 106,
+      "checks": 28,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 13,
+        "verification": 28
+      },
+      "added": 0,
+      "seconds": 6.252917400095612,
+      "cpu": 1.53125,
+      "peak_bytes": 52031488,
+      "plan": "5524f69b344ee88f1bb91dbe52a93404f37bfa9da17d330031703956260e1391",
+      "evidence": "b5fde20152c827807bed51d60c4a508abf6e4d646212e5a2c86f100495948efb",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+      "fixed": "HOLD",
+      "suite": "32c3475b0df289f8976c6e7f4c24ed2651114480842213fc5cbe8a39517b1ce9",
+      "linked": true,
+      "extra": "NOT_RUN"
+    },
+    "full": {
+      "status": "HOLD",
+      "counts": {
+        "PASS": 40,
+        "FAIL": 24
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          "boundary",
+          [
+            "inclusive"
+          ],
+          "smallest_within_changes"
+        ],
+        [
+          "lettercase",
+          [
+            "upper"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 106,
+      "checks": 28,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 13,
+        "verification": 28
+      },
+      "added": 0,
+      "seconds": 5.055829899967648,
+      "cpu": 1.40625,
+      "peak_bytes": 52461568,
+      "plan": "88d06e262c6a3ba19c5a08e3d9be46e671877f2a5c2899d29337f70743eb80ed",
+      "evidence": "812407bf8840c5540b9c476a632ed41e72b76eb0d11785ce6e82f1d51d3a7471",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "32c3475b0df289f8976c6e7f4c24ed2651114480842213fc5cbe8a39517b1ce9",
+      "linked": true
+    },
+    "full-all": {
+      "status": "HOLD",
+      "counts": {
+        "PASS": 40,
+        "FAIL": 24
+      },
+      "stops": [
+        32,
+        119
+      ],
+      "minima": [
+        [
+          "boundary",
+          [
+            "inclusive"
+          ],
+          "smallest_within_changes"
+        ],
+        [
+          "lettercase",
+          [
+            "upper"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 362,
+      "checks": 284,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 13,
+        "verification": 28
+      },
+      "added": 256,
+      "seconds": 18.01012079999782,
+      "cpu": 5.953125,
+      "peak_bytes": 54116352,
+      "plan": "43f9d19268fda917711d26c2eff5260f689c2dfa807cfbde6343750e374b1ebf",
+      "evidence": "7c1a484a74dc82274d516b2052ce7db22b00688f7f678d4f58ef8e93b27b3167",
+      "verified": "VERIFIED",
+      "order": "359aa7e1fb22cae0a7035c22f9d2cf78c29352c8e897987be18eedd060cc4930",
+      "observed": "2559d60ba12900dd3c9bda497bf5aa2714abcb5a53030b22ceeb1774154bec7a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "32c3475b0df289f8976c6e7f4c24ed2651114480842213fc5cbe8a39517b1ce9",
+      "linked": true,
+      "extra": "VERIFIED_OBSERVATIONS"
+    }
+  }
+}

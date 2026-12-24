@@ -1,0 +1,96 @@
+{
+  "name": "F1",
+  "engine": "bada3ac8a7526be7631b0d22bea23f8472d8196ce31868155da572671d22c9ca",
+  "full_match": true,
+  "source": "f9176e8f90483d527b565d86d03f7da2b258601c7df00277f650b035db23c362",
+  "unchanged": true,
+  "files": 7,
+  "tested": 1280,
+  "calls": 1300,
+  "seconds": 0.11251370003446937,
+  "cpu": 0.125,
+  "outcomes": {
+    "mutation": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 48,
+        "PASS": 16
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "first_extra"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 85,
+      "checks": 16,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 4,
+        "verification": 16
+      },
+      "added": 0,
+      "seconds": 4.255959599977359,
+      "cpu": 1.234375,
+      "peak_bytes": 53014528,
+      "plan": "60a381e66db3dd70c033d6033e5cc1ffa0eed3f15fb9c1cb2d1ec3a384ac15fb",
+      "evidence": "25088317668c4901bc385bf86e1ed0b468db2c4b2bd0e2d7ead6fb0bce4b36cd",
+      "verified": "VERIFIED",
+      "order": "8a03a2ccef357450242005790faaa839c3977720e4d20dceea8789c3c4fe1fc6",
+      "observed": "3e5e01312e6a7ac538e6a65dc3aef7801b46eeff99413f6cb2f8933313970282",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "225ed5b379ca2e6719e88acf43c4290a5ba772d41e452bbc3dd1df3df2fe5d91",
+      "linked": true
+    },
+    "mutation-all": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 48,
+        "PASS": 16
+      },
+      "stops": [
+        32,
+        98
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "first_extra"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 341,
+      "checks": 272,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 4,
+        "verification": 16
+      },
+      "added": 256,
+      "seconds": 17.184890699922107,
+      "cpu": 4.75,
+      "peak_bytes": 55484416,
+      "plan": "653d92b03b6e5c750b5e8d15cd3c9c7c4e82332dbefd94371f12c064ce2d8746",
+      "evidence": "d0917fd3dbff518971fe3c5e486a455b76ef546a2a3772c13abcd5b299b0eb49",
+      "verified": "VERIFIED",
+      "order": "8a03a2ccef357450242005790faaa839c3977720e4d20dceea8789c3c4fe1fc6",
+      "observed": "3e5e01312e6a7ac538e6a65dc3aef7801b46eeff99413f6cb2f8933313970282",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "225ed5b379ca2e6719e88acf43c4290a5ba772d41e452bbc3dd1df3df2fe5d91",
+      "linked": true,
+      "extra": "VERIFIED_OBSERVATIONS"
+    }
+  }
+}
