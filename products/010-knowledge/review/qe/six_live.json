@@ -1,0 +1,51 @@
+{
+ "search": {
+  "pairwise": {
+   "calls": {
+    "training": 40,
+    "screen": 320
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "rotation": {
+   "calls": {
+    "training": 40,
+    "screen": 320,
+    "reduce": 1,
+    "replay": 2
+   },
+   "hits": [
+    {
+     "block": 15,
+     "mask": 8,
+     "exact": true,
+     "signal": "text:reason:context_conflict",
+     "origin": 8,
+     "repeated": true,
+     "minimal": true
+    }
+   ],
+   "interactions": 0
+  },
+  "layered": {
+   "calls": {
+    "training": 40,
+    "screen": 460,
+    "replay": 2
+   },
+   "hits": [
+    {
+     "block": 15,
+     "mask": 8,
+     "exact": true,
+     "signal": "text:reason:context_conflict",
+     "origin": 8,
+     "repeated": true,
+     "minimal": true
+    }
+   ],
+   "interactions": 9
+  }
+ }
+}

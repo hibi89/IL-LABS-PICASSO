@@ -1,0 +1,787 @@
+{
+ "search": [
+  {
+   "index": 4,
+   "changes": [
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "d1",
+     "2026-11-30"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "event",
+     "EVENT"
+    ],
+    [
+     "known",
+     "2025-12-20"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 32,
+   "changes": [
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d1",
+     "2027-08-01"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 3,
+   "changes": [
+    [
+     "known",
+     "2027-12-20"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "query",
+     "출장 경비"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "d1",
+     "2027-01-02"
+    ],
+    [
+     "event",
+     "EVENT"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 21,
+   "changes": [
+    [
+     "d2",
+     "2026-11-30"
+    ],
+    [
+     "known",
+     "2025-12-20"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d1",
+     "2026-12-01"
+    ],
+    [
+     "event",
+     "TRIP_END"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 9,
+   "changes": [
+    [
+     "known",
+     "2026-12-21"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "event",
+     "EVENT"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 24,
+   "changes": [
+    [
+     "d1",
+     "2026-11-16"
+    ],
+    [
+     "known",
+     "2026-12-21"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 30,
+   "changes": [
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "known",
+     "2026-12-19"
+    ],
+    [
+     "d1",
+     "2026-12-02"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 5,
+   "changes": [
+    [
+     "known",
+     "2026-12-21"
+    ],
+    [
+     "mode",
+     "LOOKUP"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "query",
+     "출장 경비"
+    ],
+    [
+     "event",
+     "EVENT"
+    ],
+    [
+     "d1",
+     "2026-12-01"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 1,
+   "changes": [
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "known",
+     "2026-12-21"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "d1",
+     "2026-12-02"
+    ],
+    [
+     "event",
+     "EVENT"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 11,
+   "changes": [
+    [
+     "d2",
+     "2026-11-30"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d1",
+     "2026-11-29"
+    ],
+    [
+     "mode",
+     "LOOKUP"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "known",
+     "2026-12-19"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 23,
+   "changes": [
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d1",
+     "2026-11-16"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 5,
+     "field": "certainty",
+     "kind": "switch",
+     "old": "NO",
+     "new": "YES"
+    },
+    {
+     "mask": 5,
+     "field": "label",
+     "kind": "switch",
+     "old": "근거 부족",
+     "new": "근거 확인"
+    },
+    {
+     "mask": 5,
+     "field": "reason",
+     "kind": "switch",
+     "old": "선택한 조건에서 확인 가능한 근거가 없습니다.",
+     "new": "현재 열람 범위에서 적용되는 승인 근거입니다."
+    },
+    {
+     "mask": 5,
+     "field": "status",
+     "kind": "switch",
+     "old": "NONE",
+     "new": "FOUND"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "index": 28,
+   "changes": [
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "known",
+     "2026-12-19"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 20,
+   "changes": [
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "d1",
+     "2027-12-03"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "known",
+     "2026-12-21"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 16,
+   "changes": [
+    [
+     "d1",
+     "2026-11-16"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "known",
+     "2026-12-20"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "event",
+     "TRIP_END"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 36,
+     "field": "certainty",
+     "kind": "switch",
+     "old": "NO",
+     "new": "YES"
+    },
+    {
+     "mask": 36,
+     "field": "label",
+     "kind": "switch",
+     "old": "근거 부족",
+     "new": "근거 확인"
+    },
+    {
+     "mask": 36,
+     "field": "reason",
+     "kind": "switch",
+     "old": "선택한 조건에서 확인 가능한 근거가 없습니다.",
+     "new": "현재 열람 범위에서 적용되는 승인 근거입니다."
+    },
+    {
+     "mask": 36,
+     "field": "status",
+     "kind": "switch",
+     "old": "NONE",
+     "new": "FOUND"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    4,
+    32,
+    36
+   ]
+  },
+  {
+   "index": 31,
+   "changes": [
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "known",
+     "2026-12-19"
+    ],
+    [
+     "query",
+     "출장 경비"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "event",
+     "EVENT"
+    ],
+    [
+     "d1",
+     "2026-11-30"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 8,
+   "changes": [
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "known",
+     "2026-12-19"
+    ],
+    [
+     "mode",
+     "LOOKUP"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "event",
+     "EVENT"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {
+    "8": [
+     "text:reason:context_conflict"
+    ],
+    "9": [
+     "text:reason:context_conflict"
+    ],
+    "10": [
+     "text:reason:context_conflict"
+    ]
+   },
+   "minimal": [
+    {
+     "mask": 8,
+     "exact": true,
+     "signal": "text:reason:context_conflict"
+    }
+   ],
+   "repeated": [
+    0,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "index": 37,
+   "changes": [
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "d1",
+     "2026-12-02"
+    ],
+    [
+     "known",
+     "2026-12-19"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 34,
+   "changes": [
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "d1",
+     "2026-12-04"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "known",
+     "2026-12-09"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 18,
+   "changes": [
+    [
+     "scope",
+     "HQ"
+    ],
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "d1",
+     "2026-11-21"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ],
+    [
+     "mode",
+     "COMPARE"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 10,
+     "field": "certainty",
+     "kind": "switch",
+     "old": "NO",
+     "new": "YES"
+    }
+   ],
+   "alerts": {
+    "49": [
+     "text:reason:context_conflict"
+    ],
+    "53": [
+     "text:reason:context_conflict"
+    ]
+   },
+   "minimal": [
+    {
+     "mask": 49,
+     "exact": true,
+     "signal": "text:reason:context_conflict"
+    }
+   ],
+   "repeated": [
+    0,
+    1,
+    2,
+    8,
+    10,
+    16,
+    17,
+    32,
+    33,
+    48,
+    49,
+    53
+   ]
+  },
+  {
+   "index": 17,
+   "changes": [
+    [
+     "event",
+     "TRIP_END"
+    ],
+    [
+     "query",
+     "국내 출장"
+    ],
+    [
+     "scope",
+     "BUSAN"
+    ],
+    [
+     "d1",
+     "2027-11-15"
+    ],
+    [
+     "known",
+     "2026-12-11"
+    ],
+    [
+     "d2",
+     "2026-12-01"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  }
+ ]
+}
