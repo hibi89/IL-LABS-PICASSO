@@ -1,0 +1,433 @@
+[
+  {
+    "case": "Q37",
+    "events": [
+      {
+        "subject": null,
+        "action": "이다",
+        "condition": "현재 열람 범위에서",
+        "target": null,
+        "time": [
+          "현재"
+        ],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q04",
+    "events": [
+      {
+        "subject": null,
+        "action": "이다",
+        "condition": null,
+        "target": null,
+        "time": [
+          "기준일보다 늦은"
+        ],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "가능",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q38",
+    "events": [
+      {
+        "subject": "근거",
+        "action": "없",
+        "condition": "선택한 조건에서",
+        "target": null,
+        "time": [],
+        "negative": true
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q22",
+    "events": [
+      {
+        "subject": "조건",
+        "action": "바뀌",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q07",
+    "events": [
+      {
+        "subject": null,
+        "action": "확인",
+        "condition": null,
+        "target": "연결",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q08",
+    "events": [
+      {
+        "subject": "내용",
+        "action": "같",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": "번호",
+        "action": "바뀌",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": [
+      {
+        "pair": [
+          "after",
+          "before"
+        ],
+        "field": "text",
+        "claimed_change": false,
+        "observed_change": false
+      },
+      {
+        "pair": [
+          "after",
+          "before"
+        ],
+        "field": "number",
+        "claimed_change": true,
+        "observed_change": true
+      }
+    ]
+  },
+  {
+    "case": "Q09",
+    "events": [
+      {
+        "subject": null,
+        "action": "확인",
+        "condition": null,
+        "target": "이력",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q12",
+    "events": [
+      {
+        "subject": "번호",
+        "action": "같",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": "조건",
+        "action": "바뀌",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": [
+      {
+        "pair": [
+          "after",
+          "before"
+        ],
+        "field": "number",
+        "claimed_change": false,
+        "observed_change": false
+      }
+    ]
+  },
+  {
+    "case": "Q14",
+    "events": [
+      {
+        "subject": "값",
+        "action": "다릅",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "전달",
+        "condition": null,
+        "target": "원문",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q15",
+    "events": [
+      {
+        "subject": null,
+        "action": "표시",
+        "condition": null,
+        "target": "근거",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q19",
+    "events": [
+      {
+        "subject": "해석",
+        "action": "필요",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q26",
+    "events": [
+      {
+        "subject": "단위",
+        "action": "다릅",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "확인",
+        "condition": null,
+        "target": "조건",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q40",
+    "events": [
+      {
+        "subject": null,
+        "action": "이다",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "확인",
+        "condition": null,
+        "target": "원문",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q28",
+    "events": [
+      {
+        "subject": "기간",
+        "action": "겹칩",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "확인",
+        "condition": null,
+        "target": "구간",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q30",
+    "events": [
+      {
+        "subject": "내용",
+        "action": "같",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "확인",
+        "condition": null,
+        "target": "근거",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": [
+      {
+        "pair": [
+          "after",
+          "before"
+        ],
+        "field": "number",
+        "claimed_change": false,
+        "observed_change": false
+      },
+      {
+        "pair": [
+          "after",
+          "before"
+        ],
+        "field": "text",
+        "claimed_change": false,
+        "observed_change": false
+      }
+    ]
+  },
+  {
+    "case": "Q39",
+    "events": [
+      {
+        "subject": null,
+        "action": "선택",
+        "condition": null,
+        "target": "사업장",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q32",
+    "events": [
+      {
+        "subject": null,
+        "action": "입력",
+        "condition": null,
+        "target": "기준일",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q34",
+    "events": [
+      {
+        "subject": null,
+        "action": "표시",
+        "condition": null,
+        "target": null,
+        "time": [],
+        "negative": true
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  },
+  {
+    "case": "Q36",
+    "events": [
+      {
+        "subject": "날짜",
+        "action": null,
+        "condition": null,
+        "target": null,
+        "time": [
+          "과거",
+          "이후"
+        ],
+        "negative": false
+      },
+      {
+        "subject": null,
+        "action": "바꾸",
+        "condition": null,
+        "target": "날짜",
+        "time": [],
+        "negative": false
+      }
+    ],
+    "causal": [],
+    "signals": [],
+    "checks": []
+  }
+]

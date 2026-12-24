@@ -1,0 +1,89 @@
+[
+  {
+    "input": "d1",
+    "effect": [
+      "conditions",
+      "proof"
+    ],
+    "unchanged": [
+      "after",
+      "after_ids",
+      "approval",
+      "before",
+      "before_ids",
+      "certainty",
+      "label",
+      "links",
+      "match",
+      "parts",
+      "reason",
+      "status"
+    ],
+    "unstable": [],
+    "baseline": "2026-11-30",
+    "variant": "2026-11-29",
+    "checks": {
+      "status": "no_change_in_trial",
+      "reason": "no_change_in_trial",
+      "before_ids": "no_change_in_trial"
+    }
+  },
+  {
+    "input": "d1",
+    "effect": [
+      "before",
+      "before_ids",
+      "conditions",
+      "proof"
+    ],
+    "unchanged": [
+      "after",
+      "after_ids",
+      "approval",
+      "certainty",
+      "label",
+      "links",
+      "match",
+      "parts",
+      "reason",
+      "status"
+    ],
+    "unstable": [],
+    "baseline": "2026-11-30",
+    "variant": "2026-12-01",
+    "checks": {
+      "status": "no_change_in_trial",
+      "reason": "no_change_in_trial",
+      "before_ids": "observed_change"
+    }
+  },
+  {
+    "input": "d1",
+    "effect": [
+      "approval",
+      "before",
+      "before_ids",
+      "certainty",
+      "conditions",
+      "label",
+      "match",
+      "proof",
+      "reason",
+      "status"
+    ],
+    "unchanged": [
+      "after",
+      "after_ids",
+      "links",
+      "parts"
+    ],
+    "unstable": [],
+    "baseline": "2026-11-30",
+    "variant": "2027-01-01",
+    "checks": {
+      "status": "observed_change",
+      "reason": "observed_change",
+      "before_ids": "observed_change"
+    }
+  }
+]
