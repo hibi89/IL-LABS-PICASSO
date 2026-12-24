@@ -23,6 +23,8 @@ def check(cache, result):
         designs = dataset(cache/(name+'.json'))['designs']
         sources = select(profiles,family,1,designs)['sources']
         assert all(x['family']!=digest(family) for x in sources)
+        selected = ['md','pilot'] if family=='bid' else ['pilot'] if family=='md' else ['md']
+        assert [x['family'] for x in sources]==[digest(x) for x in selected]
         raw = read(path)
         assert len(raw)==1200
         idx = {(int(x['budget']),x['method'],int(x['rep'])):x for x in raw}
