@@ -1,0 +1,66 @@
+{
+  "scope": "Private static preview on 127.0.0.1 only. No remote write, live agents or deployment.",
+  "ref": "39667801f2a640b67a2173e533b5386ea0c8d91c",
+  "pre": 64,
+  "post": 69,
+  "endingsOnly": 59,
+  "replace": [
+    "audit.js",
+    "index.html",
+    "main.js",
+    "style.css"
+  ],
+  "add": [
+    "compare.js",
+    "inspection.js",
+    "light.js",
+    "parse.js",
+    "totals.js"
+  ],
+  "roundtrip": true,
+  "driftStops": 2,
+  "sessions": [
+    {
+      "width": 1366,
+      "height": 768,
+      "dark": false,
+      "engine": "159.0.8154.113",
+      "channel": "chrome",
+      "serials": 400,
+      "extraQueries": 16,
+      "exports": 8,
+      "scans": 16,
+      "externalRequests": 0,
+      "equal": true,
+      "sha256": "5882457ccc7ee616a4d0f2ea6b9650456d480ae10fbfcb2327057b59db1fff3b"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dark": true,
+      "engine": "156.0.8078.4",
+      "channel": "chromium",
+      "serials": 48,
+      "extraQueries": 16,
+      "exports": 8,
+      "scans": 16,
+      "externalRequests": 0,
+      "equal": true,
+      "sha256": "4d53233c9e05c8cf1cc7fb73f6fbd684587bd79c0c93eca419c9fbfd0a57d3e4"
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "dark": false,
+      "engine": "156.0.8078.4",
+      "channel": "chromium",
+      "serials": 48,
+      "extraQueries": 16,
+      "exports": 8,
+      "scans": 16,
+      "externalRequests": 0,
+      "equal": true,
+      "sha256": "4d53233c9e05c8cf1cc7fb73f6fbd684587bd79c0c93eca419c9fbfd0a57d3e4"
+    }
+  ]
+}
