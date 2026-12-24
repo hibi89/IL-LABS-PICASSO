@@ -1,0 +1,142 @@
+{
+  "engine": "e0254c1a3144d9ce722f0f9de81c7e2b94a1a38bef5e406cb3fc77058fdb0021",
+  "python": "3.11.9",
+  "report": {
+    "by_method": {
+      "file_PASS": 242,
+      "file_UNASSESSED": 1,
+      "statement_PASS": 242,
+      "statement_UNASSESSED": 1
+    },
+    "by_type": {
+      "display": 1,
+      "free": 1,
+      "hand": 1,
+      "missing": 1,
+      "period": 60,
+      "sign": 57,
+      "step": 60,
+      "true": 60,
+      "unit": 1,
+      "zero": 1
+    },
+    "controls": {
+      "both": 242,
+      "n": 242,
+      "one": 242,
+      "pair": 0
+    },
+    "cpu_ns": 9062500000,
+    "dependencies": {
+      "defusedxml": "0.7.1",
+      "openpyxl": "3.1.5",
+      "pptx": "1.0.2"
+    },
+    "differences": [
+      [
+        46,
+        "file",
+        "true",
+        "UNASSESSED",
+        "일치",
+        "불일치"
+      ],
+      [
+        46,
+        "statement",
+        "true",
+        "UNASSESSED",
+        "일치",
+        "불일치"
+      ]
+    ],
+    "elapsed_ns": 2083188600,
+    "file_calls": 243,
+    "frozen": 242,
+    "hand": [
+      237,
+      "hand",
+      "불일치",
+      "불일치",
+      "불일치"
+    ],
+    "peak_bytes": 62111744,
+    "points": 243,
+    "reference_id": "fdf9f37d4fb19b3a7350ec970891a2a042c105354c0268553993677b3a08f544",
+    "register_and_assess_pairs": 243,
+    "semantic": {
+      "미검사→미검사": 1,
+      "보류→보류": 3,
+      "불일치→불일치": 179,
+      "일치→불일치": 1,
+      "일치→일치": 59
+    },
+    "statement_ns": 1093672100,
+    "trace": "c3674281a2c05713231162bdf68b84e8b1bcddd5e74e2405f0a2938d53f58600",
+    "unchanged": true,
+    "wall_ns": 9641021500
+  },
+  "team": {
+    "by_method": {
+      "current_PASS": 192,
+      "disagree": 0,
+      "legacy_PASS": 192
+    },
+    "calls": 384,
+    "controls": {
+      "day_both": 192,
+      "day_one": 192,
+      "day_pair": 0,
+      "quantity_both": 192,
+      "quantity_one": 192,
+      "quantity_pair": 0,
+      "won_both": 192,
+      "won_one": 192,
+      "won_pair": 0
+    },
+    "cpu_ns": 234375000,
+    "elapsed_ns": 21591600,
+    "errors": [],
+    "large": [
+      {
+        "errors": 0,
+        "n": 1000,
+        "quantity": 15000,
+        "won": 152000
+      },
+      {
+        "errors": 0,
+        "n": 1000,
+        "quantity": 15000,
+        "won": 152000
+      }
+    ],
+    "large_calls": {
+      "current_compute": 1000,
+      "current_stage": 1,
+      "legacy_file": 1
+    },
+    "large_ns": 75850900,
+    "large_rows": 1000,
+    "peak_bytes": 33316864,
+    "point_32": [
+      32,
+      [
+        "2024-03-01",
+        12,
+        213
+      ],
+      [
+        "2024-03-01",
+        12,
+        213
+      ]
+    ],
+    "points": 192,
+    "reference_id": "7a7a707db1961fa1e2c5c9a05b1ac60e4aa3b1d69ad07be1103b8ff0b2d11b0c",
+    "trace": "816a3dd8192c502c8738c82fe5a383b7399faf90053bbf49e20b54031a6b02b2",
+    "unchanged": true,
+    "wall_ns": 300568300
+  },
+  "test": "QE13-006"
+}
