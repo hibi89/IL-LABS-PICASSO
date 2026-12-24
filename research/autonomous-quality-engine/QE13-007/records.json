@@ -1,0 +1,1041 @@
+{
+  "engine": "1d2979412227b53b6d7a51c7727ae6ce4d040598c7a49df6079a9da473df0a24",
+  "orders": {
+    "current": {
+      "cost_ns": {
+        "analyze": 0,
+        "calculate": 51965200,
+        "review": 1461600,
+        "workbook": 1895498300
+      },
+      "modules": {
+        "columns.py": "caede0e47b7c570486240068ab7dd7e79e99845336f686b4201e756a4dcd285a",
+        "continuity.py": "d11db2e4ac3411e70dce903d998e3a6fc78037a4c665b7518e0b317e73406cf5",
+        "engine.py": "cb4e1f3008202cb622b6e7703b693b3b3690c57cc0ed72ad3c09ee013a835884",
+        "report.py": "e6aa44af017eb8d0c78377593a02493a8c0df7c1fc1354d14e97eda24587ec03",
+        "store.py": "2bb7e0dcebcfa1e8546d0bdf8a16a7e187ffb42f814dcaa0757f34503e9cc7a6"
+      },
+      "reference_id": "22f2dacb1f937cbecf49892a0a89c4e5cf7ba58b341ccb6cf09387a58489c86c",
+      "repeated": true,
+      "rows": [
+        {
+          "caption": "577 EA · 7 BOX",
+          "case": "full",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              577,
+              573,
+              4
+            ],
+            [
+              "BOX",
+              7,
+              7,
+              0
+            ]
+          ],
+          "net": 110801,
+          "preview": [
+            [
+              "EA",
+              577,
+              573,
+              4
+            ],
+            [
+              "BOX",
+              7,
+              7,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "576 EA · 8 BOX",
+          "case": "full-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              576,
+              572,
+              4
+            ],
+            [
+              "BOX",
+              8,
+              8,
+              0
+            ]
+          ],
+          "net": 133551,
+          "preview": [
+            [
+              "EA",
+              576,
+              572,
+              4
+            ],
+            [
+              "BOX",
+              8,
+              8,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "60 EA · 3 BOX",
+          "case": "two",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ],
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "net": 960000,
+          "preview": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ],
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "59 EA · 4 BOX",
+          "case": "two-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ],
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "net": 982750,
+          "preview": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ],
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "60 EA",
+          "case": "ea",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ]
+          ],
+          "net": 960000,
+          "preview": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "59 EA",
+          "case": "ea-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ]
+          ],
+          "net": 984000,
+          "preview": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "3 BOX",
+          "case": "box",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "net": 0,
+          "preview": [
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "4 BOX",
+          "case": "box-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "net": -1250,
+          "preview": [
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "scalar": null
+        }
+      ],
+      "timing_ns": [
+        [
+          1032820000,
+          937500000
+        ],
+        [
+          916324000,
+          750000000
+        ]
+      ],
+      "unchanged": true,
+      "version": "ac0aecdd36ca4eca0e8e14a9cb30cdb4ff164e45"
+    },
+    "fixed": {
+      "cost_ns": {
+        "analyze": 0,
+        "calculate": 44079700,
+        "review": 1439400,
+        "workbook": 1931090700
+      },
+      "modules": {
+        "columns.py": "caede0e47b7c570486240068ab7dd7e79e99845336f686b4201e756a4dcd285a",
+        "continuity.py": "d11db2e4ac3411e70dce903d998e3a6fc78037a4c665b7518e0b317e73406cf5",
+        "engine.py": "cb4e1f3008202cb622b6e7703b693b3b3690c57cc0ed72ad3c09ee013a835884",
+        "report.py": "e6aa44af017eb8d0c78377593a02493a8c0df7c1fc1354d14e97eda24587ec03",
+        "store.py": "2bb7e0dcebcfa1e8546d0bdf8a16a7e187ffb42f814dcaa0757f34503e9cc7a6"
+      },
+      "reference_id": "22f2dacb1f937cbecf49892a0a89c4e5cf7ba58b341ccb6cf09387a58489c86c",
+      "repeated": true,
+      "rows": [
+        {
+          "caption": "577 EA · 7 BOX",
+          "case": "full",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              577,
+              573,
+              4
+            ],
+            [
+              "BOX",
+              7,
+              7,
+              0
+            ]
+          ],
+          "net": 110801,
+          "preview": [
+            [
+              "EA",
+              577,
+              573,
+              4
+            ],
+            [
+              "BOX",
+              7,
+              7,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "576 EA · 8 BOX",
+          "case": "full-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              576,
+              572,
+              4
+            ],
+            [
+              "BOX",
+              8,
+              8,
+              0
+            ]
+          ],
+          "net": 133551,
+          "preview": [
+            [
+              "EA",
+              576,
+              572,
+              4
+            ],
+            [
+              "BOX",
+              8,
+              8,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "60 EA · 3 BOX",
+          "case": "two",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ],
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "net": 960000,
+          "preview": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ],
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "59 EA · 4 BOX",
+          "case": "two-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ],
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "net": 982750,
+          "preview": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ],
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "60 EA",
+          "case": "ea",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ]
+          ],
+          "net": 960000,
+          "preview": [
+            [
+              "EA",
+              60,
+              60,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "59 EA",
+          "case": "ea-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ]
+          ],
+          "net": 984000,
+          "preview": [
+            [
+              "EA",
+              59,
+              59,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "3 BOX",
+          "case": "box",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "net": 0,
+          "preview": [
+            [
+              "BOX",
+              3,
+              3,
+              0
+            ]
+          ],
+          "scalar": null
+        },
+        {
+          "caption": "4 BOX",
+          "case": "box-changed",
+          "checks": [
+            "PASS",
+            "PASS"
+          ],
+          "decisions": 25,
+          "details": [
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "net": -1250,
+          "preview": [
+            [
+              "BOX",
+              4,
+              4,
+              0
+            ]
+          ],
+          "scalar": null
+        }
+      ],
+      "timing_ns": [
+        [
+          983848300,
+          859375000
+        ],
+        [
+          992990000,
+          875000000
+        ]
+      ],
+      "unchanged": true,
+      "version": "f2a37c41f9f5a9363bb84e5362f3b4c52f329fa4"
+    },
+    "prev": {
+      "cost_ns": {
+        "analyze": 0,
+        "calculate": 42409000,
+        "review": 1374200,
+        "workbook": 1949297900
+      },
+      "modules": {
+        "columns.py": "caede0e47b7c570486240068ab7dd7e79e99845336f686b4201e756a4dcd285a",
+        "continuity.py": "d11db2e4ac3411e70dce903d998e3a6fc78037a4c665b7518e0b317e73406cf5",
+        "engine.py": "fa27d17e97d25f5f225f62f801d6bf229eac8bb3b6093a8b1b790ef97742d208",
+        "report.py": "ef97c062e44925ad4cfd0bec604a8365a35b969c2de6e02083e77d42a4091df0",
+        "store.py": "5e0db4f2a48bfb6d4c2af5ef14c1a0ee0dfe17a611a2ed8e3d6391a69bec9d8f"
+      },
+      "reference_id": "22f2dacb1f937cbecf49892a0a89c4e5cf7ba58b341ccb6cf09387a58489c86c",
+      "repeated": true,
+      "rows": [
+        {
+          "caption": "584",
+          "case": "full",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 110801,
+          "preview": [],
+          "scalar": "584"
+        },
+        {
+          "caption": "584",
+          "case": "full-changed",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 133551,
+          "preview": [],
+          "scalar": "584"
+        },
+        {
+          "caption": "63",
+          "case": "two",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 960000,
+          "preview": [],
+          "scalar": "63"
+        },
+        {
+          "caption": "63",
+          "case": "two-changed",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 982750,
+          "preview": [],
+          "scalar": "63"
+        },
+        {
+          "caption": "60",
+          "case": "ea",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 960000,
+          "preview": [],
+          "scalar": "60"
+        },
+        {
+          "caption": "59",
+          "case": "ea-changed",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 984000,
+          "preview": [],
+          "scalar": "59"
+        },
+        {
+          "caption": "3",
+          "case": "box",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": 0,
+          "preview": [],
+          "scalar": "3"
+        },
+        {
+          "caption": "4",
+          "case": "box-changed",
+          "checks": [
+            "FAIL",
+            "FAIL"
+          ],
+          "decisions": 25,
+          "details": [],
+          "net": -1250,
+          "preview": [],
+          "scalar": "4"
+        }
+      ],
+      "timing_ns": [
+        [
+          1127143700,
+          1078125000
+        ],
+        [
+          866139000,
+          734375000
+        ]
+      ],
+      "unchanged": true,
+      "version": "5813215deb5844dd66c14f3475ec3b1a60202976"
+    }
+  },
+  "orders_end_to_end_ns": 6116858500,
+  "orders_peak_bytes": 70963200,
+  "python": "3.11.9",
+  "report": {
+    "HQ17": {
+      "cost_ns": {
+        "analyze": 176684800,
+        "calculate": 0,
+        "review": 2670700,
+        "workbook": 0
+      },
+      "modules": {
+        "engine.py": "4322ab38cc1d7fd401f73e8b97c2755fd9486f211e3034ac10b9da43552837cf",
+        "shared.py": "c1c3425993368c59edeba3b366707c0bc79828832531eff9f98caeca210b4a2a"
+      },
+      "reference_id": "4d62e75e0e2cd94ee593235cd89a1357cbf7eb33296049ab13cf7e64e97f1e7e",
+      "repeated": true,
+      "rows": [
+        {
+          "case": "hidden_integer",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "hidden_percent",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "general",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "one_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "percent_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "zero",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "sign",
+          "expected": "불일치",
+          "observed": "불일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "relative",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        }
+      ],
+      "timing_ns": [
+        [
+          96502100,
+          93750000
+        ],
+        [
+          83018000,
+          93750000
+        ]
+      ],
+      "unchanged": true,
+      "version": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9"
+    },
+    "R1": {
+      "cost_ns": {
+        "analyze": 127105800,
+        "calculate": 0,
+        "review": 1803300,
+        "workbook": 0
+      },
+      "modules": {
+        "engine.py": "33a2b832f9fac043af7e9fc2830d35f4277c4037d2498375b8e38b5fda2228fc",
+        "shared.py": "55b6045db612f52c52aa41a689ef46986c5bb7b6bcfa1c98fdeabf139d3ca6a1"
+      },
+      "reference_id": "4d62e75e0e2cd94ee593235cd89a1357cbf7eb33296049ab13cf7e64e97f1e7e",
+      "repeated": true,
+      "rows": [
+        {
+          "case": "hidden_integer",
+          "expected": "보류",
+          "observed": "일치",
+          "verdict": "FAIL"
+        },
+        {
+          "case": "hidden_percent",
+          "expected": "보류",
+          "observed": "일치",
+          "verdict": "FAIL"
+        },
+        {
+          "case": "general",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "one_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "percent_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "zero",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "sign",
+          "expected": "불일치",
+          "observed": "불일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "relative",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        }
+      ],
+      "timing_ns": [
+        [
+          63806700,
+          62500000
+        ],
+        [
+          65204400,
+          78125000
+        ]
+      ],
+      "unchanged": true,
+      "version": "7483090d1e29f2b0d2b6769cf87b7c69ee93fb666bd1c8908ef1f4c3b60d52e7"
+    },
+    "R2": {
+      "cost_ns": {
+        "analyze": 155831100,
+        "calculate": 0,
+        "review": 2218700,
+        "workbook": 0
+      },
+      "modules": {
+        "engine.py": "cb3fd72a9ca5f22c3369aef2bfe80cf51f90810f7164da9328efb26d41752cea",
+        "shared.py": "c1c3425993368c59edeba3b366707c0bc79828832531eff9f98caeca210b4a2a"
+      },
+      "reference_id": "4d62e75e0e2cd94ee593235cd89a1357cbf7eb33296049ab13cf7e64e97f1e7e",
+      "repeated": true,
+      "rows": [
+        {
+          "case": "hidden_integer",
+          "expected": "보류",
+          "observed": "일치",
+          "verdict": "FAIL"
+        },
+        {
+          "case": "hidden_percent",
+          "expected": "보류",
+          "observed": "일치",
+          "verdict": "FAIL"
+        },
+        {
+          "case": "general",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "one_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "percent_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "zero",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "sign",
+          "expected": "불일치",
+          "observed": "불일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "relative",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        }
+      ],
+      "timing_ns": [
+        [
+          71534600,
+          78125000
+        ],
+        [
+          86618900,
+          78125000
+        ]
+      ],
+      "unchanged": true,
+      "version": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4"
+    },
+    "R3": {
+      "cost_ns": {
+        "analyze": 172974900,
+        "calculate": 0,
+        "review": 2437900,
+        "workbook": 0
+      },
+      "modules": {
+        "engine.py": "f5cf322cfb1d3f8e0db19fef8530a2a883f026d14fcb3f9f63475fb4a2054b98",
+        "shared.py": "c1c3425993368c59edeba3b366707c0bc79828832531eff9f98caeca210b4a2a"
+      },
+      "reference_id": "4d62e75e0e2cd94ee593235cd89a1357cbf7eb33296049ab13cf7e64e97f1e7e",
+      "repeated": true,
+      "rows": [
+        {
+          "case": "hidden_integer",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "hidden_percent",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "general",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "one_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "percent_place",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "zero",
+          "expected": "보류",
+          "observed": "보류",
+          "verdict": "PASS"
+        },
+        {
+          "case": "sign",
+          "expected": "불일치",
+          "observed": "불일치",
+          "verdict": "PASS"
+        },
+        {
+          "case": "relative",
+          "expected": "일치",
+          "observed": "일치",
+          "verdict": "PASS"
+        }
+      ],
+      "timing_ns": [
+        [
+          86072300,
+          78125000
+        ],
+        [
+          89460900,
+          78125000
+        ]
+      ],
+      "unchanged": true,
+      "version": "eb6f38a40d0f79db95023b9a443dfdc8a02d704538c5c4b2050388c74c8d512b"
+    }
+  },
+  "report_end_to_end_ns": 2070420000,
+  "report_peak_bytes": 62779392
+}
