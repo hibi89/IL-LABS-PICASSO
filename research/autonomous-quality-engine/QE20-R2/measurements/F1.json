@@ -1,0 +1,148 @@
+{
+  "name": "F1",
+  "engine": "728e5dea2bb71f93e733a4966fd54f58716b65b1cc129bff9e449a7e1ad4c37b",
+  "full_match": true,
+  "source": "f9176e8f90483d527b565d86d03f7da2b258601c7df00277f650b035db23c362",
+  "unchanged": true,
+  "files": 7,
+  "tested": 1280,
+  "calls": 1300,
+  "seconds": 0.07547709997743368,
+  "cpu": 0.078125,
+  "outcomes": {
+    "mutation": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 48,
+        "PASS": 16
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "first_extra"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 85,
+      "checks": 16,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 4,
+        "verification": 16
+      },
+      "added": 0,
+      "seconds": 2.0107531000394374,
+      "cpu": 1.046875,
+      "peak_bytes": 52215808,
+      "plan": "72578e97a8b0dd98137706207c282e3bdb10aed33fc192ca19c24aca17cf2998",
+      "evidence": "0a520aa5f31a5075a3ed61778974aa61a94f247d7073f064edf7d5da012609fa",
+      "verified": "VERIFIED",
+      "order": "8a03a2ccef357450242005790faaa839c3977720e4d20dceea8789c3c4fe1fc6",
+      "observed": "3e5e01312e6a7ac538e6a65dc3aef7801b46eeff99413f6cb2f8933313970282",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "225ed5b379ca2e6719e88acf43c4290a5ba772d41e452bbc3dd1df3df2fe5d91",
+      "linked": true
+    },
+    "mutation-all": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 48,
+        "PASS": 16
+      },
+      "stops": [
+        32,
+        98
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "first_extra"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 341,
+      "checks": 272,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 4,
+        "verification": 16
+      },
+      "added": 256,
+      "seconds": 9.639770499896258,
+      "cpu": 5.8125,
+      "peak_bytes": 54898688,
+      "plan": "35cec9d5e90086dad8186b73b67699b5b35f98f3e2312ec547609c3a5699a92a",
+      "evidence": "e45d2a4e1ef6f0014ee1ff2a75262e2188910040f553a3c8de4034bd03335f10",
+      "verified": "VERIFIED",
+      "order": "8a03a2ccef357450242005790faaa839c3977720e4d20dceea8789c3c4fe1fc6",
+      "observed": "3e5e01312e6a7ac538e6a65dc3aef7801b46eeff99413f6cb2f8933313970282",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "225ed5b379ca2e6719e88acf43c4290a5ba772d41e452bbc3dd1df3df2fe5d91",
+      "linked": true,
+      "overlap": 4,
+      "reused": 0,
+      "judgments": "4bfc0e8cabde4edb8aa4a61dff06f4384f807d330746ba87a5b6ae92cefa1d39",
+      "sample": "5d4e5781a4ccb6604d5655895b7ed80d93c18375699568d3daf21a440df7d45f",
+      "complete": 64,
+      "extra": "VERIFIED_OBSERVATIONS"
+    },
+    "mutation-reuse": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 48,
+        "PASS": 16
+      },
+      "stops": [
+        32,
+        98
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "first_extra"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 325,
+      "checks": 256,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 4,
+        "verification": 16
+      },
+      "added": 240,
+      "seconds": 9.468457999988459,
+      "cpu": 5.546875,
+      "peak_bytes": 57184256,
+      "plan": "204e777d0adcf9bae33a1088698da227eeafb797dcda5be97fdcc19712497725",
+      "evidence": "73dc50cc9346954684d70ddd9c4bd957f792054b879d8bf4b839f988cc68bfa7",
+      "verified": "VERIFIED",
+      "order": "8a03a2ccef357450242005790faaa839c3977720e4d20dceea8789c3c4fe1fc6",
+      "observed": "3e5e01312e6a7ac538e6a65dc3aef7801b46eeff99413f6cb2f8933313970282",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "225ed5b379ca2e6719e88acf43c4290a5ba772d41e452bbc3dd1df3df2fe5d91",
+      "linked": true,
+      "overlap": 4,
+      "reused": 16,
+      "judgments": "4bfc0e8cabde4edb8aa4a61dff06f4384f807d330746ba87a5b6ae92cefa1d39",
+      "sample": "5d4e5781a4ccb6604d5655895b7ed80d93c18375699568d3daf21a440df7d45f",
+      "complete": 64,
+      "extra": "VERIFIED_OBSERVATIONS"
+    }
+  }
+}

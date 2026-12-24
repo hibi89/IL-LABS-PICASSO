@@ -1,0 +1,167 @@
+[
+  {
+    "name": "bid",
+    "group": "bid",
+    "engine": "728e5dea2bb71f93e733a4966fd54f58716b65b1cc129bff9e449a7e1ad4c37b",
+    "calls": 1300,
+    "source": "eff3aecf90666635dc94054e11abc4c3727322d73e68a5840f0730e93d0ca1ab",
+    "files": 1,
+    "identity": "183a4fc4e89852b1aebbe749e3978dae81274699ec5ee1408b47fcc824cf1114",
+    "evidence": "1abbead019c5915a320d23871dc9c1004f0aa8560579096d9e67d62a9ad66ee7",
+    "full_match": true,
+    "outcomes": {
+      "ok": 1184,
+      "rejected": 96
+    },
+    "flagged": 0,
+    "traces": [
+      {
+        "method": "7",
+        "budget": 180,
+        "trace": "b43a4b87c1321eeaa1905a104f67582e050ef593175287ac77d99c6740ca532c",
+        "match": true
+      },
+      {
+        "method": "7",
+        "budget": 340,
+        "trace": "4d0cf643bff25399767638cb38a4797c1c5de3c595013321c0b635dd5ddae1eb",
+        "match": true
+      },
+      {
+        "method": "7",
+        "budget": 480,
+        "trace": "41f96a37a453ca9e622e1a11f65f93c2a930be578b1378b670ee5442e7bc153d",
+        "match": true
+      },
+      {
+        "method": "7",
+        "budget": 660,
+        "trace": "eb4cf59319292662a673d702d98a6ed4fd44c818952877dbba83c9834689f9e4",
+        "match": true
+      },
+      {
+        "method": "8",
+        "budget": 180,
+        "trace": "77e16c5b4ae889a55975131a46a1a8f7857f275e88026f0d39ad5d6e203f4388",
+        "match": true
+      },
+      {
+        "method": "8",
+        "budget": 340,
+        "trace": "90d161ebb424fdce11c0d0c0a7f31a184d00b2ec7beb31a75397f06723a10fe7",
+        "match": true
+      },
+      {
+        "method": "8",
+        "budget": 480,
+        "trace": "71e37d64b4478c42a12d3c704790e464d93e1ee8dd98e252d691d49eee6a7cc4",
+        "match": true
+      },
+      {
+        "method": "8",
+        "budget": 660,
+        "trace": "8145d2298c2c79d71282c1b65b2debb746911e6641b8ab6f4ff5de2ce6b4392d",
+        "match": true
+      },
+      {
+        "method": "9",
+        "budget": 180,
+        "trace": "8e761b7cfcc25bc1a0362afe062f5640d8924034f927650b3591ca74282b10cd",
+        "match": true
+      },
+      {
+        "method": "9",
+        "budget": 340,
+        "trace": "5823e125b09481b4cec854a602980dac3c44ca4493f4b9d4997b0476462e71d9",
+        "match": true
+      },
+      {
+        "method": "9",
+        "budget": 480,
+        "trace": "365d257e3b5ecb0579fac0626899d7adc79a97b808e8e26ecc781e7e41839806",
+        "match": true
+      },
+      {
+        "method": "9",
+        "budget": 660,
+        "trace": "20a2b8fca5d233e7fbe46cbffc81c66716e896bcd90043e620e8e3cc165361d1",
+        "match": true
+      },
+      {
+        "method": "10",
+        "budget": 180,
+        "trace": "b43a4b87c1321eeaa1905a104f67582e050ef593175287ac77d99c6740ca532c",
+        "match": true
+      },
+      {
+        "method": "10",
+        "budget": 340,
+        "trace": "5c2cd75379f07af483222a014f91f4879be0efb9f8a1b73443056a97f125c427",
+        "match": true
+      },
+      {
+        "method": "10",
+        "budget": 480,
+        "trace": "0314e7546c3bdcc1c710a7a0c6d7568ec2efe9a2bd14c8fa9441c5b1f44135c2",
+        "match": true
+      },
+      {
+        "method": "10",
+        "budget": 660,
+        "trace": "05b7931ab14ce0f370a06700cb2dcd896aca12bfa5cd06758bf80546bc89b9b0",
+        "match": true
+      },
+      {
+        "method": "11",
+        "budget": 180,
+        "trace": "e87db765acace04b1f360c0d1a80ada71ef66bdd7f4e1d93e0f289c49d318dd9",
+        "match": true
+      },
+      {
+        "method": "11",
+        "budget": 340,
+        "trace": "e3124e157f344237b94b76077d03cfa2da5941932ee5ed774b7e2e59591636f2",
+        "match": true
+      },
+      {
+        "method": "11",
+        "budget": 480,
+        "trace": "26245b1d6addd31c8475245fa881fcab88cfa473ed991cc5bcb3b8a3a4adfcc2",
+        "match": true
+      },
+      {
+        "method": "11",
+        "budget": 660,
+        "trace": "6660eb13488dc0bae434dd264023c989cbd02cbe56e739f274cb96c6a4efe23d",
+        "match": true
+      },
+      {
+        "method": "15",
+        "budget": 180,
+        "trace": "18878e26a190edfb50bc6a6177f90dd5a23acc6e9a71d799aaf8e6eae244f91b",
+        "match": true
+      },
+      {
+        "method": "15",
+        "budget": 340,
+        "trace": "ed88f022d54fce0e440f601e542c79e92c7e924f6ba503017f778555d04ed747",
+        "match": true
+      },
+      {
+        "method": "15",
+        "budget": 480,
+        "trace": "ecc317892334173e15fa1f273203b9a5e9abb453615efc6f4dc9a801e4c4532a",
+        "match": true
+      },
+      {
+        "method": "15",
+        "budget": 660,
+        "trace": "905f74d3300d4f986ccbc5a027bc734c27b08c7bb7c13ac52602fdc7dfa5283f",
+        "match": true
+      }
+    ],
+    "seconds": 0.9086852999171242,
+    "cpu": 0.90625,
+    "peak_bytes": 34639872
+  }
+]

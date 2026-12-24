@@ -1,0 +1,174 @@
+{
+  "name": "F2",
+  "engine": "728e5dea2bb71f93e733a4966fd54f58716b65b1cc129bff9e449a7e1ad4c37b",
+  "full_match": true,
+  "source": "ba31da1e010af73a616f1cb0cc55ce59a9b6eab0eb321f89ba4a259bff7c0d27",
+  "unchanged": true,
+  "files": 1,
+  "tested": 1280,
+  "calls": 1300,
+  "seconds": 0.4719612000044435,
+  "cpu": 0.21875,
+  "outcomes": {
+    "original": {
+      "status": "OBSERVED_PASS",
+      "counts": {
+        "PASS": 64
+      },
+      "stops": [
+        32
+      ],
+      "minima": [],
+      "calls": 65,
+      "checks": 0,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1
+      },
+      "added": 0,
+      "seconds": 1.4207164000254124,
+      "cpu": 0.578125,
+      "peak_bytes": 47996928,
+      "plan": "ceb021da75fee6206660deecd27b44e750681d910637e3d3d6728933f7a75d9d",
+      "evidence": "afddde4340cb4b7c8dbb4d022a7d245bf6cc2ab1d44c7b1b8e066d4a78e38908",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "5dba4bcb75697b9961255012d2e7177eabe033ddec0a41b774e6a9f8208fcb1e"
+    },
+    "mutation": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 16,
+        "PASS": 48
+      },
+      "stops": [
+        32
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "late"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 94,
+      "checks": 24,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5,
+        "verification": 24
+      },
+      "added": 0,
+      "seconds": 5.240057799965143,
+      "cpu": 1.1875,
+      "peak_bytes": 47996928,
+      "plan": "5de7a5c9a6dfe3ba95bce444996eb0dff2dd73d333559e53365ae3caa3b3ad6f",
+      "evidence": "9bb6e4b903819a2f4682862942a3a7e55acb40807be7882c8b33259e5611b540",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "dc74cca0a6eb3aa8c53e7068358ef654e0a6ed6066d3cfe326a63b337633563a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "fa63da3c26e5f421da6975b66c73fb18e7f9a1f1b057d88fdaa4a721babbbafe",
+      "linked": true
+    },
+    "mutation-all": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 16,
+        "PASS": 48
+      },
+      "stops": [
+        32,
+        107
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "late"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 350,
+      "checks": 280,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5,
+        "verification": 24
+      },
+      "added": 256,
+      "seconds": 44.92113899998367,
+      "cpu": 7.46875,
+      "peak_bytes": 49184768,
+      "plan": "16e33783df9a280ec64277f9beb06bfcf8e1ae36dad7fb1bbac405ca2d86322e",
+      "evidence": "df4aeddea3eddaa6c8948d66d57bdf7856e30df317850058983e967268b66ca6",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "dc74cca0a6eb3aa8c53e7068358ef654e0a6ed6066d3cfe326a63b337633563a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "fa63da3c26e5f421da6975b66c73fb18e7f9a1f1b057d88fdaa4a721babbbafe",
+      "linked": true,
+      "overlap": 6,
+      "reused": 0,
+      "judgments": "343bd349e72eb2f9764c2ef0f9dc215742ea5409e5aa1565d618acbf76b07a8f",
+      "sample": "1cf050b705c5bacd24e6db73dbbd9c39a376e0a815574d255e564a6061d075d7",
+      "complete": 64,
+      "extra": "VERIFIED_OBSERVATIONS"
+    },
+    "mutation-reuse": {
+      "status": "HOLD",
+      "counts": {
+        "FAIL": 16,
+        "PASS": 48
+      },
+      "stops": [
+        32,
+        107
+      ],
+      "minima": [
+        [
+          null,
+          [
+            "late"
+          ],
+          "smallest_within_changes"
+        ]
+      ],
+      "calls": 326,
+      "checks": 256,
+      "phases": {
+        "training": 1,
+        "search": 63,
+        "stability": 1,
+        "reproduction": 5,
+        "verification": 24
+      },
+      "added": 232,
+      "seconds": 43.825605700025335,
+      "cpu": 7.21875,
+      "peak_bytes": 49414144,
+      "plan": "8d5217824b02e0f909fbdc32aa311e826dd4dd686c5b26bdef0ed98ccc3c9fc0",
+      "evidence": "4e6917381a63045a723e1933ec3d8cc18eca822042bcf62728635372691cab15",
+      "verified": "VERIFIED",
+      "order": "d6f836f527b4fd0bf5684be70c1953493cc4c59b970694543eb52231876e4890",
+      "observed": "dc74cca0a6eb3aa8c53e7068358ef654e0a6ed6066d3cfe326a63b337633563a",
+      "fixed": "VERIFIED_CANDIDATE",
+      "suite": "fa63da3c26e5f421da6975b66c73fb18e7f9a1f1b057d88fdaa4a721babbbafe",
+      "linked": true,
+      "overlap": 6,
+      "reused": 24,
+      "judgments": "343bd349e72eb2f9764c2ef0f9dc215742ea5409e5aa1565d618acbf76b07a8f",
+      "sample": "1cf050b705c5bacd24e6db73dbbd9c39a376e0a815574d255e564a6061d075d7",
+      "complete": 64,
+      "extra": "VERIFIED_OBSERVATIONS"
+    }
+  }
+}
