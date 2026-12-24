@@ -1,0 +1,25 @@
+{
+  "engine": "074fd04c873d4fdff7c323cc66dc1b5c7ef3bf53e6b80287847ed49b0c1e7fd2",
+  "evidence": {
+    "ledger": "7a13a1483f37ff88bfa46051fbe33fafaccaf78248771a51413a65fc782225c4",
+    "manifest_id": "2ede4199ed564821d60693f31624e71cce1dd233c81ec8d27fa1bef9488035b8",
+    "arithmetic": {
+      "PASS": 284,
+      "HOLD": 128,
+      "UNASSESSED": 20
+    },
+    "document": "575f7b64eff8b5f5d896da183ab4ccb9654bd98821d581e54a92f8ceb52c3903",
+    "instructions": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+    "package": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9"
+  },
+  "measured": 432,
+  "file_pairs": 29,
+  "observations": "60c754d4f5e528bc6c9c4db798b0e7872bd637e7056bfbfce0f455bc055e5230",
+  "counts": {
+    "일치 / 일치": 182,
+    "불일치 / 불일치": 102,
+    "보류 / 보류": 128,
+    "미판정 / 보류": 20
+  },
+  "mismatches": []
+}
