@@ -1,0 +1,525 @@
+[
+ [
+  {
+   "kind": "unique",
+   "fields": [
+    "reasons"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 1
+  },
+  {
+   "kind": "unique",
+   "fields": [
+    "rows"
+   ],
+   "support": 20,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 17
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "E",
+    "delta",
+    "A"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "R",
+    "remaining",
+    "Q"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "price",
+    "quantity",
+    "delta"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "B",
+    "P",
+    "E",
+    "quantity"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "Q",
+    "ordered"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "R",
+    "E"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  }
+ ],
+ [
+  {
+   "kind": "unique",
+   "fields": [
+    "reasons"
+   ],
+   "support": 12,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 1
+  },
+  {
+   "kind": "unique",
+   "fields": [
+    "rows"
+   ],
+   "support": 20,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 18
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "B",
+    "unbilled",
+    "R"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "E",
+    "delta",
+    "A"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "R",
+    "remaining",
+    "Q"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "price",
+    "quantity",
+    "delta"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "B",
+    "P",
+    "E",
+    "quantity"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "Q",
+    "ordered"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "R",
+    "E"
+   ],
+   "support": 15,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  }
+ ],
+ [
+  {
+   "kind": "unique",
+   "fields": [
+    "reasons"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "unique",
+   "fields": [
+    "rows"
+   ],
+   "support": 20,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 18
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "B",
+    "unbilled",
+    "R"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "E",
+    "delta",
+    "A"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "R",
+    "remaining",
+    "Q"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "price",
+    "quantity",
+    "delta"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "B",
+    "P",
+    "E",
+    "quantity"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "Q",
+    "ordered"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "R",
+    "E"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  }
+ ],
+ [
+  {
+   "kind": "unique",
+   "fields": [
+    "reasons"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 1
+  },
+  {
+   "kind": "unique",
+   "fields": [
+    "rows"
+   ],
+   "support": 20,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 18
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "B",
+    "unbilled",
+    "R"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "E",
+    "delta",
+    "A"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "R",
+    "remaining",
+    "Q"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "price",
+    "quantity",
+    "delta"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "B",
+    "P",
+    "E",
+    "quantity"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "Q",
+    "ordered"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "R",
+    "E"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  }
+ ],
+ [
+  {
+   "kind": "unique",
+   "fields": [
+    "reasons"
+   ],
+   "support": 14,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 1
+  },
+  {
+   "kind": "unique",
+   "fields": [
+    "rows"
+   ],
+   "support": 20,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 17
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "B",
+    "unbilled",
+    "R"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "E",
+    "delta",
+    "A"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "R",
+    "remaining",
+    "Q"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "sum",
+   "fields": [
+    "price",
+    "quantity",
+    "delta"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "B",
+    "P",
+    "E",
+    "quantity"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "Q",
+    "ordered"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  },
+  {
+   "kind": "rounded_product",
+   "fields": [
+    "P",
+    "R",
+    "E"
+   ],
+   "support": 13,
+   "condition": "",
+   "expected": "",
+   "multi_rows": 0
+  }
+ ]
+]
