@@ -1,0 +1,32 @@
+﻿영역,ID,파츠,탭,구분,구현판,판정,근거,메모
+공통 경계,CORE-G1,연결,웹→음성 근거 전달과 권한 제한,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/corrections19.json,"가상 출처의 고정 판본, 응답 유실 후 종료 및 진행 재개에 대한 상태를 대조했다."
+공통 경계,CORE-G2,연결,음성→계약 검토 요청과 사용 권한 분리,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/both.json,"통화는 보류·검토 요청만 가능하다. 10행, 사용 성공 3회와 거절 13회. 보류 요청 거절 2회는 별도다."
+공통 경계,CORE-G3,연결,계약→웹 영수증 및 버전 대조,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/continuity19.json,"원 판본과 영수증, 보류, 처리 후 재조회, 변경 판본을 대조했다."
+공통 경계,CORE-G4,전체,연결 정합성,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/review-core.md,"새 임시공간에서 원 입력 누락 거절, JSON 8개와 HTML 6개를 독립 재현했다. 합성 연동 경계에 한정한다."
+공통 경계,CORE-G5,전체,보안 및 개인정보,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,미확인,../c20h/replay/viewer19.json,역할 회수·조직 분리 확인. 실제 운영자 인증과 운영 보관 정책의 종합 감사는 미확인이다.
+공통 경계,CORE-G6,전체,권리 및 법적 검토,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,미확인,,전 구성 요소의 재배포·법적 권리 및 최종 제출 적합성 미확인이다. 내부 연구 전용이다.
+공통 경계,CORE-G7,전체,장애 복구,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/scope19.json,연속 변경 때 확정 표시를 비웠다. C 14행 중 3행은 계속 변하는 상태로 보류하고 나머지 11행은 일치했다.
+공통 경계,CORE-G8,전체,독립 재현,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/review-core.md,"새 임시공간에서 원 입력 누락 거절, JSON 8개와 HTML 6개를 독립 재현했다. 합성 연동 경계에 한정한다."
+Count Once,WEB-G1,연결,원본→판정 서명·범위,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,4개 판본의 연결·서명·범위·누락·판본 오류 20건에서 과거 정보 제거와 재시도를 확인했다.
+Count Once,WEB-G2,연결,판정→실행 근거·보류,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,"4판 400개 번호와 11개 대안, 가정 해제 후 원판 복귀를 확인했다."
+Count Once,WEB-G3,전체,연결 정합성,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/review-count.md,동일 ZIP의 20E 재현과 20F 화면 증거로 확인했다. 내부 실행과 저장 근거에 한정한다.
+Count Once,WEB-G4,전체,보안 및 개인정보,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,미확인,../c20f/review-count.md,"로컬 실패 표시, 서명 확인, 동의 전 전송 없음. 실제 호스팅·운영 개인정보 검토는 미확인이다."
+Count Once,WEB-G5,전체,권리 및 법적 검토,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,미확인,,전 구성 요소의 재배포·법적 권리 및 최종 제출 적합성 미확인이다. 내부 연구 전용이다.
+Count Once,WEB-G6,전체,장애 복구,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,4개 판본의 연결·서명·범위·누락·판본 오류 20건에서 과거 정보 제거와 재시도를 확인했다.
+Count Once,WEB-G7,전체,독립 재현,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/review-count.md,20E와 SHA가 같은 20F를 독립 검토했다. 20E 기술 시험은 별도 문서에 보존했다.
+Second Count,VOICE-G1,연결,수신→대화 세션·중단,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,합성 서명의 로컬 WebSocket 수신·중단과 재접속 분리를 시험했다.
+Second Count,VOICE-G2,연결,대화→기록 만료·재확인,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"중단, 부정, 모호한 발화, 확인 만료와 늦은 응답을 합성 이벤트로 확인했다."
+Second Count,VOICE-G3,연결,실통화→수신 발신 근거,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,../c20f/voice-solo.json,실제 전화와 심사자가 접근할 경로의 증거가 없다. 리허설은 합성이다.
+Second Count,VOICE-G4,전체,연결 정합성,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/review-voice.md,"독립 재설치 87건, 4개 환경에서 재생 결과와 저장 한 건을 확인했다. 외부망은 별도다."
+Second Count,VOICE-G5,전체,보안 및 개인정보,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,../c20f/review-voice.md,"합성 시험의 서명 처리와 기록 격리만 검증했다. 전화 사업자, 실제 발신·수신 고지와 보관 정책 미확인."
+Second Count,VOICE-G6,전체,권리 및 법적 검토,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,,전 구성 요소의 재배포·법적 권리 및 최종 제출 적합성 미확인이다. 내부 연구 전용이다.
+Second Count,VOICE-G7,전체,장애 복구,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"동시 작업, 저장 실패, SQLite 재시작과 세션 미연결 작업 격리를 시험했다. 원문 보관 검사는 로컬 DB 표본에 한정한다."
+Second Count,VOICE-G8,전체,독립 재현,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/review-voice.md,"독립 재설치 87건, 4개 환경에서 재생 결과와 저장 한 건을 확인했다. 외부망은 별도다."
+Arbitrum,ARB-G1,연결,권한→상태 승인 분리,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,15개 역할 구성 및 19개 금지 호출의 거절을 로컬에서 확인했다.
+Arbitrum,ARB-G2,연결,상태→복구 중복·구판,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"24개 순서, 두 통화별 10단계의 구판·중복 거절과 새 승인 한 번 사용."
+Arbitrum,ARB-G3,연결,대상 체인→복구 영수증 일치,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,../c20f/order-solo.json,대회 대상 체인 배포·쓰기·읽기·영수증은 미실행이다. 로컬 Anvil 및 별도 Nitro 실험은 대신 계상하지 않는다.
+Arbitrum,ARB-G4,전체,연결 정합성,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/review-order.md,독립 로컬 실행과 역할·구판·거절 검사를 확인했다. 결과는 승인 사용 기록이다.
+Arbitrum,ARB-G5,전체,보안 및 개인정보,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,../c20f/review-order.md,역할 분리와 개인 지갑 없는 시험만 확인했다. 실제 신원과 공개 환경 감사는 미확인이다.
+Arbitrum,ARB-G6,전체,권리 및 법적 검토,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,,전 구성 요소의 재배포·법적 권리 및 최종 제출 적합성 미확인이다. 내부 연구 전용이다.
+Arbitrum,ARB-G7,전체,장애 복구,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"원 거래와 영수증 대조, 별건 기처리와 후행 정정, 응답 단절 후 읽기 전용 복구. 로컬 환경이다."
+Arbitrum,ARB-G8,전체,독립 재현,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/review-order.md,독립 로컬 실행과 역할·구판·거절 검사를 확인했다. 결과는 승인 사용 기록이다.

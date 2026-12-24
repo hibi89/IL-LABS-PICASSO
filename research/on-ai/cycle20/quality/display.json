@@ -1,0 +1,875 @@
+{
+  "WEB": {
+    "hashes": "de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343",
+    "results": [
+      {
+        "view": "1366",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/start-1366.png",
+        "sha256": "ac54046364b2df59e58170b57369f1e284cb3ded2f2430af842386505141f49b"
+      },
+      {
+        "view": "1366",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/normal-1366.png",
+        "sha256": "d020c970b862ff9d6fcf0bf99610e1b9cee5bb933e8aec357340fcf45e48132c"
+      },
+      {
+        "view": "1366",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/conflict-1366.png",
+        "sha256": "7bf4f1a9e4f0f73ba4f7af99a91af77d60a838d312e1d9d77a2a8f9e6813b35d"
+      },
+      {
+        "view": "1366",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/web/recovery-1366.png",
+        "sha256": "5a87f4eb66002d5d74a482640408fc6a05210cccd01e01446f5517d8279ba43a"
+      },
+      {
+        "view": "1366",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/result-1366.png",
+        "sha256": "b5b4d0c54d206572b6c3b8121560f5cb94939e6df421daede530e6c955eae1a1"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/start-1366-dark.png",
+        "sha256": "f8c24135d855a249cb8d25609820084b0b0cbc1b79dea5443080ec3d6fd4aab9"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/normal-1366-dark.png",
+        "sha256": "367022d0d06d1caf9199add362c001e206121c9b5d5a4c10f3bd1c1630dd56b6"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/conflict-1366-dark.png",
+        "sha256": "de93ee209a2b801a502ce51023b540da051b2d0f5a262ecce9726e9180e71007"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/web/recovery-1366-dark.png",
+        "sha256": "f5a22f8d6e0043351a6b5139a222f15e16a43ecc4448cfd69eb04059e4eb3901"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/web/result-1366-dark.png",
+        "sha256": "19ef88c24889f4f992bbb6630ba67fe1aacf0da91274281518f514bf25d65757"
+      },
+      {
+        "view": "390",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/web/start-390.png",
+        "sha256": "748a747447519ab205a55bdfb5f3dc75a94cf1444d4b7f528a102c11cc4c9b0e"
+      },
+      {
+        "view": "390",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/web/normal-390.png",
+        "sha256": "a27ccf66e98a7f75c722f9f137802e657e1f35c5c1d88587ed172188fc0467b9"
+      },
+      {
+        "view": "390",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/web/conflict-390.png",
+        "sha256": "cfbd06a5d655ca44a4774cd0ea5b1418c537aea33813505ec5c644ab09a446bd"
+      },
+      {
+        "view": "390",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          19,
+          15,
+          10
+        ],
+        "total": 98,
+        "file": "c20f/display/web/recovery-390.png",
+        "sha256": "db7efd15f34fd634d830845385f528e8e07f56ee41fc852d9f3a5eb795b61ac4"
+      },
+      {
+        "view": "390",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/web/result-390.png",
+        "sha256": "92bfb1b98fd822d10863fd0dc68e1df9574d362b59e34ae91082f76be92386ec"
+      },
+      {
+        "view": "390-dark",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/web/start-390-dark.png",
+        "sha256": "9b94a56668e0041bf5d6ab34b8fe4f7acc4e10a4ab55a0425b23c2d80675013c"
+      },
+      {
+        "view": "390-dark",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/web/normal-390-dark.png",
+        "sha256": "e622eb3913d868d4f8af33ed883802645feabde636d955dd30d5fc2ce7073fe2"
+      },
+      {
+        "view": "390-dark",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/web/conflict-390-dark.png",
+        "sha256": "d1f6945bd4e13fb5d313a0efc58cdd7924abde3108785182d4b2713fa33c4731"
+      },
+      {
+        "view": "390-dark",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          19,
+          15,
+          10
+        ],
+        "total": 98,
+        "file": "c20f/display/web/recovery-390-dark.png",
+        "sha256": "606edb910b5522d083281e9807f5f297613768b88321c41766aa373640de0a7e"
+      },
+      {
+        "view": "390-dark",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/web/result-390-dark.png",
+        "sha256": "4fc90e4219a6a0a9c5a281382191ad0f6a6f6a16815c715625ad652f880aa5bc"
+      }
+    ],
+    "article": "c20f/review-count.md",
+    "average": 99.1,
+    "minimum": 98,
+    "threshold": 98,
+    "passAll": true,
+    "layout": 50
+  },
+  "VOICE": {
+    "hashes": "bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8",
+    "results": [
+      {
+        "view": "1366",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/start-1366.png",
+        "sha256": "6510f3a389ccd83a182591a19bdaf2f648021be44dce9828d39cdd0326c3680d"
+      },
+      {
+        "view": "1366",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/normal-1366.png",
+        "sha256": "f57d4b85621b8e5d73fadf30f8cba9ff08099a0208ab4d1175b62ba6c8f603c7"
+      },
+      {
+        "view": "1366",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/voice/conflict-1366.png",
+        "sha256": "90ee1eea4a6fef15a59286305c387613f0f45911fb000bdbd07f4b47877ca93d"
+      },
+      {
+        "view": "1366",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/recovery-1366.png",
+        "sha256": "147df835c3f7963cc8065f385168b6b9432e0aff2f8ef88cdb8b714f28504ad3"
+      },
+      {
+        "view": "1366",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/result-1366.png",
+        "sha256": "319b707bf059061e9222107608f7e11884eb2bb88a29d9cf1039a3ac666c7308"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/start-1366-dark.png",
+        "sha256": "cbb6ded3e2a59d3d9b1211a3a2b9587b768bab128a03e7c13656b25ce4344ddb"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/normal-1366-dark.png",
+        "sha256": "bb19a30aaa9605887d9864c9402a73e34d778463c1893088c4bae3fc50d1db09"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/voice/conflict-1366-dark.png",
+        "sha256": "b2168c64bee3b17813d0176dd38bea74bfae747d21ea6b18e3a56bed9ff5682a"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/recovery-1366-dark.png",
+        "sha256": "5f5c2955c4eac089da265dbdd5868bf550ba07379f0c9da5175bad52d91337f0"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/result-1366-dark.png",
+        "sha256": "7733307c9abc72cd0176765d5869447d06ab935f409ee4e34ddaa7570c56d7f5"
+      },
+      {
+        "view": "390",
+        "stage": "start",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/start-390.png",
+        "sha256": "6d22c1d10d801271067d67667823db746b7fd8a5dfb49a003fb4e889f1af9940"
+      },
+      {
+        "view": "390",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/normal-390.png",
+        "sha256": "b03a7015eeb31a7248878f01ea179efe2f0dbc2e000b4886db2208653b15f338"
+      },
+      {
+        "view": "390",
+        "stage": "conflict",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/conflict-390.png",
+        "sha256": "719f1e54a01292da36cedf0b6d80d236873181a4e07e87da21034fc15f1b0d75"
+      },
+      {
+        "view": "390",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/recovery-390.png",
+        "sha256": "ac933e5850fc7ec0aedb24e3a264f2605b1abbe1fc847ea411e9732d8fdd8728"
+      },
+      {
+        "view": "390",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/result-390.png",
+        "sha256": "540969dac5a89bbf16d7c4ff1f704db326038d65506a5034de12b0c0dba29f50"
+      },
+      {
+        "view": "390-dark",
+        "stage": "start",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/start-390-dark.png",
+        "sha256": "3d9ef602e4d8a0c7b4882c8a89bdc73499cd53cbd68981bf9592b1bf49c75d81"
+      },
+      {
+        "view": "390-dark",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/normal-390-dark.png",
+        "sha256": "286cc93ee1d8cafa0b6d1e75441baff5ad71e25cf6d710729283288d8708428b"
+      },
+      {
+        "view": "390-dark",
+        "stage": "conflict",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/conflict-390-dark.png",
+        "sha256": "9d66677af31d81e2391b78bd68010fe6b105585d689b74b7ceabb0995cc12f11"
+      },
+      {
+        "view": "390-dark",
+        "stage": "recovery",
+        "points": [
+          30,
+          24,
+          20,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/recovery-390-dark.png",
+        "sha256": "987f44e5b4c29527d4a0ac735636bf8cc5f64a1a1be7590b5d6176bbcb74e3c8"
+      },
+      {
+        "view": "390-dark",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/voice/result-390-dark.png",
+        "sha256": "4b54648339967127d59651ab6cad13cebcfd5ea2bac350de985e9abb7ed8f349"
+      }
+    ],
+    "article": "c20f/review-voice.md",
+    "average": 99.1,
+    "minimum": 99,
+    "threshold": 98,
+    "passAll": true,
+    "layout": 50
+  },
+  "ARB": {
+    "hashes": "c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3",
+    "results": [
+      {
+        "view": "1366",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/start-1366.png",
+        "sha256": "b11ca63d072aad82cd94098f0bcbbbdd0c1479fd5edb3d927c25a6b21aa42481"
+      },
+      {
+        "view": "1366",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/normal-1366.png",
+        "sha256": "ab2c63ccde0e90d17b769e822dd65abfbccf2a6bbb81a0eef8796d614c820efe"
+      },
+      {
+        "view": "1366",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/conflict-1366.png",
+        "sha256": "bfaeb8ffcf69824f43d71c220f15b71878d6d2bcd11878d1db2e238037685a45"
+      },
+      {
+        "view": "1366",
+        "stage": "recovery",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/recovery-1366.png",
+        "sha256": "6a01a82438d15ccd4f4f59c1389ba4ed91c371709fbcd450ddf27b361a0e183a"
+      },
+      {
+        "view": "1366",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/order/result-1366.png",
+        "sha256": "b355c8d3c7ec980e1c3a0727ec15333f380b3afbb791202be6c692066c98ef24"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/start-1366-dark.png",
+        "sha256": "1568be9e5b545af40a62ae3168c06100ce9f5184dc2fddcdb22958f1909bf16f"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/normal-1366-dark.png",
+        "sha256": "e8494729fff6ea92b3c5229250d3ff32aff4e09652351655e5a56aa1cac3192c"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/order/conflict-1366-dark.png",
+        "sha256": "62fe391dfcf23ed970551afa45b9e02b0965c8373ea40065eff36a27d422fce8"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "recovery",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "total": 100,
+        "file": "c20f/display/order/recovery-1366-dark.png",
+        "sha256": "9cb49da19154d84754f81e278d3de2d95ce9584b370ef3eda885e33a6cba736a"
+      },
+      {
+        "view": "1366-dark",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          10
+        ],
+        "total": 99,
+        "file": "c20f/display/order/result-1366-dark.png",
+        "sha256": "78c378a824e5bf8543f5c3fc826ca8b2d941a0cfcf8092666906720941131250"
+      },
+      {
+        "view": "390",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/start-390.png",
+        "sha256": "30b1cfae5f48a1688d0a494129174621522c832311ee58780e2e513de40e7c4c"
+      },
+      {
+        "view": "390",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/normal-390.png",
+        "sha256": "b4bc6fc6b95472e7a10c819a75b32c0a2f34587729383f31665aa1e758ea28b2"
+      },
+      {
+        "view": "390",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/conflict-390.png",
+        "sha256": "f97eabe729e7aaf3250fccae902a5a592601285d7a33956f467197d8d39213f5"
+      },
+      {
+        "view": "390",
+        "stage": "recovery",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/recovery-390.png",
+        "sha256": "320e8a1811da2544b578de73e70857ef2fe2a73e48221c47367ee8257286b3b5"
+      },
+      {
+        "view": "390",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/order/result-390.png",
+        "sha256": "934815080eafbfa03eba165e66a9f9e7fb5db23ac5aaa9dd255b1fe4033d6221"
+      },
+      {
+        "view": "390-dark",
+        "stage": "start",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/start-390-dark.png",
+        "sha256": "3d8bbaffe6c865a98f5292b5c95000022076ceabc2b23c5b8126c7b9bcec3ab4"
+      },
+      {
+        "view": "390-dark",
+        "stage": "normal",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/normal-390-dark.png",
+        "sha256": "fe13709b652987f135cd9719c3808616fe3be30c51f5acd1a6ebcdf2e6679a72"
+      },
+      {
+        "view": "390-dark",
+        "stage": "conflict",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/order/conflict-390-dark.png",
+        "sha256": "8190b31abf4fd59fafc7faec04305ff08f3d922466ab01bc65db5167ece3d1ca"
+      },
+      {
+        "view": "390-dark",
+        "stage": "recovery",
+        "points": [
+          30,
+          25,
+          20,
+          15,
+          9
+        ],
+        "total": 99,
+        "file": "c20f/display/order/recovery-390-dark.png",
+        "sha256": "72bbecf8f20c39300f916dea6fa4f6134e7c4c4bcbfac91789ad32d11e4060b5"
+      },
+      {
+        "view": "390-dark",
+        "stage": "result",
+        "points": [
+          30,
+          25,
+          19,
+          15,
+          9
+        ],
+        "total": 98,
+        "file": "c20f/display/order/result-390-dark.png",
+        "sha256": "5446cf4e651bfee75076e0d0978cd7f953ff1899d06e76a8e30b6d02a774e129"
+      }
+    ],
+    "article": "c20f/review-order.md",
+    "average": 99.2,
+    "minimum": 98,
+    "threshold": 98,
+    "passAll": true,
+    "layout": 50
+  }
+}

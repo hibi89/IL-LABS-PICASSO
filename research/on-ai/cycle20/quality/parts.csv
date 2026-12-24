@@ -1,0 +1,61 @@
+﻿영역,ID,파츠,탭,구분,구현판,판정,근거,메모
+공통 경계,CORE-1-1,신원,역할,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/viewer19.json,로컬 호스트가 발행한 합성 권한 18개 관찰. 조직·업무·역할 제한 및 만료·철회를 확인했다.
+공통 경계,CORE-1-2,신원,만료,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/viewer19.json,로컬 호스트가 발행한 합성 권한 18개 관찰. 조직·업무·역할 제한 및 만료·철회를 확인했다.
+공통 경계,CORE-1-3,신원,권한 회수,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/viewer19.json,로컬 호스트가 발행한 합성 권한 18개 관찰. 조직·업무·역할 제한 및 만료·철회를 확인했다.
+공통 경계,CORE-1-4,신원,조직 분리,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/viewer19.json,로컬 호스트가 발행한 합성 권한 18개 관찰. 조직·업무·역할 제한 및 만료·철회를 확인했다.
+공통 경계,CORE-2-1,판정,실물,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,미확인,../c20h/replay/receiving19.json,실물 배송은 모든 행에서 미확인이다.
+공통 경계,CORE-2-2,판정,중복,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/receiving19.json,"합성 입고 대조 17개와 결합 흐름 12개에서 중복, 누락, 번호 치환을 확인했다."
+공통 경계,CORE-2-3,판정,누락,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/receiving19.json,"합성 입고 대조 17개와 결합 흐름 12개에서 중복, 누락, 번호 치환을 확인했다."
+공통 경계,CORE-2-4,판정,다른 번호,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/receiving19.json,"합성 입고 대조 17개와 결합 흐름 12개에서 중복, 누락, 번호 치환을 확인했다."
+공통 경계,CORE-3-1,처리,보류 순서,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/receiving19.json,"구매 승인 및 검수 순서 변경, 단일 승인 거절과 먼저 도착한 보류가 처리에 미치는 영향을 확인했다."
+공통 경계,CORE-3-2,처리,이중 검토,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/receiving19.json,"구매 승인 및 검수 순서 변경, 단일 승인 거절과 먼저 도착한 보류가 처리에 미치는 영향을 확인했다."
+공통 경계,CORE-3-3,처리,중복 거부,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/both.json,"통화는 보류·검토 요청만 가능하다. 10행, 사용 성공 3회와 거절 13회. 보류 요청 거절 2회는 별도다."
+공통 경계,CORE-3-4,처리,늦은 정정,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/both.json,"통화는 보류·검토 요청만 가능하다. 10행, 사용 성공 3회와 거절 13회. 보류 요청 거절 2회는 별도다."
+공통 경계,CORE-4-1,복구,응답 유실,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/corrections19.json,"가상 출처의 고정 판본, 응답 유실 후 종료 및 진행 재개에 대한 상태를 대조했다."
+공통 경계,CORE-4-2,복구,재개,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/corrections19.json,"가상 출처의 고정 판본, 응답 유실 후 종료 및 진행 재개에 대한 상태를 대조했다."
+공통 경계,CORE-4-3,복구,원장 대조,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/continuity19.json,"원 판본과 영수증, 보류, 처리 후 재조회, 변경 판본을 대조했다."
+공통 경계,CORE-4-4,복구,오류 노출,필수,967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13,통과,../c20h/replay/scope19.json,연속 변경 때 확정 표시를 비웠다. C 14행 중 3행은 계속 변하는 상태로 보류하고 나머지 11행은 일치했다.
+Count Once,WEB-1-1,원본,4판 검증,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,4개 판본의 연결·서명·범위·누락·판본 오류 20건에서 과거 정보 제거와 재시도를 확인했다.
+Count Once,WEB-1-2,원본,변조 차단,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,4개 판본의 연결·서명·범위·누락·판본 오류 20건에서 과거 정보 제거와 재시도를 확인했다.
+Count Once,WEB-1-3,원본,실패 시 이전 정보 제거,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,4개 판본의 연결·서명·범위·누락·판본 오류 20건에서 과거 정보 제거와 재시도를 확인했다.
+Count Once,WEB-1-4,원본,재시도,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,4개 판본의 연결·서명·범위·누락·판본 오류 20건에서 과거 정보 제거와 재시도를 확인했다.
+Count Once,WEB-2-1,판정,실물·중복·누락·다른 번호 대조,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,미확인,../c20f/count-lab.json,예시 스캔 16개에서 중복·누락·대체를 대조했다. 실제 물품 수령은 미확인이다. 19차의 서류 비교에 주었던 부분 인정과 구분한다.
+Count Once,WEB-2-2,판정,필요 문서 계산,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,"4판 400개 번호와 11개 대안, 가정 해제 후 원판 복귀를 확인했다."
+Count Once,WEB-2-3,판정,가정과 확정 분리,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,"4판 400개 번호와 11개 대안, 가정 해제 후 원판 복귀를 확인했다."
+Count Once,WEB-2-4,판정,타사 확인 실패,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/web-regression.json,동의 전 외부 전송 0건. 동의 후 첫 요청을 시험 장치가 끊었을 때 오류를 표시했다. 외부 기관 응답은 미확인이다.
+Count Once,WEB-3-1,실행,브라우저 네트워크 실행,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/count-lab.json,"격리 브라우저 내 에이전트, 25개 질의와 잘못된 출처 5개의 응답을 확인했다."
+Count Once,WEB-3-2,실행,번호 질의,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/count-lab.json,"격리 브라우저 내 에이전트, 25개 질의와 잘못된 출처 5개의 응답을 확인했다."
+Count Once,WEB-3-3,실행,범위 오류,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/count-lab.json,"격리 브라우저 내 에이전트, 25개 질의와 잘못된 출처 5개의 응답을 확인했다."
+Count Once,WEB-3-4,실행,내려받은 증거 검증,필수,de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343,통과,../c20f/export-check.json,실제 다운로드 12개를 재대조하고 잘못된 자료 36건과 취소 4건을 확인했다.
+Second Count,VOICE-1-1,수신,호출 검증,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,합성 서명의 로컬 WebSocket 수신·중단과 재접속 분리를 시험했다.
+Second Count,VOICE-1-2,수신,웹소켓 세션,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,합성 서명의 로컬 WebSocket 수신·중단과 재접속 분리를 시험했다.
+Second Count,VOICE-1-3,수신,끊김,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,합성 서명의 로컬 WebSocket 수신·중단과 재접속 분리를 시험했다.
+Second Count,VOICE-1-4,수신,재접속,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,합성 서명의 로컬 WebSocket 수신·중단과 재접속 분리를 시험했다.
+Second Count,VOICE-2-1,대화,끼어들기,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"중단, 부정, 모호한 발화, 확인 만료와 늦은 응답을 합성 이벤트로 확인했다."
+Second Count,VOICE-2-2,대화,부정,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"중단, 부정, 모호한 발화, 확인 만료와 늦은 응답을 합성 이벤트로 확인했다."
+Second Count,VOICE-2-3,대화,모호성,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"중단, 부정, 모호한 발화, 확인 만료와 늦은 응답을 합성 이벤트로 확인했다."
+Second Count,VOICE-2-4,대화,확인,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"중단, 부정, 모호한 발화, 확인 만료와 늦은 응답을 합성 이벤트로 확인했다."
+Second Count,VOICE-3-1,기록,중복,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"동시 작업, 저장 실패, SQLite 재시작과 세션 미연결 작업 격리를 시험했다. 원문 보관 검사는 로컬 DB 표본에 한정한다."
+Second Count,VOICE-3-2,기록,저장 실패,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"동시 작업, 저장 실패, SQLite 재시작과 세션 미연결 작업 격리를 시험했다. 원문 보관 검사는 로컬 DB 표본에 한정한다."
+Second Count,VOICE-3-3,기록,음성 원문 미저장,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"동시 작업, 저장 실패, SQLite 재시작과 세션 미연결 작업 격리를 시험했다. 원문 보관 검사는 로컬 DB 표본에 한정한다."
+Second Count,VOICE-3-4,기록,재시작,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,통과,../c20f/voice-solo.json,"동시 작업, 저장 실패, SQLite 재시작과 세션 미연결 작업 격리를 시험했다. 원문 보관 검사는 로컬 DB 표본에 한정한다."
+Second Count,VOICE-4-1,실통화,연결,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,../c20f/voice-solo.json,실제 전화와 심사자가 접근할 경로의 증거가 없다. 리허설은 합성이다.
+Second Count,VOICE-4-2,실통화,발화 중단,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,../c20f/voice-solo.json,실제 전화와 심사자가 접근할 경로의 증거가 없다. 리허설은 합성이다.
+Second Count,VOICE-4-3,실통화,최종 결과,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,../c20f/voice-solo.json,실제 전화와 심사자가 접근할 경로의 증거가 없다. 리허설은 합성이다.
+Second Count,VOICE-4-4,실통화,심사 접근,필수,bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8,미확인,../c20f/voice-solo.json,실제 전화와 심사자가 접근할 경로의 증거가 없다. 리허설은 합성이다.
+Arbitrum,ARB-1-1,권한,역할,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,15개 역할 구성 및 19개 금지 호출의 거절을 로컬에서 확인했다.
+Arbitrum,ARB-1-2,권한,승인,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,15개 역할 구성 및 19개 금지 호출의 거절을 로컬에서 확인했다.
+Arbitrum,ARB-1-3,권한,검수,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,15개 역할 구성 및 19개 금지 호출의 거절을 로컬에서 확인했다.
+Arbitrum,ARB-1-4,권한,실행 분리,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,15개 역할 구성 및 19개 금지 호출의 거절을 로컬에서 확인했다.
+Arbitrum,ARB-2-1,상태,구버전,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"24개 순서, 두 통화별 10단계의 구판·중복 거절과 새 승인 한 번 사용."
+Arbitrum,ARB-2-2,상태,보류,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"24개 순서, 두 통화별 10단계의 구판·중복 거절과 새 승인 한 번 사용."
+Arbitrum,ARB-2-3,상태,실행 경합,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../race/summary.json,20F의 로컬 Anvil 같은 블록에서 30쌍을 두 회차와 독립 재실행으로 검토했다. 양방향 HTTP 중첩 추가 시험은 별도다. 실제 네트워크 순서와 시간은 미확인.
+Arbitrum,ARB-2-4,상태,중복,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"24개 순서, 두 통화별 10단계의 구판·중복 거절과 새 승인 한 번 사용."
+Arbitrum,ARB-3-1,복구,거래 조회,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"원 거래와 영수증 대조, 별건 기처리와 후행 정정, 응답 단절 후 읽기 전용 복구. 로컬 환경이다."
+Arbitrum,ARB-3-2,복구,재시도,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"원 거래와 영수증 대조, 별건 기처리와 후행 정정, 응답 단절 후 읽기 전용 복구. 로컬 환경이다."
+Arbitrum,ARB-3-3,복구,기록,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"원 거래와 영수증 대조, 별건 기처리와 후행 정정, 응답 단절 후 읽기 전용 복구. 로컬 환경이다."
+Arbitrum,ARB-3-4,복구,처리 후 정정,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,통과,../c20f/order-solo.json,"원 거래와 영수증 대조, 별건 기처리와 후행 정정, 응답 단절 후 읽기 전용 복구. 로컬 환경이다."
+Arbitrum,ARB-4-1,체인,배포,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,../c20f/order-solo.json,대회 대상 체인 배포·쓰기·읽기·영수증은 미실행이다. 로컬 Anvil 및 별도 Nitro 실험은 대신 계상하지 않는다.
+Arbitrum,ARB-4-2,체인,읽기,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,../c20f/order-solo.json,대회 대상 체인 배포·쓰기·읽기·영수증은 미실행이다. 로컬 Anvil 및 별도 Nitro 실험은 대신 계상하지 않는다.
+Arbitrum,ARB-4-3,체인,쓰기,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,../c20f/order-solo.json,대회 대상 체인 배포·쓰기·읽기·영수증은 미실행이다. 로컬 Anvil 및 별도 Nitro 실험은 대신 계상하지 않는다.
+Arbitrum,ARB-4-4,체인,영수증,필수,c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3,미확인,../c20f/order-solo.json,대회 대상 체인 배포·쓰기·읽기·영수증은 미실행이다. 로컬 Anvil 및 별도 Nitro 실험은 대신 계상하지 않는다.

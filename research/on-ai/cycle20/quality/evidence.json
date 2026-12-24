@@ -1,0 +1,176 @@
+{
+  "version": {
+    "CORE": "967180eed19f0600ab6db935b7392705db166008e334d3f2097e077f0b62ff13",
+    "WEB": "de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343",
+    "VOICE": "bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8",
+    "ARB": "c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3"
+  },
+  "references": {
+    "plan": "50db9a281620d55eb17a06c20fbffb5e219299cbce17cdf99b7b8021f45f0116",
+    "extension": "55b7b2d8e2818c06aee36152bffc1d7ad8603156ed365534d18ab4ed548614fe",
+    "score": "e3a5690ce6cb12ffbfd83da79c19bff0abc2fda9538a9f64e0bced1244aed0f5",
+    "parts": "415a5e1789a3fb911aa167be27368d6d8e5571ce4a5058c837163b95e76fe469",
+    "boundaries": "2bf0db5bb826a33708572645ede0ce78c1c1a9596df66f77acecc7d13d936dfe"
+  },
+  "summary": {
+    "CORE": {
+      "name": "공통 경계",
+      "parts": {
+        "신원": 100.0,
+        "판정": 75.0,
+        "처리": 100.0,
+        "복구": 100.0
+      },
+      "average": 93.75,
+      "minimum": 75.0,
+      "eligible": false,
+      "total": 24,
+      "passed": 21,
+      "unverified": [
+        "CORE-2-1",
+        "CORE-G5",
+        "CORE-G6"
+      ]
+    },
+    "WEB": {
+      "name": "Count Once",
+      "parts": {
+        "원본": 100.0,
+        "판정": 75.0,
+        "실행": 100.0
+      },
+      "average": 91.67,
+      "minimum": 75.0,
+      "eligible": false,
+      "total": 19,
+      "passed": 16,
+      "unverified": [
+        "WEB-2-1",
+        "WEB-G4",
+        "WEB-G5"
+      ]
+    },
+    "VOICE": {
+      "name": "Second Count",
+      "parts": {
+        "수신": 100.0,
+        "대화": 100.0,
+        "기록": 100.0,
+        "실통화": 0.0
+      },
+      "average": 75.0,
+      "minimum": 0.0,
+      "eligible": false,
+      "total": 24,
+      "passed": 17,
+      "unverified": [
+        "VOICE-4-1",
+        "VOICE-4-2",
+        "VOICE-4-3",
+        "VOICE-4-4",
+        "VOICE-G3",
+        "VOICE-G5",
+        "VOICE-G6"
+      ]
+    },
+    "ARB": {
+      "name": "Arbitrum",
+      "parts": {
+        "권한": 100.0,
+        "상태": 100.0,
+        "복구": 100.0,
+        "체인": 0.0
+      },
+      "average": 75.0,
+      "minimum": 0.0,
+      "eligible": false,
+      "total": 24,
+      "passed": 17,
+      "unverified": [
+        "ARB-4-1",
+        "ARB-4-2",
+        "ARB-4-3",
+        "ARB-4-4",
+        "ARB-G3",
+        "ARB-G5",
+        "ARB-G6"
+      ]
+    }
+  },
+  "counts": {
+    "통과": 71,
+    "미확인": 20
+  },
+  "files": {
+    "c20f/display/web/matrix.json": "40c7f663f6481c77f95fe0b1d5aeba8eb42e713cad23ddef996fb4526d93849a",
+    "c20f/review-count.md": "29bca4a5955a25b7b497b2232b8716f1f80faeb92cdaa23bc8fdebfd59c6ef9b",
+    "c20f/display/voice/matrix.json": "55004be0edcec5801d1c4fc4f4086ac6d704a7944ee54aed871b2c3e41322279",
+    "c20f/review-voice.md": "783acc4ef249cb09403e361283d99911e1365e6540c75e5f26b058e57ab8c8b6",
+    "c20f/display/order/matrix.json": "0c6c2303daa9268dc6af6ce328965c8ae8fb49c30d22cd7540ec7533b7dda97a",
+    "c20f/review-order.md": "0364c01e8dd0b7903b5d30f348d708aeb931c97b5ec18a8e57f7f8f853fd4c9b",
+    "c20f/web-regression.json": "66b3e4bb1651dd679b8e99d0c3640cbb5cc0137972dbe620f73937e16f0d1a3e",
+    "c20f/count-lab.json": "3a658d36ee42c459a878e03f793fc59aa18027f1b42fca99b213ed47ea5b9b84",
+    "c20f/export-check.json": "c8bc888b251a8cf9a5c6e1add24121cd6e5bed6d940ce4120085f45f4cbfd403",
+    "c20f/voice-solo.json": "817daae44a2f0a3da8ba0c6b8fa66bd635c0f277098b468a945a0d11323df870",
+    "c20f/order-solo.json": "9dd16224944fea3f43500ed1e32b2a43dd721ab03c85f41742afd50d6bea82df",
+    "race/summary.json": "58de8ddcd2e42c586ee5122558e17eceeb0844662b628a436b4c99669f789599",
+    "race/independent.md": "6e222a3de9a6e9f7337df8a0a50ff138d41aa208cfa1335a9ab734114174454e",
+    "race/first/observed.json": "8df9be741a63be4f817482c92434e189aca7aacea7a8269f803b516fceca1cac",
+    "race/first/meta.json": "c402f3378d3d7f9cd5994986efe80ba2bab829ac908f87f6cd5043ab030f6cd2",
+    "race/second/observed.json": "c389e4b2216d934654463f2d5752ce81d9afd64c1cd8b06cc4bd615c7581c8a6",
+    "race/second/meta.json": "5c706f66c2192c16eb5cc1c70a0e2655c21aa789024f60f5e65fa1801cbd1af2",
+    "race/ab/observed.json": "a0052e929e73d912fc3d64aef6d69a19af75545122ad382f293914f26f417902",
+    "race/ab/meta.json": "1ea98e9b565d59c6f5d06f1776ea40538bc838f3ca75d3d89cc546bc1b27b718",
+    "race/ba/observed.json": "ecf8f9808260de88a80b66023c14d7527ee448c29310d82d3a0d00b601792fb7",
+    "race/ba/meta.json": "1a4097085126cdb1bec025017b7774072487f0cb3d6af5d932bf9c74ba315d8e",
+    "c20h/replay/viewer19.json": "a9415f5221e9c35a25c35f7d1ca82cedab41f85ba5c77a3a18c415cdfd2b4e17",
+    "c20h/replay/receiving19.json": "58d3a9ddf020e6ebb611c4b0076a2a7e33cc20d1d85871401906e3d3478d3694",
+    "c20h/replay/both.json": "b4dc7d0fb1fb398b95b87892d404b218ea121b7247b0b3debe859f3fc1643748",
+    "c20h/replay/corrections19.json": "44d7c6d526461ad23ebe3bae673fa1bb36af2b102f4f1d6bbaf5a769faaa708b",
+    "c20h/replay/continuity19.json": "5107881aa655e8735e0912c4616e5edb15895878e5c97e1860688d732442e943",
+    "c20h/replay/scope19.json": "b1317464a311e01e14035755b4500c87bd1296ae8739106713ba1640882f4ee3",
+    "c20h/review-core.md": "a5818f105eff49e4f36bed3029d38868a24421b6d9df87e1440c6028008b8cf9",
+    "c20e/review-count.md": "920f8904c167da657937d945d6fae118ecba4ed6f3fbcfd84359483a62bf0938",
+    "c20h/replay/evidence.json": "d408f4c081874cdbda50a332247daba5a7c01c1f01a8759a28038aca4c86714a",
+    "c20h/core-solo.json": "93cf21ed8dd22d4128ba0669710fc9683e233aee82edc661e7a2ea770ab85252",
+    "c20f/walk/results.json": "31a76bdc9ca1538f15b5391a300c62746042efe96f67717ef0baacaf4e07e32a",
+    "c20f/unplugged/results.json": "8cef67124c75fbf38a05cb6d8796d45300383919b880958ac862150f59500a3c",
+    "c20f/orbit.json": "7dc625ba6762856791b9a2661b00e631cd6ee28b3895cf6e97508c8f1d84b628",
+    "c20f/voice-test.txt": "10ac8ba6e775ab9286b7e7df380be75ad3aafdd80b097cde016ffc88abd14218",
+    "c20f/order-test.txt": "373495d4507a6b20498100730d5eb053651396b96b19c8708400855508ffa4d4",
+    "c20h/core-test.txt": "9cc19ae7457958f1dbe0ee3f7cc4babec67d94c709956e275dcd6b0b967b8ed0",
+    "expand/run.json": "d53802836e6458e845fbe009d3f527f0ddfbac48580a251f84343c87d4e66a8e",
+    "expand/linked.json": "961d83c2e641f03aae26ecdf11e191135c273cd4e181cbde0cb1e264732c39f5",
+    "expand/history.json": "a5593077db8ad40f529eb4e7fa590228b420fe003570cb5ceac18b2be0af4962",
+    "expand/reader.json": "e374a3e7e582a612f151737bfa13c8c75412df72dd758c297bd53ed0ca1390f5",
+    "expand/independent.md": "ffe08acaf577fc9638f8e550b2e88500bb8c17967e55572b855aa1105876905f"
+  },
+  "extension": {
+    "WEB": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "VOICE": [
+      20,
+      20,
+      20,
+      20,
+      0
+    ],
+    "ARB": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "notes": [
+    "합성·로컬 기능 기준. 세 작품의 20F와 공통 검증기의 20H를 독립 채점했다.",
+    "공통 20H는 별도 시험용 연결이며 실제 서비스 배포를 뜻하지 않는다.",
+    "미확인 항목의 점수는 0, 재시도 수와 별도 실험 횟수는 점수와 무관하다."
+  ]
+}
