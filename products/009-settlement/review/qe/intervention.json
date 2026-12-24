@@ -1,0 +1,104 @@
+[
+  {
+    "input": "qty",
+    "effect": [
+      "E",
+      "R",
+      "delta",
+      "quantity",
+      "remaining",
+      "rows",
+      "unbilled"
+    ],
+    "unchanged": [
+      "A",
+      "B",
+      "P",
+      "Q",
+      "decision",
+      "id",
+      "item",
+      "key",
+      "ordered",
+      "price",
+      "reasons",
+      "similar"
+    ],
+    "unstable": [],
+    "baseline": "60",
+    "variant": "55",
+    "checks": {
+      "decision": "no_change_in_trial",
+      "delta": "observed_change",
+      "P": "no_change_in_trial"
+    }
+  },
+  {
+    "input": "qty",
+    "effect": [
+      "E",
+      "R",
+      "delta",
+      "quantity",
+      "remaining",
+      "rows",
+      "unbilled"
+    ],
+    "unchanged": [
+      "A",
+      "B",
+      "P",
+      "Q",
+      "decision",
+      "id",
+      "item",
+      "key",
+      "ordered",
+      "price",
+      "reasons",
+      "similar"
+    ],
+    "unstable": [],
+    "baseline": "60",
+    "variant": "61",
+    "checks": {
+      "decision": "no_change_in_trial",
+      "delta": "observed_change",
+      "P": "no_change_in_trial"
+    }
+  },
+  {
+    "input": "qty",
+    "effect": [
+      "E",
+      "R",
+      "decision",
+      "delta",
+      "quantity",
+      "reasons",
+      "remaining",
+      "rows",
+      "unbilled"
+    ],
+    "unchanged": [
+      "A",
+      "B",
+      "P",
+      "Q",
+      "id",
+      "item",
+      "key",
+      "ordered",
+      "price",
+      "similar"
+    ],
+    "unstable": [],
+    "baseline": "60",
+    "variant": "65",
+    "checks": {
+      "decision": "observed_change",
+      "delta": "observed_change",
+      "P": "no_change_in_trial"
+    }
+  }
+]
