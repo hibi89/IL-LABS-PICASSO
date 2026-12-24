@@ -1,4 +1,4 @@
-"""Read-only consistency check for the c97b3ae evaluation snapshot.
+"""Read-only consistency check for the 60e9a1a evaluation snapshot.
 
 No target, adapter, engine, network access, third-party package or write required.
 Run under CPython 3.11+ with assertions enabled, from any working directory.
@@ -35,7 +35,7 @@ def table(name):
 
 def verify_files():
     manifest = json.loads((HERE / 'manifest.json').read_bytes())
-    assert len(manifest) == 146
+    assert len(manifest) == 167
     for name, expected in manifest.items():
         p = ROOT / name
         assert p.is_file() and not p.is_symlink() and ROOT in p.resolve().parents
@@ -49,10 +49,11 @@ def verify_files():
 
 def frozen_checks():
     # Fixed, reviewed measurement validators only. Never load a command from data.
-    for name, args in [('QE15-001/check_evidence.py', ['--direct']),
+    for name, args in [('QE10-002/check.py', []),
+                       ('QE15-001/check_evidence.py', ['--direct']),
                        ('QE11-003/verify_cost.py', []),
                        ('QE20-F2/check.py', []), ('QE20-F3/check.py', []),
-                       ('QE20-R1/check.py', [])]:
+                       ('QE20-R1/check.py', []), ('QE20-R2/check.py', [])]:
         completed = subprocess.run([sys.executable, '-I', '-B', str(ROOT / name), *args],
                                    stdout=subprocess.PIPE, check=True, timeout=180)
         print(name, completed.stdout.decode('utf8').splitlines()[-1])
