@@ -1,0 +1,287 @@
+{
+  "hands": {
+    "voice": {
+      "source": "Second-Count-c20f.zip",
+      "sha256": "bbd606fedfb1f35983662247c26c6817f464fc34e852e7cc0db15ed83ba04cb8",
+      "entry": "Second-Count.html",
+      "file": "bb94d9c21172c3c26c046ed1640e884374c65e8742813fc3ae68243139e2fe62",
+      "identicalEntry": true
+    },
+    "order": {
+      "source": "Order-Gate-c20f.zip",
+      "sha256": "c3304d06b09ecc55e634ea2dfbc7451036c469bf8edab13cfebdfcabfbd73ac3",
+      "entry": "Order-Gate.html",
+      "file": "b7f0267701c2e09a94be6f65b93d93b291d6dfaaf37234bf6623dd446abaefb4",
+      "identicalEntry": true
+    },
+    "web": {
+      "source": "Count-Once-c20f.zip",
+      "sha256": "de61b0d393559bfd670eb2fcf1d61cc80b49435aa08b919efdbe9953a86c0343",
+      "entry": "Count-Once.html",
+      "file": "25e1a9caf2b0fbd38a2a937096796dff61d908b31b6118c7bc699227713deaa2",
+      "identicalEntry": false
+    }
+  },
+  "sessions": [
+    {
+      "engine": "159.0.8154.113",
+      "width": 1366,
+      "dark": false,
+      "entries": 400,
+      "scans": 16,
+      "exports": 8,
+      "questions": 16,
+      "same": true,
+      "external": 0,
+      "sha": "5882457ccc7ee616a4d0f2ea6b9650456d480ae10fbfcb2327057b59db1fff3b",
+      "other": {
+        "voice": {
+          "saves": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "recovery": {
+            "drop": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nUnconfirmed\n0 source checks · On hold\n\nThe caller heard no confirmation. Read the source before taking another action.\n\nCheck original record\nTry while offline\nTest a v1 mismatch\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "lookup": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nThe original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "againAck": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nRepeated “yes” ignored. The original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review."
+          }
+        },
+        "order": [
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ],
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ]
+        ]
+      }
+    },
+    {
+      "engine": "159.0.8154.113",
+      "width": 390,
+      "dark": false,
+      "entries": 48,
+      "scans": 16,
+      "exports": 8,
+      "questions": 16,
+      "same": true,
+      "external": 0,
+      "sha": "4d53233c9e05c8cf1cc7fb73f6fbd684587bd79c0c93eca419c9fbfd0a57d3e4",
+      "other": {
+        "voice": {
+          "saves": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "recovery": {
+            "drop": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nUnconfirmed\n0 source checks · On hold\n\nThe caller heard no confirmation. Read the source before taking another action.\n\nCheck original record\nTry while offline\nTest a v1 mismatch\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "lookup": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nThe original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "againAck": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nRepeated “yes” ignored. The original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review."
+          }
+        },
+        "order": [
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ],
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ]
+        ]
+      }
+    },
+    {
+      "engine": "156.0.8078.4",
+      "width": 320,
+      "dark": false,
+      "entries": 48,
+      "scans": 16,
+      "exports": 8,
+      "questions": 16,
+      "same": true,
+      "external": 0,
+      "sha": "4d53233c9e05c8cf1cc7fb73f6fbd684587bd79c0c93eca419c9fbfd0a57d3e4",
+      "other": {
+        "voice": {
+          "saves": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "recovery": {
+            "drop": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nUnconfirmed\n0 source checks · On hold\n\nThe caller heard no confirmation. Read the source before taking another action.\n\nCheck original record\nTry while offline\nTest a v1 mismatch\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "lookup": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nThe original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "againAck": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nRepeated “yes” ignored. The original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review."
+          }
+        },
+        "order": [
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ],
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ]
+        ]
+      }
+    },
+    {
+      "engine": "156.0.8078.4",
+      "width": 1366,
+      "dark": true,
+      "entries": 400,
+      "scans": 16,
+      "exports": 8,
+      "questions": 16,
+      "same": true,
+      "external": 0,
+      "sha": "5882457ccc7ee616a4d0f2ea6b9650456d480ae10fbfcb2327057b59db1fff3b",
+      "other": {
+        "voice": {
+          "saves": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "recovery": {
+            "drop": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nUnconfirmed\n0 source checks · On hold\n\nThe caller heard no confirmation. Read the source before taking another action.\n\nCheck original record\nTry while offline\nTest a v1 mismatch\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "lookup": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nThe original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "againAck": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nRepeated “yes” ignored. The original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review."
+          }
+        },
+        "order": [
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ],
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ]
+        ]
+      }
+    },
+    {
+      "engine": "156.0.8078.4",
+      "width": 390,
+      "dark": true,
+      "entries": 48,
+      "scans": 16,
+      "exports": 8,
+      "questions": 16,
+      "same": true,
+      "external": 0,
+      "sha": "4d53233c9e05c8cf1cc7fb73f6fbd684587bd79c0c93eca419c9fbfd0a57d3e4",
+      "other": {
+        "voice": {
+          "saves": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "recovery": {
+            "drop": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nUnconfirmed\n0 source checks · On hold\n\nThe caller heard no confirmation. Read the source before taking another action.\n\nCheck original record\nTry while offline\nTest a v1 mismatch\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "lookup": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nThe original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review.",
+            "againAck": "SEPARATE EXERCISE · IN MEMORY\nWhat if the save reply never arrives?\n\nPlay a second call. The warehouse saves the correction, then loses the reply. Check the original request before trusting another “yes”.\n\nRestart exercise\n01　Correction\nRX-01 · v2 · Same boxes\nNew shipment withdrawn\n02　Save reply\nNot received\n1 save attempt · 1 row stored\n03　Original record\nMatched · v2\n1 source check · Reconciled\n\nRepeated “yes” ignored. The original v2 request matches. One review recorded, no second save.\n\nRepeat “yes”\n\nThis simulates receipt checks inside a single session. It does not restore a dropped phone call. A mismatch needs human review."
+          }
+        },
+        "order": [
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ],
+          [
+            "Approved for v1",
+            "Two new approvals required",
+            "Stale · Wrong version",
+            "Waiting for inspection",
+            "Blocked · Inspection missing",
+            "Approved for v2",
+            "Recorded · 1 use",
+            "Done · Already used"
+          ]
+        ]
+      }
+    }
+  ]
+}

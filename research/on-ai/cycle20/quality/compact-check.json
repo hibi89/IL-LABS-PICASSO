@@ -1,0 +1,82 @@
+{
+  "artifact": {
+    "name": "Triptych-20.zip",
+    "entries": 15,
+    "length": 10144884,
+    "sha256": "dac0c94380399769c15dbaaf49161d8af94bf40650754acaaf1ed9f2a1806d98"
+  },
+  "sessions": [
+    {
+      "view": 1366,
+      "theme": "light",
+      "engine": "159.0.8154.113",
+      "entries": 91,
+      "launch": true,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 390,
+      "theme": "dark",
+      "engine": "159.0.8154.113",
+      "entries": 91,
+      "launch": true,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 320,
+      "theme": "light",
+      "engine": "159.0.8154.113",
+      "entries": 91,
+      "launch": false,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 771,
+      "theme": "dark",
+      "engine": "159.0.8154.113",
+      "entries": 91,
+      "launch": false,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 900,
+      "theme": "light",
+      "engine": "159.0.8154.113",
+      "entries": 91,
+      "launch": false,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 1080,
+      "theme": "light",
+      "engine": "159.0.8154.113",
+      "entries": 91,
+      "launch": false,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 590,
+      "theme": "light",
+      "engine": "156.0.8078.4",
+      "entries": 91,
+      "launch": true,
+      "foreign": [],
+      "errors": []
+    },
+    {
+      "view": 1920,
+      "theme": "dark",
+      "engine": "156.0.8078.4",
+      "entries": 91,
+      "launch": false,
+      "foreign": [],
+      "errors": []
+    }
+  ]
+}
