@@ -1,0 +1,3 @@
+# QE18-001 · v1 경험 대조
+고정 공개 8d10af6481c0344c794a7c9f8b78d9089c7c2204, 비공개 7d4ad67a48c40a0ccb8173caa10d2aaa541fe49d. Windows 11 Pro / CPython 3.11.9. 엔진 및 QE15-001을 PYTHONPATH에 둔다. 격리된 루트에서 python memory.py cache1 memory1 desk-desk bid-bid md-now-orders pilot-now-search onto-onto. 각 결과 CSV에서 reference=11이고 15-hull도 별도로 계측했다. n=150쌍씩, 모의 혼합 오류만, 과거 제품 자신의 전이와 파생판은 제외한다.
+v1 정상 학습 자료에서 모든 응답이 ok이며 단위비용이 같았다. 모든 팔에 같은 회당 보상 0.25가 주어져 초기 가중치가 0이 됐다. 5개 대상×4예산에서 18−11 검출 차이와 짝 구간 모두 0이다. 독립 성능 이득으로 산입하지 않는다. frozen.json은 요약만, 원본과 출력 필드 없음. 해시가 추측 불가능하다는 보증은 없다. 실시간 비용 가중 효과와 비정상 분포 전이는 별도 한계다. QE18-002에서 관측된 신규 출력과 투영을 사용한다. 최종군은 재사용하지 않는다.
