@@ -1,0 +1,80 @@
+{
+ "orders": {
+  "pairwise": {
+   "calls": {
+    "training": 23,
+    "screen": 192
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "rotation": {
+   "calls": {
+    "training": 23,
+    "screen": 192
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "layered": {
+   "calls": {
+    "training": 23,
+    "screen": 276
+   },
+   "hits": [],
+   "interactions": 7
+  }
+ },
+ "receipts": {
+  "pairwise": {
+   "calls": {
+    "training": 28,
+    "screen": 192
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "rotation": {
+   "calls": {
+    "training": 28,
+    "screen": 192
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "layered": {
+   "calls": {
+    "training": 28,
+    "screen": 276
+   },
+   "hits": [],
+   "interactions": 1
+  }
+ },
+ "invoices": {
+  "pairwise": {
+   "calls": {
+    "training": 28,
+    "screen": 192
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "rotation": {
+   "calls": {
+    "training": 28,
+    "screen": 192
+   },
+   "hits": [],
+   "interactions": 0
+  },
+  "layered": {
+   "calls": {
+    "training": 28,
+    "screen": 276
+   },
+   "hits": [],
+   "interactions": 0
+  }
+ }
+}

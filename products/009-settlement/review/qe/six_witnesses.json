@@ -1,0 +1,1297 @@
+{
+ "orders": [
+  {
+   "index": 9,
+   "changes": [
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "price",
+     "221"
+    ],
+    [
+     "tax_code",
+     "ZERO"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 48,
+     "field": "item",
+     "kind": "switch",
+     "old": "단자대",
+     "new": "정밀 베어링"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    16,
+    32,
+    48
+   ]
+  },
+  {
+   "index": 14,
+   "changes": [
+    [
+     "date",
+     "2026-11-26"
+    ],
+    [
+     "qty",
+     "4"
+    ],
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "cut",
+     "2026-12-21"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 13,
+   "changes": [
+    [
+     "qty",
+     "16"
+    ],
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "price",
+     "1209"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "tax_code",
+     "ZERO"
+    ],
+    [
+     "date",
+     "2027-11-27"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 5,
+     "field": "ordered",
+     "kind": "mixed",
+     "difference": "-1"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "index": 8,
+   "changes": [
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "vendor",
+     "V01"
+    ],
+    [
+     "tax_code",
+     "ZERO"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 5,
+   "changes": [
+    [
+     "uom",
+     ""
+    ],
+    [
+     "price",
+     "3499"
+    ],
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "line",
+     "001"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 16,
+   "changes": [
+    [
+     "date",
+     "2026-11-28"
+    ],
+    [
+     "qty",
+     "14"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "price",
+     "1601"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 34,
+     "field": "ordered",
+     "kind": "mixed",
+     "difference": "-1"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    2,
+    32,
+    34
+   ]
+  },
+  {
+   "index": 10,
+   "changes": [
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "tax_code",
+     "ZERO"
+    ],
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 48,
+     "field": "item",
+     "kind": "switch",
+     "old": "커넥터",
+     "new": "정밀 베어링"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    16,
+    32,
+    48
+   ]
+  },
+  {
+   "index": 20,
+   "changes": [
+    [
+     "qty",
+     "3"
+    ],
+    [
+     "date",
+     "2025-11-27"
+    ],
+    [
+     "price",
+     "24000"
+    ],
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "tax_code",
+     "ZERO"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 5,
+     "field": "ordered",
+     "kind": "mixed",
+     "difference": "-21300"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "index": 21,
+   "changes": [
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "date",
+     "2027-11-27"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "qty",
+     "-11"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 24,
+     "field": "item",
+     "kind": "switch",
+     "old": "보호대",
+     "new": "정밀 베어링"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    8,
+    16,
+    24
+   ]
+  },
+  {
+   "index": 1,
+   "changes": [
+    [
+     "vendor",
+     "V01"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "date",
+     "2026-11-28"
+    ],
+    [
+     "cut",
+     "2026-12-21"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 0,
+   "changes": [
+    [
+     "uom",
+     ""
+    ],
+    [
+     "po",
+     "PO-1043"
+    ],
+    [
+     "price",
+     "24001"
+    ],
+    [
+     "qty",
+     "-100"
+    ],
+    [
+     "tax_code",
+     "ZERO"
+    ],
+    [
+     "vendor",
+     "V02"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 2,
+   "changes": [
+    [
+     "item",
+     "정밀 베어링"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "qty",
+     "21"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 34,
+     "field": "item",
+     "kind": "switch",
+     "old": "절삭 팁",
+     "new": "정밀 베어링"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    2,
+    32,
+    34
+   ]
+  }
+ ],
+ "receipts": [
+  {
+   "index": 15,
+   "changes": [
+    [
+     "uom",
+     "BOX"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "qty",
+     "5"
+    ],
+    [
+     "seq",
+     ""
+    ],
+    [
+     "vendor",
+     "V02"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 2,
+   "changes": [
+    [
+     "po",
+     "PO-1043"
+    ],
+    [
+     "ref",
+     "R1012"
+    ],
+    [
+     "date",
+     "2026-12-07"
+    ],
+    [
+     "cut",
+     "2025-12-20"
+    ],
+    [
+     "doc",
+     "R11"
+    ],
+    [
+     "qty",
+     "-4"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 20,
+   "changes": [
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "date",
+     "2027-12-02"
+    ],
+    [
+     "uom",
+     "BOX"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "doc",
+     "R11"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 4,
+   "changes": [
+    [
+     "ref",
+     "R1001"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "cut",
+     "2027-12-20"
+    ],
+    [
+     "seq",
+     ""
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "uom",
+     "BOX"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 8,
+   "changes": [
+    [
+     "line",
+     "002"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "date",
+     "2026-12-03"
+    ],
+    [
+     "doc",
+     "R11"
+    ],
+    [
+     "seq",
+     ""
+    ],
+    [
+     "vendor",
+     "V02"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 14,
+   "changes": [
+    [
+     "ref",
+     "R1001"
+    ],
+    [
+     "qty",
+     "5"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "date",
+     "2026-12-01"
+    ],
+    [
+     "doc",
+     "R11"
+    ],
+    [
+     "seq",
+     ""
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 16,
+   "changes": [
+    [
+     "cut",
+     "2026-12-21"
+    ],
+    [
+     "ref",
+     "R1001"
+    ],
+    [
+     "uom",
+     "BOX"
+    ],
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 10,
+   "changes": [
+    [
+     "line",
+     "002"
+    ],
+    [
+     "qty",
+     "11"
+    ],
+    [
+     "doc",
+     "R11"
+    ],
+    [
+     "cut",
+     "2026-12-21"
+    ],
+    [
+     "uom",
+     "BOX"
+    ],
+    [
+     "vendor",
+     "V02"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 23,
+   "changes": [
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "seq",
+     ""
+    ],
+    [
+     "qty",
+     "0"
+    ],
+    [
+     "ref",
+     "R1001"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ]
+   ],
+   "interactions": [
+    {
+     "mask": 33,
+     "field": "decision",
+     "kind": "switch",
+     "old": "HOLD",
+     "new": "REVIEW"
+    }
+   ],
+   "alerts": {},
+   "minimal": [],
+   "repeated": [
+    0,
+    1,
+    32,
+    33
+   ]
+  },
+  {
+   "index": 12,
+   "changes": [
+    [
+     "date",
+     "2026-12-06"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "qty",
+     "50"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "ref",
+     "R1001"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 13,
+   "changes": [
+    [
+     "seq",
+     ""
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "vendor",
+     "V01"
+    ],
+    [
+     "uom",
+     "EA"
+    ],
+    [
+     "date",
+     "2026-12-01"
+    ],
+    [
+     "doc",
+     "R11"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 22,
+   "changes": [
+    [
+     "date",
+     "2026-12-03"
+    ],
+    [
+     "seq",
+     ""
+    ],
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "qty",
+     "11"
+    ],
+    [
+     "cut",
+     "2026-12-21"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  }
+ ],
+ "invoices": [
+  {
+   "index": 15,
+   "changes": [
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "date",
+     "2026-12-16"
+    ],
+    [
+     "vat",
+     "2"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "seq",
+     "02"
+    ],
+    [
+     "cut",
+     "2025-12-20"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 2,
+   "changes": [
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "net",
+     "27501"
+    ],
+    [
+     "price",
+     "2501"
+    ],
+    [
+     "doc",
+     "I11"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "ref",
+     "I1009"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 20,
+   "changes": [
+    [
+     "line",
+     "002"
+    ],
+    [
+     "qty",
+     "20"
+    ],
+    [
+     "vat",
+     "136000"
+    ],
+    [
+     "cut",
+     "2027-12-20"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "doc",
+     "I11"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 4,
+   "changes": [
+    [
+     "uom",
+     ""
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "date",
+     "2026-12-16"
+    ],
+    [
+     "seq",
+     "02"
+    ],
+    [
+     "ref",
+     "I1009"
+    ],
+    [
+     "vendor",
+     "V02"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 8,
+   "changes": [
+    [
+     "line",
+     "002"
+    ],
+    [
+     "price",
+     "559"
+    ],
+    [
+     "net",
+     "16801"
+    ],
+    [
+     "qty",
+     "31"
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 14,
+   "changes": [
+    [
+     "ref",
+     "I1009"
+    ],
+    [
+     "vat",
+     "1815"
+    ],
+    [
+     "doc",
+     "I11"
+    ],
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "net",
+     "18151"
+    ],
+    [
+     "date",
+     "2026-12-16"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 16,
+   "changes": [
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "seq",
+     "02"
+    ],
+    [
+     "qty",
+     "0"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "price",
+     "10.4"
+    ],
+    [
+     "line",
+     "002"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 10,
+   "changes": [
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "date",
+     "2026-12-14"
+    ],
+    [
+     "ref",
+     "I1009"
+    ],
+    [
+     "price",
+     "126"
+    ],
+    [
+     "qty",
+     "29"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 23,
+   "changes": [
+    [
+     "cut",
+     "2026-12-19"
+    ],
+    [
+     "net",
+     "-10800"
+    ],
+    [
+     "seq",
+     "02"
+    ],
+    [
+     "doc",
+     "I11"
+    ],
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "vat",
+     "1081"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 12,
+   "changes": [
+    [
+     "line",
+     "002"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "sku",
+     "M-1042001"
+    ],
+    [
+     "doc",
+     "I11"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "ref",
+     "I1009"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 13,
+   "changes": [
+    [
+     "net",
+     "105000"
+    ],
+    [
+     "seq",
+     "02"
+    ],
+    [
+     "uom",
+     ""
+    ],
+    [
+     "date",
+     "2026-12-16"
+    ],
+    [
+     "cut",
+     "2026-12-21"
+    ],
+    [
+     "qty",
+     "4"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  },
+  {
+   "index": 22,
+   "changes": [
+    [
+     "vat",
+     "10"
+    ],
+    [
+     "price",
+     "0"
+    ],
+    [
+     "line",
+     "002"
+    ],
+    [
+     "vendor",
+     "V02"
+    ],
+    [
+     "po",
+     "PO-1042"
+    ],
+    [
+     "seq",
+     "02"
+    ]
+   ],
+   "interactions": [],
+   "alerts": {},
+   "minimal": [],
+   "repeated": []
+  }
+ ]
+}
