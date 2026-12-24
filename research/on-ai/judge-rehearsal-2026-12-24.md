@@ -1,4 +1,6 @@
 # 해커톤 세 작품 심사 리허설 · 2026-12-24
+
+[최종 촬영 대본 3편](final-stories-2026-12-24.md) · [공통 영상 제작 기준](https://github.com/hibi89/IL-Reel-Studio/blob/main/docs/STORY.md) · 아래는 초기 실험 제안이며 촬영은 최종 대본을 우선한다.
 **심사위원이 직접 입력을 바꿔도 잘못된 업무 실행을 막을 수 있을까?**
 
 세 작품은 독립적으로 시연한다. Count Once는 근거, Second Count는 사용자의 의도, Order Gate는 실행 권한을 검증한다. 장기적으로 소비아(SOVIA)에 남길 자산은 실패 사례와 재현 가능한 검증 방법이다.
