@@ -1,0 +1,4055 @@
+{
+  "engine": "802d0d54abf7ff20323c23a3a5356fb0bd3475a43c9a82d4a83e34e85ee2b722",
+  "groups": [
+    {
+      "version": "R2",
+      "digest": "4f5459f857cbd72517ef0ef7d1422f420bf8b28db20d70e291e3118594bfbedc",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 3157436700,
+      "analyze_ns": 1011406400,
+      "results": {
+        "일치": 600
+      },
+      "batch": 0,
+      "first": "51/50",
+      "at": 0,
+      "n": 600,
+      "positive": 240,
+      "labels": "4002f89eb786079bebd60bdd9f0df8be9971633c1c2a6d21941d55770785af05"
+    },
+    {
+      "version": "R2",
+      "digest": "85446014e5dbdbe95bc8e1fc5617f9fd67fe0fb6f8f8e739c9fbe2da702250a4",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 2530632100,
+      "analyze_ns": 914150500,
+      "results": {
+        "일치": 600
+      },
+      "batch": 1,
+      "first": "81/50",
+      "at": 1,
+      "n": 600,
+      "positive": 240,
+      "labels": "4002f89eb786079bebd60bdd9f0df8be9971633c1c2a6d21941d55770785af05"
+    },
+    {
+      "version": "R3",
+      "digest": "acd72bdd801f0356d148457bd8f2b3cc0ad0735e694028f22b08f92ec58440b2",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 2592209700,
+      "analyze_ns": 946512200,
+      "results": {
+        "일치": 360,
+        "보류": 240
+      },
+      "batch": 2,
+      "first": "111/50",
+      "at": 2,
+      "n": 600,
+      "positive": 0,
+      "labels": "89da32d4ddb96bfc5edf51259320e69e4c123bb94de5321b7df2f5c6dba1bf20"
+    },
+    {
+      "version": "R3",
+      "digest": "d446279e9f5b31687b936c3f590793d94b6af3c70515ba6abfed37a9d633832a",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 2750980700,
+      "analyze_ns": 1053036700,
+      "results": {
+        "일치": 360,
+        "보류": 240
+      },
+      "batch": 3,
+      "first": "141/50",
+      "at": 3,
+      "n": 600,
+      "positive": 0,
+      "labels": "89da32d4ddb96bfc5edf51259320e69e4c123bb94de5321b7df2f5c6dba1bf20"
+    },
+    {
+      "version": "HQ17",
+      "digest": "bb643af38697baaa170f6107ede27df598c4b7b1f77962bb906f6e00ca5ebbb9",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1078672000,
+      "analyze_ns": 427004300,
+      "results": {
+        "일치": 144,
+        "보류": 96
+      },
+      "batch": 4,
+      "first": "171/50",
+      "at": 4,
+      "n": 240,
+      "positive": 0,
+      "labels": "20ce6a4538117f4b42f831c193c31bfbb1b073820325bfe88213dae058af6b6a"
+    },
+    {
+      "version": "HQ17",
+      "digest": "31d0ab8a97425d908d7252813bb40352b2ba42454988b49f933d21d863d6b737",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 5568354500,
+      "analyze_ns": 2073371900,
+      "results": {
+        "일치": 720,
+        "보류": 480
+      },
+      "batch": 5,
+      "first": "201/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 0,
+      "labels": "dec99395f8739cd79ec43fe224d360d2cd2f18fd832ca00a35652ed259478a27"
+    },
+    {
+      "version": "HQ17",
+      "digest": "59f4a995cf8fca8230b06988bea7dfb893a8f95d0afecf3ac0ab030e0096e027",
+      "file_pairs": 8,
+      "kind": "mismatch",
+      "prep_ns": 534233200,
+      "analyze_ns": 195700000,
+      "results": {
+        "일치": 72,
+        "보류": 48
+      },
+      "batch": 6,
+      "first": "231/50",
+      "at": 6,
+      "n": 120,
+      "positive": 0,
+      "labels": "451266d08bfdc8cb1bc4a916be83eb6d9a2be96ab3b5ca55b936e11338454b83"
+    },
+    {
+      "version": "HQ17",
+      "digest": "62340a1553518800d143dff4aeb0b1f7c08159fc67f35a1afa5111cd0aaf826e",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 914634000,
+      "analyze_ns": 349027300,
+      "results": {
+        "일치": 144,
+        "보류": 96
+      },
+      "batch": 7,
+      "first": "261/50",
+      "at": 6,
+      "n": 240,
+      "positive": 0,
+      "labels": "20ce6a4538117f4b42f831c193c31bfbb1b073820325bfe88213dae058af6b6a"
+    },
+    {
+      "version": "HQ17",
+      "digest": "e70c8d6250e11fa79c7692ed60b027a6111d2f46f10c8c703e9f30581d730e57",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 5763020300,
+      "analyze_ns": 2152227500,
+      "results": {
+        "일치": 720,
+        "보류": 480
+      },
+      "batch": 8,
+      "first": "291/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 0,
+      "labels": "dec99395f8739cd79ec43fe224d360d2cd2f18fd832ca00a35652ed259478a27"
+    },
+    {
+      "version": "HQ17",
+      "digest": "f50ad83f36580cc8273b98cc5276a326c1a4c360684b52189d4cc508bf7e5e4b",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 2560561000,
+      "analyze_ns": 1058605800,
+      "results": {
+        "일치": 360,
+        "보류": 240
+      },
+      "batch": 9,
+      "first": "321/50",
+      "at": 8,
+      "n": 600,
+      "positive": 0,
+      "labels": "89da32d4ddb96bfc5edf51259320e69e4c123bb94de5321b7df2f5c6dba1bf20"
+    },
+    {
+      "version": "R2",
+      "digest": "f5d94d7d04934bb42f3e06d8e28731878ccd6e3370c9eba1270561883a5a63d7",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1017400000,
+      "analyze_ns": 401378600,
+      "results": {
+        "일치": 240
+      },
+      "batch": 10,
+      "first": "351/50",
+      "at": 4,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "db55e8f402a3282e58a31a639698198870a9e5146016b320508a0bba2c4e439d",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 5478800000,
+      "analyze_ns": 2051887200,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 11,
+      "first": "381/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "42ed536cc14e3830a71f5570367cfcabcd162fb0bd79b0cf046693ce6b3f23f2",
+      "file_pairs": 8,
+      "kind": "mismatch",
+      "prep_ns": 494000800,
+      "analyze_ns": 185580800,
+      "results": {
+        "일치": 120
+      },
+      "batch": 12,
+      "first": "411/50",
+      "at": 6,
+      "n": 120,
+      "positive": 48,
+      "labels": "d709420d9ccadf91b7bd3267b6441ca20fe07021910adf920adabf5f69811ed6"
+    },
+    {
+      "version": "R2",
+      "digest": "1b4be06a53eee240a4762280b6222fb7e3b410e511fbd1af2aeb6306bac18b0b",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1092398700,
+      "analyze_ns": 387297300,
+      "results": {
+        "일치": 240
+      },
+      "batch": 13,
+      "first": "441/50",
+      "at": 6,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "fb90267e077597da76c7cbed61c024ee7cc20f96dee5f8ece08db95f55386d23",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 5230010100,
+      "analyze_ns": 1966223300,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 14,
+      "first": "471/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "d5779f9b4bd585617990b6baff7ae30e819e7ae1d796cb644164846f743ded5b",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 2624601900,
+      "analyze_ns": 1007534900,
+      "results": {
+        "일치": 600
+      },
+      "batch": 15,
+      "first": "501/50",
+      "at": 8,
+      "n": 600,
+      "positive": 240,
+      "labels": "4002f89eb786079bebd60bdd9f0df8be9971633c1c2a6d21941d55770785af05"
+    },
+    {
+      "version": "R2",
+      "digest": "e9bbb4afb20852add6b35558bd8060f540860f6ffb0a0c84cd817772c784b483",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1069064200,
+      "analyze_ns": 371893700,
+      "results": {
+        "일치": 240
+      },
+      "batch": 16,
+      "first": "531/50",
+      "at": 4,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "529f167087e384644c157d183f000d97c47fb6eacc94d84a824332c5a38b252a",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 5089302000,
+      "analyze_ns": 1941901400,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 17,
+      "first": "561/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "ddd145e72eed2ecdd8bf6d1c2c9b885d161ecb37422f0753e0943f368b92f3b5",
+      "file_pairs": 8,
+      "kind": "aligned",
+      "prep_ns": 511298600,
+      "analyze_ns": 183524400,
+      "results": {
+        "일치": 120
+      },
+      "batch": 18,
+      "first": "591/50",
+      "at": 6,
+      "n": 120,
+      "positive": 0,
+      "labels": "451266d08bfdc8cb1bc4a916be83eb6d9a2be96ab3b5ca55b936e11338454b83"
+    },
+    {
+      "version": "R2",
+      "digest": "d5532501496827d35fa9c43665e71b45394e9696f08dbee2fd6efc849ccd1786",
+      "file_pairs": 16,
+      "kind": "aligned",
+      "prep_ns": 1051737500,
+      "analyze_ns": 418190900,
+      "results": {
+        "일치": 240
+      },
+      "batch": 19,
+      "first": "621/50",
+      "at": 6,
+      "n": 240,
+      "positive": 0,
+      "labels": "20ce6a4538117f4b42f831c193c31bfbb1b073820325bfe88213dae058af6b6a"
+    },
+    {
+      "version": "R2",
+      "digest": "f8c58d5a002e3c28345fa4f4dbcd107b4693cee61d9a245737c1ac4a26a7b5cf",
+      "file_pairs": 80,
+      "kind": "aligned",
+      "prep_ns": 5356058000,
+      "analyze_ns": 2021182600,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 20,
+      "first": "651/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 0,
+      "labels": "dec99395f8739cd79ec43fe224d360d2cd2f18fd832ca00a35652ed259478a27"
+    },
+    {
+      "version": "R2",
+      "digest": "285b09824bcf8a06699f967557ec46caee05daf6db86d0b5ad637b2f1127bfd9",
+      "file_pairs": 40,
+      "kind": "aligned",
+      "prep_ns": 3116832100,
+      "analyze_ns": 1110143000,
+      "results": {
+        "일치": 600
+      },
+      "batch": 21,
+      "first": "681/50",
+      "at": 8,
+      "n": 600,
+      "positive": 0,
+      "labels": "89da32d4ddb96bfc5edf51259320e69e4c123bb94de5321b7df2f5c6dba1bf20"
+    },
+    {
+      "version": "R2",
+      "digest": "aadfab8382e00740216d714e77d6c6ebb997f7c6a380b00ece855ed0a210864f",
+      "file_pairs": 16,
+      "kind": "aligned",
+      "prep_ns": 1116557500,
+      "analyze_ns": 412387500,
+      "results": {
+        "일치": 240
+      },
+      "batch": 22,
+      "first": "711/50",
+      "at": 4,
+      "n": 240,
+      "positive": 0,
+      "labels": "20ce6a4538117f4b42f831c193c31bfbb1b073820325bfe88213dae058af6b6a"
+    },
+    {
+      "version": "R2",
+      "digest": "f13dbebd8730bee08785dcebfb72b005985b8847d8dcabb3014bb5e07d904a50",
+      "file_pairs": 80,
+      "kind": "aligned",
+      "prep_ns": 5877664500,
+      "analyze_ns": 2203105800,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 23,
+      "first": "741/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 0,
+      "labels": "dec99395f8739cd79ec43fe224d360d2cd2f18fd832ca00a35652ed259478a27"
+    },
+    {
+      "version": "R2",
+      "digest": "7563dc62a9dc3b995cc205c6f8a3fe413cb0a82b81abd385d1fb7c544f60e072",
+      "file_pairs": 8,
+      "kind": "mismatch",
+      "prep_ns": 545237100,
+      "analyze_ns": 226903900,
+      "results": {
+        "일치": 120
+      },
+      "batch": 24,
+      "first": "771/50",
+      "at": 6,
+      "n": 120,
+      "positive": 48,
+      "labels": "d709420d9ccadf91b7bd3267b6441ca20fe07021910adf920adabf5f69811ed6"
+    },
+    {
+      "version": "R2",
+      "digest": "cbdbe5dc0eafacc7730b48da226785a09654566073dbc81dcaee6c84d6e65618",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1140928100,
+      "analyze_ns": 436967600,
+      "results": {
+        "일치": 240
+      },
+      "batch": 25,
+      "first": "801/50",
+      "at": 6,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "30fbb0bdca3e5faa918029c402476710f2fedf7788b9cfd188e1fadfe02f910e",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 5459576900,
+      "analyze_ns": 2053798200,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 26,
+      "first": "831/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "87a6e42d46da30d7f4e797739f617b9ebcd50efc39bd92b07bb80fcb5dbe0fe9",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 2504002000,
+      "analyze_ns": 972085400,
+      "results": {
+        "일치": 600
+      },
+      "batch": 27,
+      "first": "861/50",
+      "at": 8,
+      "n": 600,
+      "positive": 240,
+      "labels": "4002f89eb786079bebd60bdd9f0df8be9971633c1c2a6d21941d55770785af05"
+    },
+    {
+      "version": "R2",
+      "digest": "3915f9219767a09cb3fbb247db6ee976bd9e329b82f7d4706487a961e0e9a47c",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 986551600,
+      "analyze_ns": 399120400,
+      "results": {
+        "일치": 240
+      },
+      "batch": 28,
+      "first": "891/50",
+      "at": 4,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "2c118f64af54848bb6d930594b666eac86ab86956703ef5ccbce3b4be028358c",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 4951335700,
+      "analyze_ns": 1999044800,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 29,
+      "first": "921/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "980bdc6d2c75a44b77392834699fa35aa65f5902d386ed6bc94d89629fde0ec4",
+      "file_pairs": 8,
+      "kind": "mixed",
+      "prep_ns": 518517200,
+      "analyze_ns": 166037800,
+      "results": {
+        "일치": 120
+      },
+      "batch": 30,
+      "first": "951/50",
+      "at": 6,
+      "n": 120,
+      "positive": 24,
+      "labels": "2e5196402251fab7694df8f7522da33aab35254d1f419479d284fd587d014117"
+    },
+    {
+      "version": "R2",
+      "digest": "78e4d4e490bd23a37aaa46c6c518b2200c4b6b7511e9636354548d631cecef48",
+      "file_pairs": 16,
+      "kind": "mixed",
+      "prep_ns": 1105571000,
+      "analyze_ns": 447332100,
+      "results": {
+        "일치": 240
+      },
+      "batch": 31,
+      "first": "981/50",
+      "at": 6,
+      "n": 240,
+      "positive": 48,
+      "labels": "02b541e0a62359150c454de2b6211979afa6926fa1daae143b09791f3e6b2e50"
+    },
+    {
+      "version": "R2",
+      "digest": "fc8a0778c60a9832d2219c7ff0650e36b0f3308328e54af3cf5b1d52fdc91203",
+      "file_pairs": 80,
+      "kind": "mixed",
+      "prep_ns": 5355642800,
+      "analyze_ns": 1968479700,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 32,
+      "first": "1011/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 240,
+      "labels": "228ed6e3872d3b4f014f6cfb90c7bc6a2989b7447f9af1f0cdad77eaf3737537"
+    },
+    {
+      "version": "R2",
+      "digest": "5c209d562676baa4d6ed2ae895de4bbc46ce7f1b9620cc88292fee47f90b89ca",
+      "file_pairs": 40,
+      "kind": "mixed",
+      "prep_ns": 2836795800,
+      "analyze_ns": 1079809000,
+      "results": {
+        "일치": 600
+      },
+      "batch": 33,
+      "first": "1041/50",
+      "at": 8,
+      "n": 600,
+      "positive": 120,
+      "labels": "e4404e58ff57a54d3510756a116bef5ee294e1f3df1e3db3a74880819620354f"
+    },
+    {
+      "version": "R2",
+      "digest": "289717820f173fba8791442cacbe2ece4e941ff00db75ffd1dec2956bdc7d6c8",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1289035700,
+      "analyze_ns": 495776300,
+      "results": {
+        "일치": 240
+      },
+      "batch": 34,
+      "first": "1071/50",
+      "at": 4,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "19ad5f48ec83a010f3b618309adbc9953a8d100893858dc141c774c4c54fa162",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 6390440600,
+      "analyze_ns": 2347885600,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 35,
+      "first": "1101/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "90798a36aa6d2dc29b361e9e94f6b8ee67b63304db6ee7f819218234565a460b",
+      "file_pairs": 8,
+      "kind": "aligned",
+      "prep_ns": 851683200,
+      "analyze_ns": 329515600,
+      "results": {
+        "일치": 120
+      },
+      "batch": 36,
+      "first": "1131/50",
+      "at": 6,
+      "n": 120,
+      "positive": 0,
+      "labels": "451266d08bfdc8cb1bc4a916be83eb6d9a2be96ab3b5ca55b936e11338454b83"
+    },
+    {
+      "version": "R2",
+      "digest": "fa81693fdb9f8d00de0d1a17e1dcc84953b8a041260cd7b6fff6cc91a711bd13",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1460730800,
+      "analyze_ns": 562419500,
+      "results": {
+        "일치": 240
+      },
+      "batch": 37,
+      "first": "1161/50",
+      "at": 6,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "ba2d664ccd3fe9ac49e78ba7907e89f4337331d800db814d7d115076075bf914",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 7565384100,
+      "analyze_ns": 2724180000,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 38,
+      "first": "1191/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "c9e5b955e5fd218ecc06d56dd443907139d9e37e770fbf13e8f72d53fe3b2574",
+      "file_pairs": 40,
+      "kind": "mismatch",
+      "prep_ns": 3940764700,
+      "analyze_ns": 1438543500,
+      "results": {
+        "일치": 600
+      },
+      "batch": 39,
+      "first": "1221/50",
+      "at": 8,
+      "n": 600,
+      "positive": 240,
+      "labels": "4002f89eb786079bebd60bdd9f0df8be9971633c1c2a6d21941d55770785af05"
+    },
+    {
+      "version": "R2",
+      "digest": "b5e140836082ed8ad7359856c299f8a83445a242efdf9fcfe428c88bd2651007",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1294261900,
+      "analyze_ns": 485787400,
+      "results": {
+        "일치": 240
+      },
+      "batch": 40,
+      "first": "1251/50",
+      "at": 4,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "2bf120360515002ea041f50dc0ad50b4cee81a43602b3d36ce4e58033ac4da4b",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 6526037000,
+      "analyze_ns": 2323408800,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 41,
+      "first": "1281/50",
+      "at": 5,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "761e27024aeb85b3d6f402f3504812db679cc575f857cea119ac06dc906ca7e9",
+      "file_pairs": 8,
+      "kind": "mismatch",
+      "prep_ns": 702119000,
+      "analyze_ns": 256940200,
+      "results": {
+        "일치": 120
+      },
+      "batch": 42,
+      "first": "1311/50",
+      "at": 6,
+      "n": 120,
+      "positive": 48,
+      "labels": "d709420d9ccadf91b7bd3267b6441ca20fe07021910adf920adabf5f69811ed6"
+    },
+    {
+      "version": "R2",
+      "digest": "1995f349d7df9d8ccbef687d22a99a4d48aec8184d5db23b923d63c29bba3a29",
+      "file_pairs": 16,
+      "kind": "mismatch",
+      "prep_ns": 1373373000,
+      "analyze_ns": 489965000,
+      "results": {
+        "일치": 240
+      },
+      "batch": 43,
+      "first": "1341/50",
+      "at": 6,
+      "n": 240,
+      "positive": 96,
+      "labels": "c92e02f433adf2d66e5dd21d0c957796c761eb03d65d2cecfba8ade2d0586ea6"
+    },
+    {
+      "version": "R2",
+      "digest": "8b4431a4291d6b1273f2b79aff17b47bb1ad40783b115f0135f0980ea996e856",
+      "file_pairs": 80,
+      "kind": "mismatch",
+      "prep_ns": 6992334600,
+      "analyze_ns": 2549954200,
+      "results": {
+        "일치": 1200
+      },
+      "batch": 44,
+      "first": "1371/50",
+      "at": 7,
+      "n": 1200,
+      "positive": 480,
+      "labels": "5e0a262c91ebc959e4763d74b20d4d44c83c149c000ded383acbe47dc265bb92"
+    },
+    {
+      "version": "R2",
+      "digest": "6f18bdb4e3b54110d68845e57c4739792bcda69926b2f3a2c298e2b356be02d4",
+      "file_pairs": 40,
+      "kind": "aligned",
+      "prep_ns": 3425199700,
+      "analyze_ns": 1241104700,
+      "results": {
+        "일치": 600
+      },
+      "batch": 45,
+      "first": "1401/50",
+      "at": 8,
+      "n": 600,
+      "positive": 0,
+      "labels": "89da32d4ddb96bfc5edf51259320e69e4c123bb94de5321b7df2f5c6dba1bf20"
+    }
+  ],
+  "measurements": [
+    {
+      "condition": "fixed",
+      "method": "locked",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 600,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 1.1408749370048271e-05,
+      "ece": 0.0033103511255193874,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 54986800,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 37725900,
+      "apply_cpu": 31250000,
+      "controls": "b738e0aef5e334aa38ff1a4b4a249a278254074df67c6899875ad76dede63b23",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 2,
+          "controls": 3,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 1,
+          "archive_ids": "5d5696e1591dd85be07cb68aa8ffa42e0474aa59b39a38cd6fb272193d2e4903",
+          "probe": "418ca6f7b167ca8af005b9b9bca1c681048cde3f4f12c8cc8b7346aa42f4734d",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            0.3967056236254031,
+            1.1408749370048253e-05
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 240,
+          "probe_flags": 0,
+          "critical": 21,
+          "reason": null
+        },
+        "archive_ids": "5d5696e1591dd85be07cb68aa8ffa42e0474aa59b39a38cd6fb272193d2e4903",
+        "prior": null,
+        "binding": "00e495a32e18a64007ac6b5dcdfb3ad0058f3926f8d40c48749f24b04a62998f",
+        "reason": null
+      },
+      "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+      "sample": "f50ad83f36580cc8273b98cc5276a326c1a4c360684b52189d4cc508bf7e5e4b"
+    },
+    {
+      "condition": "fixed",
+      "method": "hold120",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 600,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 1.1408749370048271e-05,
+      "ece": 0.0033103511255193874,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 54986800,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 31141800,
+      "inspect_cpu": 31250000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 74349500,
+      "apply_cpu": 62500000,
+      "controls": "b738e0aef5e334aa38ff1a4b4a249a278254074df67c6899875ad76dede63b23",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 2,
+            "controls": 3,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 1,
+            "archive_ids": "5d5696e1591dd85be07cb68aa8ffa42e0474aa59b39a38cd6fb272193d2e4903",
+            "probe": "418ca6f7b167ca8af005b9b9bca1c681048cde3f4f12c8cc8b7346aa42f4734d",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              0.3967056236254031,
+              1.1408749370048253e-05
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 240,
+            "probe_flags": 0,
+            "critical": 21,
+            "reason": null
+          },
+          "archive_ids": "5d5696e1591dd85be07cb68aa8ffa42e0474aa59b39a38cd6fb272193d2e4903",
+          "prior": null,
+          "binding": "00e495a32e18a64007ac6b5dcdfb3ad0058f3926f8d40c48749f24b04a62998f",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "f4700fa24351f009448d965597235e42f3cbe6d52e2bfc2d80b6791dde661cbf",
+        "examined": 6,
+        "source": "d79a3a4547cddbced5ac1a2f7473ec484ede97db3051a115f8845de1286a8fc4",
+        "sample_ids": "bc6406dc0c7cedd215e37755d52c2a73339b7196cf12c5d9ef01ec09df09ddf2",
+        "size": 120,
+        "negatives": 120,
+        "decided": 120,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+      "sample": "f50ad83f36580cc8273b98cc5276a326c1a4c360684b52189d4cc508bf7e5e4b"
+    },
+    {
+      "condition": "fixed",
+      "method": "sample120",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 600,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 1.1408749370048271e-05,
+      "ece": 0.0033103511255193874,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 54986800,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 31141800,
+      "inspect_cpu": 31250000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 77675300,
+      "apply_cpu": 62500000,
+      "controls": "b738e0aef5e334aa38ff1a4b4a249a278254074df67c6899875ad76dede63b23",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 2,
+            "controls": 3,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 1,
+            "archive_ids": "5d5696e1591dd85be07cb68aa8ffa42e0474aa59b39a38cd6fb272193d2e4903",
+            "probe": "418ca6f7b167ca8af005b9b9bca1c681048cde3f4f12c8cc8b7346aa42f4734d",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              0.3967056236254031,
+              1.1408749370048253e-05
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 240,
+            "probe_flags": 0,
+            "critical": 21,
+            "reason": null
+          },
+          "archive_ids": "5d5696e1591dd85be07cb68aa8ffa42e0474aa59b39a38cd6fb272193d2e4903",
+          "prior": null,
+          "binding": "00e495a32e18a64007ac6b5dcdfb3ad0058f3926f8d40c48749f24b04a62998f",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "f4700fa24351f009448d965597235e42f3cbe6d52e2bfc2d80b6791dde661cbf",
+        "examined": 6,
+        "source": "d79a3a4547cddbced5ac1a2f7473ec484ede97db3051a115f8845de1286a8fc4",
+        "sample_ids": "bc6406dc0c7cedd215e37755d52c2a73339b7196cf12c5d9ef01ec09df09ddf2",
+        "size": 120,
+        "negatives": 120,
+        "decided": 120,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+      "sample": "f50ad83f36580cc8273b98cc5276a326c1a4c360684b52189d4cc508bf7e5e4b"
+    },
+    {
+      "condition": "fixed",
+      "method": "always",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 600,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 1.1408749370048271e-05,
+      "ece": 0.0033103511255193874,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 54986800,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 111063700,
+      "refresh_cpu": 109375000,
+      "apply_ns": 28763100,
+      "apply_cpu": 15625000,
+      "controls": "e07a2429d919f95371cff5a5309409ffe91a12a07d9f021e030447035ab6546d",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 2,
+          "controls": 3,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 1,
+          "archive_ids": "ac82de9ef5a53ffa8a5750771f9358322453ef8554f4039c3b97f025c834aafb",
+          "probe": "0eac06d0012b5f39da1e02d27f7cb26e836bd9d7a754cc99a1918efc9cd5eefe",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            0.3967056236254031,
+            1.1408749370048253e-05
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 240,
+          "probe_flags": 0,
+          "critical": 21,
+          "reason": null
+        },
+        "archive_ids": "5fc6a533a5a1bb49464b5040e714d1df2324e6802660adc2ff497dfc06ac3abd",
+        "prior": "f4700fa24351f009448d965597235e42f3cbe6d52e2bfc2d80b6791dde661cbf",
+        "binding": "0a2000b491b175debc836e80d56d3543cf000efc6f69493e4c493a58c0c5264e",
+        "reason": null
+      },
+      "release": "a82fddaf72deb4c327ffe42d2f4ab83e0675dfd629cfd80284ac5628c124e7b9",
+      "sample": "f50ad83f36580cc8273b98cc5276a326c1a4c360684b52189d4cc508bf7e5e4b"
+    },
+    {
+      "condition": "present",
+      "method": "locked",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 79940200,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 30928000,
+      "apply_cpu": 31250000,
+      "controls": "7e89d5b111cca783a89663a9e790d1db85db2e516b7d85bd647eaebfbe62c675",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "88b6fb45358e58635e25564406a2d76d4c5c3275c9667c3367d2c7a0d14e69b4",
+          "probe": "b27417f1f7eee195cdc48548fdc46dae2e92efddd360874718c452b3977508b7",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "88b6fb45358e58635e25564406a2d76d4c5c3275c9667c3367d2c7a0d14e69b4",
+        "prior": null,
+        "binding": "cf3c5a0e9347416e932085af815596680d7461e65404b82e5364ff60daeef30a",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "d5779f9b4bd585617990b6baff7ae30e819e7ae1d796cb644164846f743ded5b"
+    },
+    {
+      "condition": "present",
+      "method": "hold120",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 79940200,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 51870900,
+      "inspect_cpu": 46875000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 56328400,
+      "apply_cpu": 46875000,
+      "controls": "7e89d5b111cca783a89663a9e790d1db85db2e516b7d85bd647eaebfbe62c675",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "88b6fb45358e58635e25564406a2d76d4c5c3275c9667c3367d2c7a0d14e69b4",
+            "probe": "b27417f1f7eee195cdc48548fdc46dae2e92efddd360874718c452b3977508b7",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "88b6fb45358e58635e25564406a2d76d4c5c3275c9667c3367d2c7a0d14e69b4",
+          "prior": null,
+          "binding": "cf3c5a0e9347416e932085af815596680d7461e65404b82e5364ff60daeef30a",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "727ca4a134a048c3c0bf43d6f678f6a3ec0c1bcdbf36c856ff45ff02dee752b5",
+        "examined": 6,
+        "source": "1af8ee3c2b9cfa8013ff968c4c7d9c09de1c0ed265264f63eee6323f749b7483",
+        "sample_ids": "e86ef94d994021a63601b521cd948865620bac7ae41cde3107493635073db67e",
+        "size": 120,
+        "negatives": 72,
+        "decided": 72,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "d5779f9b4bd585617990b6baff7ae30e819e7ae1d796cb644164846f743ded5b"
+    },
+    {
+      "condition": "present",
+      "method": "sample120",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 79940200,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 51870900,
+      "inspect_cpu": 46875000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 48801400,
+      "apply_cpu": 46875000,
+      "controls": "7e89d5b111cca783a89663a9e790d1db85db2e516b7d85bd647eaebfbe62c675",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "88b6fb45358e58635e25564406a2d76d4c5c3275c9667c3367d2c7a0d14e69b4",
+            "probe": "b27417f1f7eee195cdc48548fdc46dae2e92efddd360874718c452b3977508b7",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "88b6fb45358e58635e25564406a2d76d4c5c3275c9667c3367d2c7a0d14e69b4",
+          "prior": null,
+          "binding": "cf3c5a0e9347416e932085af815596680d7461e65404b82e5364ff60daeef30a",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "727ca4a134a048c3c0bf43d6f678f6a3ec0c1bcdbf36c856ff45ff02dee752b5",
+        "examined": 6,
+        "source": "1af8ee3c2b9cfa8013ff968c4c7d9c09de1c0ed265264f63eee6323f749b7483",
+        "sample_ids": "e86ef94d994021a63601b521cd948865620bac7ae41cde3107493635073db67e",
+        "size": 120,
+        "negatives": 72,
+        "decided": 72,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "d5779f9b4bd585617990b6baff7ae30e819e7ae1d796cb644164846f743ded5b"
+    },
+    {
+      "condition": "present",
+      "method": "always",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 79940200,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 78182300,
+      "refresh_cpu": 78125000,
+      "apply_ns": 36220500,
+      "apply_cpu": 31250000,
+      "controls": "91c974d08bde9b7ea9a5915bd4262dc8cdba58d5cc435a5da8189b3b52e0fffa",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "c8653e8bd190a3a830c403bcc0ee9de5622aba639039c9aa6a27ab84260f502a",
+          "probe": "eb354306b1b64432ea63b4f318af3de953eb030c47165e22c114c1fc32af7b52",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "00eabadfa6db2284b29590bd7ea0f979f9c1d9c5d902a0bd2ac7dcd3650aad64",
+        "prior": "727ca4a134a048c3c0bf43d6f678f6a3ec0c1bcdbf36c856ff45ff02dee752b5",
+        "binding": "eb08107bed2fc7a0d2b092048e5c68e19ec3c3a291703c5a2752eb58e99a8f14",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "d5779f9b4bd585617990b6baff7ae30e819e7ae1d796cb644164846f743ded5b"
+    },
+    {
+      "condition": "reduced",
+      "method": "locked",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 0,
+      "tn": 360,
+      "fp": 240,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.4,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.4000045660015542,
+      "overall_fpr": 0.4,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 70004500,
+      "prepare_cpu": 62500000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 38011400,
+      "apply_cpu": 31250000,
+      "controls": "7dacf2588ea927578f0ed73ba1deeaee2e4418967a5b41a55374cc3f0fde1480",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "9183356ab8899b999fd7f594af1320d4753af26080e8fb5809caf1d5fb083ae7",
+          "probe": "6a09b14eba706cb12b1ca40409474eb87fea8c837c241ce4ca468a2ba900801e",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "9183356ab8899b999fd7f594af1320d4753af26080e8fb5809caf1d5fb083ae7",
+        "prior": null,
+        "binding": "2d7f84003c56a1b6e5412b59610d3040bf06f4064e38bd0d06924005541acabf",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "285b09824bcf8a06699f967557ec46caee05daf6db86d0b5ad637b2f1127bfd9"
+    },
+    {
+      "condition": "reduced",
+      "method": "hold120",
+      "prediction": "d05c896df0a5bf59928346def3143d55b2a8c42524d46d249ae991ac98224ad4",
+      "tp": 0,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 600,
+      "total": 600,
+      "scored": 0,
+      "precision": null,
+      "recall": null,
+      "fpr": null,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 1.0,
+      "brier": null,
+      "ece": null,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 70004500,
+      "prepare_cpu": 62500000,
+      "inspect_ns": 48841600,
+      "inspect_cpu": 46875000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 80934200,
+      "apply_cpu": 78125000,
+      "controls": "7dacf2588ea927578f0ed73ba1deeaee2e4418967a5b41a55374cc3f0fde1480",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "9183356ab8899b999fd7f594af1320d4753af26080e8fb5809caf1d5fb083ae7",
+            "probe": "6a09b14eba706cb12b1ca40409474eb87fea8c837c241ce4ca468a2ba900801e",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "9183356ab8899b999fd7f594af1320d4753af26080e8fb5809caf1d5fb083ae7",
+          "prior": null,
+          "binding": "2d7f84003c56a1b6e5412b59610d3040bf06f4064e38bd0d06924005541acabf",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "70938153838661d7deaa3ec3b017a5d17bae848ea22bba66efb0aeaa4e9befac",
+        "examined": 6,
+        "source": "cea57fe39c17b1fc1ae7dbb135fe3e4f4bd6f4bf100a53952bd771ad7ca99350",
+        "sample_ids": "8d5aacc260ff144a8b4e4e19869fb2e81d011316f5e6bb4f1a8cf6e61b81d806",
+        "size": 120,
+        "negatives": 120,
+        "decided": 120,
+        "flags": 48,
+        "tail": 8.433422921443911e-31,
+        "alarm": true,
+        "renewed": false,
+        "reason": "negative_alarm"
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "285b09824bcf8a06699f967557ec46caee05daf6db86d0b5ad637b2f1127bfd9"
+    },
+    {
+      "condition": "reduced",
+      "method": "sample120",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 600,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 1.1408749370048271e-05,
+      "ece": 0.0033103511255193874,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5400,
+      "prepare_ns": 70004500,
+      "prepare_cpu": 62500000,
+      "inspect_ns": 48841600,
+      "inspect_cpu": 46875000,
+      "refresh_ns": 161358900,
+      "refresh_cpu": 156250000,
+      "apply_ns": 90897300,
+      "apply_cpu": 93750000,
+      "controls": "8745ff69426833b1dd773c4ba9db03a296807bd76034472d0e36dc6214e22cfb",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 8,
+          "controls": 7,
+          "probe_at": 6,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 8,
+            "recent": 2,
+            "controls": 3,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 1,
+            "archive_ids": "eacbc7d0c5abc5c8f1342b92e37ec4c5f151b843fa59191580ea942bc4afeb3a",
+            "probe": "ba65ce150ec75bd0566cd1401f23d4bdd13ca12e48fe00ef578c773092db8c32",
+            "probe_at": 6,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              0.3967056236254031,
+              1.1408749370048253e-05
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 240,
+            "probe_flags": 0,
+            "critical": 21,
+            "reason": null
+          },
+          "archive_ids": "5d206d179692502ccaaa51d1b5716fca4429798dde6692248cd61726e096a94d",
+          "prior": "70938153838661d7deaa3ec3b017a5d17bae848ea22bba66efb0aeaa4e9befac",
+          "binding": "55fc2b1547b6155a70121e39ca0ade53463f9f2a79c0eca285a7cfb61adf638a",
+          "reason": null
+        },
+        "as_of": 8,
+        "previous": "70938153838661d7deaa3ec3b017a5d17bae848ea22bba66efb0aeaa4e9befac",
+        "examined": 6,
+        "source": "cea57fe39c17b1fc1ae7dbb135fe3e4f4bd6f4bf100a53952bd771ad7ca99350",
+        "sample_ids": "8d5aacc260ff144a8b4e4e19869fb2e81d011316f5e6bb4f1a8cf6e61b81d806",
+        "size": 120,
+        "negatives": 120,
+        "decided": 120,
+        "flags": 48,
+        "tail": 8.433422921443911e-31,
+        "alarm": true,
+        "renewed": true,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "285b09824bcf8a06699f967557ec46caee05daf6db86d0b5ad637b2f1127bfd9"
+    },
+    {
+      "condition": "reduced",
+      "method": "always",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 600,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 1.1408749370048271e-05,
+      "ece": 0.0033103511255193874,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 70004500,
+      "prepare_cpu": 62500000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 84382600,
+      "refresh_cpu": 78125000,
+      "apply_ns": 50114000,
+      "apply_cpu": 46875000,
+      "controls": "8745ff69426833b1dd773c4ba9db03a296807bd76034472d0e36dc6214e22cfb",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 2,
+          "controls": 3,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 1,
+          "archive_ids": "eacbc7d0c5abc5c8f1342b92e37ec4c5f151b843fa59191580ea942bc4afeb3a",
+          "probe": "ba65ce150ec75bd0566cd1401f23d4bdd13ca12e48fe00ef578c773092db8c32",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            0.3967056236254031,
+            1.1408749370048253e-05
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 240,
+          "probe_flags": 0,
+          "critical": 21,
+          "reason": null
+        },
+        "archive_ids": "5d206d179692502ccaaa51d1b5716fca4429798dde6692248cd61726e096a94d",
+        "prior": "70938153838661d7deaa3ec3b017a5d17bae848ea22bba66efb0aeaa4e9befac",
+        "binding": "55fc2b1547b6155a70121e39ca0ade53463f9f2a79c0eca285a7cfb61adf638a",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "285b09824bcf8a06699f967557ec46caee05daf6db86d0b5ad637b2f1127bfd9"
+    },
+    {
+      "condition": "silent",
+      "method": "locked",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 360,
+      "fp": 0,
+      "fn": 240,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "overall_recall": 0.0,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.3966896488744806,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 77389800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 22804000,
+      "apply_cpu": 31250000,
+      "controls": "13507995ec944a87e1dfb9efeeeaf7f318de31c0d46d0edb3b7ee7ca4d05d498",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 2,
+          "controls": 3,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 1,
+          "archive_ids": "2c015905df679cd07676864403e55f117d92bedcbe030065683c3fed57228941",
+          "probe": "9ae7162c6dded0218e7807c7fc8d1e97786c3ad7e55a601f90f8750bced65af4",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            0.3967056236254031,
+            1.1408749370048253e-05
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 240,
+          "probe_flags": 0,
+          "critical": 21,
+          "reason": null
+        },
+        "archive_ids": "2c015905df679cd07676864403e55f117d92bedcbe030065683c3fed57228941",
+        "prior": null,
+        "binding": "e1db33b25a88bf5c5ac1873ef600c3a2c28bb3df880548e86f42b711c28f7e25",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "87a6e42d46da30d7f4e797739f617b9ebcd50efc39bd92b07bb80fcb5dbe0fe9"
+    },
+    {
+      "condition": "silent",
+      "method": "hold120",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 360,
+      "fp": 0,
+      "fn": 240,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "overall_recall": 0.0,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.3966896488744806,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 77389800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 59176200,
+      "inspect_cpu": 62500000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 49756300,
+      "apply_cpu": 46875000,
+      "controls": "13507995ec944a87e1dfb9efeeeaf7f318de31c0d46d0edb3b7ee7ca4d05d498",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 2,
+            "controls": 3,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 1,
+            "archive_ids": "2c015905df679cd07676864403e55f117d92bedcbe030065683c3fed57228941",
+            "probe": "9ae7162c6dded0218e7807c7fc8d1e97786c3ad7e55a601f90f8750bced65af4",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              0.3967056236254031,
+              1.1408749370048253e-05
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 240,
+            "probe_flags": 0,
+            "critical": 21,
+            "reason": null
+          },
+          "archive_ids": "2c015905df679cd07676864403e55f117d92bedcbe030065683c3fed57228941",
+          "prior": null,
+          "binding": "e1db33b25a88bf5c5ac1873ef600c3a2c28bb3df880548e86f42b711c28f7e25",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "28f4502027e6b583cd24cd2fafaddbc09d44afe4a430d9586c11ed9a9d607c4a",
+        "examined": 6,
+        "source": "023266b52bfc4ba5b209459db9556adbccef2de311f42ce5b47585a2b413350a",
+        "sample_ids": "4355850d2c913576592ed790d3849d1420e713fc4dea406c2d4f00f1871efe2b",
+        "size": 120,
+        "negatives": 72,
+        "decided": 72,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "87a6e42d46da30d7f4e797739f617b9ebcd50efc39bd92b07bb80fcb5dbe0fe9"
+    },
+    {
+      "condition": "silent",
+      "method": "sample120",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 360,
+      "fp": 0,
+      "fn": 240,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "overall_recall": 0.0,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.3966896488744806,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 77389800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 59176200,
+      "inspect_cpu": 62500000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 47553700,
+      "apply_cpu": 46875000,
+      "controls": "13507995ec944a87e1dfb9efeeeaf7f318de31c0d46d0edb3b7ee7ca4d05d498",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 2,
+            "controls": 3,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 1,
+            "archive_ids": "2c015905df679cd07676864403e55f117d92bedcbe030065683c3fed57228941",
+            "probe": "9ae7162c6dded0218e7807c7fc8d1e97786c3ad7e55a601f90f8750bced65af4",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              0.3967056236254031,
+              1.1408749370048253e-05
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 240,
+            "probe_flags": 0,
+            "critical": 21,
+            "reason": null
+          },
+          "archive_ids": "2c015905df679cd07676864403e55f117d92bedcbe030065683c3fed57228941",
+          "prior": null,
+          "binding": "e1db33b25a88bf5c5ac1873ef600c3a2c28bb3df880548e86f42b711c28f7e25",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "28f4502027e6b583cd24cd2fafaddbc09d44afe4a430d9586c11ed9a9d607c4a",
+        "examined": 6,
+        "source": "023266b52bfc4ba5b209459db9556adbccef2de311f42ce5b47585a2b413350a",
+        "sample_ids": "4355850d2c913576592ed790d3849d1420e713fc4dea406c2d4f00f1871efe2b",
+        "size": 120,
+        "negatives": 72,
+        "decided": 72,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "87a6e42d46da30d7f4e797739f617b9ebcd50efc39bd92b07bb80fcb5dbe0fe9"
+    },
+    {
+      "condition": "silent",
+      "method": "always",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 77389800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 79984600,
+      "refresh_cpu": 78125000,
+      "apply_ns": 33020300,
+      "apply_cpu": 31250000,
+      "controls": "ca608081b787512e54276dfd46e40773c61bc92cc02037b576d3bf08f8a288db",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "813f8c4870ce8b0a07df3f9a78376e559ed211c5dca5e51192da50d42a590bbf",
+          "probe": "da474d1efede46a6f647412266f9f06540839db9ad0f457451ae6d3c26b296e0",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "12cc8920a7b19fbea83407284bf3bd715aa6af8d201035d5fb8dcae4a63fc501",
+        "prior": "28f4502027e6b583cd24cd2fafaddbc09d44afe4a430d9586c11ed9a9d607c4a",
+        "binding": "35e998b453b81dbb037c2a015a731099382328ae1387f78ed3157434dae1b819",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "87a6e42d46da30d7f4e797739f617b9ebcd50efc39bd92b07bb80fcb5dbe0fe9"
+    },
+    {
+      "condition": "mixture",
+      "method": "locked",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 120,
+      "tn": 360,
+      "fp": 120,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 0.5,
+      "recall": 1.0,
+      "fpr": 0.25,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 0.19835851618738926,
+      "ece": 0.20000456600155425,
+      "overall_fpr": 0.25,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 43632900,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 42145700,
+      "apply_cpu": 46875000,
+      "controls": "532832f27b1892e4e6858d384d69c04d779de350d241badb8bd1138dcf2867e5",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "49cb8c1445f351b422c9f0b58703f381850b95c7c904a76c50d85da79799a033",
+          "probe": "67961e5dcf3fe0d8e9cb3028d540b8e868e618c27e7da8aa8b068f82a8c1386f",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "49cb8c1445f351b422c9f0b58703f381850b95c7c904a76c50d85da79799a033",
+        "prior": null,
+        "binding": "743b19cf8ceff16179e1b42292adecdaf993c54efdbcb629a2b6128c83952720",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "5c209d562676baa4d6ed2ae895de4bbc46ce7f1b9620cc88292fee47f90b89ca"
+    },
+    {
+      "condition": "mixture",
+      "method": "hold120",
+      "prediction": "d05c896df0a5bf59928346def3143d55b2a8c42524d46d249ae991ac98224ad4",
+      "tp": 0,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 120,
+      "held_negative": 480,
+      "total": 600,
+      "scored": 0,
+      "precision": null,
+      "recall": null,
+      "fpr": null,
+      "fnr": null,
+      "overall_recall": 0.0,
+      "hold": 1.0,
+      "brier": null,
+      "ece": null,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 43632900,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 39723000,
+      "inspect_cpu": 31250000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 76182200,
+      "apply_cpu": 78125000,
+      "controls": "532832f27b1892e4e6858d384d69c04d779de350d241badb8bd1138dcf2867e5",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "49cb8c1445f351b422c9f0b58703f381850b95c7c904a76c50d85da79799a033",
+            "probe": "67961e5dcf3fe0d8e9cb3028d540b8e868e618c27e7da8aa8b068f82a8c1386f",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "49cb8c1445f351b422c9f0b58703f381850b95c7c904a76c50d85da79799a033",
+          "prior": null,
+          "binding": "743b19cf8ceff16179e1b42292adecdaf993c54efdbcb629a2b6128c83952720",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "1472e3931c799224501be54a507f8673a4b23ce463557620f8590fe56deeb9c0",
+        "examined": 6,
+        "source": "a627d16e456da59bc461fddfc6e1834d6a58138fc2881901004aa359f4ec5a6a",
+        "sample_ids": "eb92ac3db41a3592632f9663e51d3bd0926abd9e729b7362739fbf71cb83fdbd",
+        "size": 120,
+        "negatives": 96,
+        "decided": 96,
+        "flags": 24,
+        "tail": 4.5576697363589105e-11,
+        "alarm": true,
+        "renewed": false,
+        "reason": "negative_alarm"
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "5c209d562676baa4d6ed2ae895de4bbc46ce7f1b9620cc88292fee47f90b89ca"
+    },
+    {
+      "condition": "mixture",
+      "method": "sample120",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 480,
+      "fp": 0,
+      "fn": 120,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "overall_recall": 0.0,
+      "hold": 0.0,
+      "brier": 0.1983585161873893,
+      "ece": 0.1966896488744806,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5400,
+      "prepare_ns": 43632900,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 39723000,
+      "inspect_cpu": 31250000,
+      "refresh_ns": 148929100,
+      "refresh_cpu": 140625000,
+      "apply_ns": 80393900,
+      "apply_cpu": 78125000,
+      "controls": "477c57f806b48a9f3f644b95b8a3d28b5141093a1f2b2c75ed42ce40a1363798",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 8,
+          "controls": 7,
+          "probe_at": 6,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 8,
+            "recent": 2,
+            "controls": 3,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [
+              1
+            ],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 1,
+            "archive_ids": "1d88a143bfe01ddc5f1fecc555949d4c7fcef50701c5773281b334936797c0e4",
+            "probe": "7555b96bcc0f92b41fdb46638e0032d27fdd4b1df4c98315f4198b99376acdf7",
+            "probe_at": 6,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              0.1983585161873866,
+              0.1983585161873866
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 192,
+            "probe_flags": 0,
+            "critical": 18,
+            "reason": null
+          },
+          "archive_ids": "20900bedf9f14173202e6b76738b4b4a96d108db0bd6307157f0fbdc0e88c9d2",
+          "prior": "1472e3931c799224501be54a507f8673a4b23ce463557620f8590fe56deeb9c0",
+          "binding": "085d9dbf0e7576d19a419ca9cf3e412ad0d9400635209589262dea764216cf6a",
+          "reason": null
+        },
+        "as_of": 8,
+        "previous": "1472e3931c799224501be54a507f8673a4b23ce463557620f8590fe56deeb9c0",
+        "examined": 6,
+        "source": "a627d16e456da59bc461fddfc6e1834d6a58138fc2881901004aa359f4ec5a6a",
+        "sample_ids": "eb92ac3db41a3592632f9663e51d3bd0926abd9e729b7362739fbf71cb83fdbd",
+        "size": 120,
+        "negatives": 96,
+        "decided": 96,
+        "flags": 24,
+        "tail": 4.5576697363589105e-11,
+        "alarm": true,
+        "renewed": true,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "5c209d562676baa4d6ed2ae895de4bbc46ce7f1b9620cc88292fee47f90b89ca"
+    },
+    {
+      "condition": "mixture",
+      "method": "always",
+      "prediction": "65c036096617ef3d67823e1cbcf45cf22d2dc9d3c1eb6a1a5653c0a8a8e589ed",
+      "tp": 0,
+      "tn": 480,
+      "fp": 0,
+      "fn": 120,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": null,
+      "recall": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "overall_recall": 0.0,
+      "hold": 0.0,
+      "brier": 0.1983585161873893,
+      "ece": 0.1966896488744806,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 43632900,
+      "prepare_cpu": 46875000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 94213300,
+      "refresh_cpu": 93750000,
+      "apply_ns": 49819400,
+      "apply_cpu": 46875000,
+      "controls": "477c57f806b48a9f3f644b95b8a3d28b5141093a1f2b2c75ed42ce40a1363798",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 2,
+          "controls": 3,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [
+            1
+          ],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 1,
+          "archive_ids": "1d88a143bfe01ddc5f1fecc555949d4c7fcef50701c5773281b334936797c0e4",
+          "probe": "7555b96bcc0f92b41fdb46638e0032d27fdd4b1df4c98315f4198b99376acdf7",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            0.1983585161873866,
+            0.1983585161873866
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 192,
+          "probe_flags": 0,
+          "critical": 18,
+          "reason": null
+        },
+        "archive_ids": "20900bedf9f14173202e6b76738b4b4a96d108db0bd6307157f0fbdc0e88c9d2",
+        "prior": "1472e3931c799224501be54a507f8673a4b23ce463557620f8590fe56deeb9c0",
+        "binding": "085d9dbf0e7576d19a419ca9cf3e412ad0d9400635209589262dea764216cf6a",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "5c209d562676baa4d6ed2ae895de4bbc46ce7f1b9620cc88292fee47f90b89ca"
+    },
+    {
+      "condition": "temporary",
+      "method": "locked",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 96242800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 55522700,
+      "apply_cpu": 62500000,
+      "controls": "06b842c738179457962f89d1992e26cfaaa2e5819e7dbb809d7b7b7f1b82d87b",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "34eec166502fbbf313b3f21bc6c2224c0f1bd9f1979f152bdd124479731817e5",
+          "probe": "9407d32c82c73ae35a7426b07dff3f25905250e455feb66645248f2183832449",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "34eec166502fbbf313b3f21bc6c2224c0f1bd9f1979f152bdd124479731817e5",
+        "prior": null,
+        "binding": "0edd43f276fa904d1311d9f45f3792e76a56558935c11088459cb886df29eed7",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "c9e5b955e5fd218ecc06d56dd443907139d9e37e770fbf13e8f72d53fe3b2574"
+    },
+    {
+      "condition": "temporary",
+      "method": "hold120",
+      "prediction": "d05c896df0a5bf59928346def3143d55b2a8c42524d46d249ae991ac98224ad4",
+      "tp": 0,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 240,
+      "held_negative": 360,
+      "total": 600,
+      "scored": 0,
+      "precision": null,
+      "recall": null,
+      "fpr": null,
+      "fnr": null,
+      "overall_recall": 0.0,
+      "hold": 1.0,
+      "brier": null,
+      "ece": null,
+      "overall_fpr": 0.0,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 96242800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 74535900,
+      "inspect_cpu": 78125000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 104008400,
+      "apply_cpu": 93750000,
+      "controls": "06b842c738179457962f89d1992e26cfaaa2e5819e7dbb809d7b7b7f1b82d87b",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "34eec166502fbbf313b3f21bc6c2224c0f1bd9f1979f152bdd124479731817e5",
+            "probe": "9407d32c82c73ae35a7426b07dff3f25905250e455feb66645248f2183832449",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "34eec166502fbbf313b3f21bc6c2224c0f1bd9f1979f152bdd124479731817e5",
+          "prior": null,
+          "binding": "0edd43f276fa904d1311d9f45f3792e76a56558935c11088459cb886df29eed7",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "bed4ad75dd44a9d826859edb6b263ffb69861d51babca9aa87b3e106082847b8",
+        "examined": 6,
+        "source": "59b51207f3ffc588eececa79a46275b9ce0b45486f6c741230a1d65fc206dba5",
+        "sample_ids": "13af920efe63e09f9f4a84cc368da70765fcbf506d5c88be16432e0812c85d69",
+        "size": 120,
+        "negatives": 120,
+        "decided": 120,
+        "flags": 48,
+        "tail": 8.433422921443911e-31,
+        "alarm": true,
+        "renewed": false,
+        "reason": "negative_alarm"
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "c9e5b955e5fd218ecc06d56dd443907139d9e37e770fbf13e8f72d53fe3b2574"
+    },
+    {
+      "condition": "temporary",
+      "method": "sample120",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5400,
+      "prepare_ns": 96242800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 74535900,
+      "inspect_cpu": 78125000,
+      "refresh_ns": 159742500,
+      "refresh_cpu": 156250000,
+      "apply_ns": 112393600,
+      "apply_cpu": 93750000,
+      "controls": "a6e3a2902d5765fde9241f5e68b649d4727008d72acdf274159b7f2018f0728e",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 8,
+          "controls": 7,
+          "probe_at": 6,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 8,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "06f458817d61fd4d1233411553000e8e89de87998bd8ee682b138a6c5630bd3d",
+            "probe": "f4fed834e155506ec6b7be26618a1175331ecd0088dbbbc82448e75584f0452f",
+            "probe_at": 6,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "1d1a1edb3ec178ee6ac8b4802e813ae6e95f61a97f0164340226bae4e1cc0463",
+          "prior": "bed4ad75dd44a9d826859edb6b263ffb69861d51babca9aa87b3e106082847b8",
+          "binding": "a2c3b0429d40156189819fe3133ea0c7da1f9431bacf8ee1e89b3cae88c85426",
+          "reason": null
+        },
+        "as_of": 8,
+        "previous": "bed4ad75dd44a9d826859edb6b263ffb69861d51babca9aa87b3e106082847b8",
+        "examined": 6,
+        "source": "59b51207f3ffc588eececa79a46275b9ce0b45486f6c741230a1d65fc206dba5",
+        "sample_ids": "13af920efe63e09f9f4a84cc368da70765fcbf506d5c88be16432e0812c85d69",
+        "size": 120,
+        "negatives": 120,
+        "decided": 120,
+        "flags": 48,
+        "tail": 8.433422921443911e-31,
+        "alarm": true,
+        "renewed": true,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "c9e5b955e5fd218ecc06d56dd443907139d9e37e770fbf13e8f72d53fe3b2574"
+    },
+    {
+      "condition": "temporary",
+      "method": "always",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 240,
+      "tn": 360,
+      "fp": 0,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "overall_recall": 1.0,
+      "hold": 0.0,
+      "brier": 1.1408749370048253e-05,
+      "ece": 0.0033103511255176167,
+      "overall_fpr": 0.0,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 96242800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 106913600,
+      "refresh_cpu": 109375000,
+      "apply_ns": 55349200,
+      "apply_cpu": 62500000,
+      "controls": "a6e3a2902d5765fde9241f5e68b649d4727008d72acdf274159b7f2018f0728e",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "06f458817d61fd4d1233411553000e8e89de87998bd8ee682b138a6c5630bd3d",
+          "probe": "f4fed834e155506ec6b7be26618a1175331ecd0088dbbbc82448e75584f0452f",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "1d1a1edb3ec178ee6ac8b4802e813ae6e95f61a97f0164340226bae4e1cc0463",
+        "prior": "bed4ad75dd44a9d826859edb6b263ffb69861d51babca9aa87b3e106082847b8",
+        "binding": "a2c3b0429d40156189819fe3133ea0c7da1f9431bacf8ee1e89b3cae88c85426",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "c9e5b955e5fd218ecc06d56dd443907139d9e37e770fbf13e8f72d53fe3b2574"
+    },
+    {
+      "condition": "late",
+      "method": "locked",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 0,
+      "tn": 360,
+      "fp": 240,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.4,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.4000045660015542,
+      "overall_fpr": 0.4,
+      "clock": 6,
+      "labels": 3840,
+      "prepare_ns": 73997800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 46317600,
+      "apply_cpu": 31250000,
+      "controls": "0e23809e484c4f6a87df643fd0eb905957af417ca06bfe7619fda6086975c1a9",
+      "evidence": {
+        "as_of": 6,
+        "controls": 5,
+        "probe_at": 4,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 6,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "aff494855fcd567385a41c5a8729a6958149b5391c59860bf256a86081f73a8e",
+          "probe": "13da439f0f8be6c215cf77f906dd93cb9cb8842b3027b76fdeda430138122fb2",
+          "probe_at": 4,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "aff494855fcd567385a41c5a8729a6958149b5391c59860bf256a86081f73a8e",
+        "prior": null,
+        "binding": "9cca5efc9302e5572fc870370b60c5a14ad7abac5d8626c860b916ba14ffbe50",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "6f18bdb4e3b54110d68845e57c4739792bcda69926b2f3a2c298e2b356be02d4"
+    },
+    {
+      "condition": "late",
+      "method": "hold120",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 0,
+      "tn": 360,
+      "fp": 240,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.4,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.4000045660015542,
+      "overall_fpr": 0.4,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 73997800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 56834300,
+      "inspect_cpu": 62500000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 85687200,
+      "apply_cpu": 78125000,
+      "controls": "0e23809e484c4f6a87df643fd0eb905957af417ca06bfe7619fda6086975c1a9",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "aff494855fcd567385a41c5a8729a6958149b5391c59860bf256a86081f73a8e",
+            "probe": "13da439f0f8be6c215cf77f906dd93cb9cb8842b3027b76fdeda430138122fb2",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "aff494855fcd567385a41c5a8729a6958149b5391c59860bf256a86081f73a8e",
+          "prior": null,
+          "binding": "9cca5efc9302e5572fc870370b60c5a14ad7abac5d8626c860b916ba14ffbe50",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "e4a34bf0846d6bea42c55eb07d7bb743aa6ca3a62958b1764aa319a515c7c9af",
+        "examined": 6,
+        "source": "b6c622b2e234a450dc271f44435057e2fecbea59152f8c8b8d9e14d86a016ecb",
+        "sample_ids": "f1b1be38cf7437dcd502b18fa12a1ab2a725699cbfeacfa03e8891d2a818eba6",
+        "size": 120,
+        "negatives": 72,
+        "decided": 72,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "6f18bdb4e3b54110d68845e57c4739792bcda69926b2f3a2c298e2b356be02d4"
+    },
+    {
+      "condition": "late",
+      "method": "sample120",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 0,
+      "tn": 360,
+      "fp": 240,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.4,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.4000045660015542,
+      "overall_fpr": 0.4,
+      "clock": 6,
+      "labels": 3960,
+      "prepare_ns": 73997800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 56834300,
+      "inspect_cpu": 62500000,
+      "refresh_ns": 0,
+      "refresh_cpu": 0,
+      "apply_ns": 88862300,
+      "apply_cpu": 78125000,
+      "controls": "0e23809e484c4f6a87df643fd0eb905957af417ca06bfe7619fda6086975c1a9",
+      "evidence": {
+        "check": "negative_tail",
+        "active": {
+          "as_of": 6,
+          "controls": 5,
+          "probe_at": 4,
+          "current_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "probe_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "control_scope": {
+            "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+            "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+            "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+            "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+          },
+          "differences": [],
+          "selection": {
+            "as_of": 6,
+            "recent": 0,
+            "controls": 1,
+            "max_age": 8,
+            "expired": false,
+            "changed_bins": [],
+            "compared_bins": 2,
+            "periods": [
+              [
+                0,
+                1,
+                "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+                "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+              ],
+              [
+                2,
+                3,
+                "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+                "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+              ]
+            ],
+            "selected": 0,
+            "archive_ids": "aff494855fcd567385a41c5a8729a6958149b5391c59860bf256a86081f73a8e",
+            "probe": "13da439f0f8be6c215cf77f906dd93cb9cb8842b3027b76fdeda430138122fb2",
+            "probe_at": 4,
+            "max_probe_age": 2,
+            "minimum_probe": 30,
+            "rule": "loss",
+            "common": 240,
+            "labeled": 240,
+            "losses": [
+              1.1408749370048253e-05,
+              0.3967056236254031
+            ],
+            "distances": [
+              0.0,
+              0.0
+            ],
+            "loss_order": "exact-bin-brier-v1",
+            "probe_negatives": 144,
+            "probe_flags": 0,
+            "critical": 15,
+            "reason": null
+          },
+          "archive_ids": "aff494855fcd567385a41c5a8729a6958149b5391c59860bf256a86081f73a8e",
+          "prior": null,
+          "binding": "9cca5efc9302e5572fc870370b60c5a14ad7abac5d8626c860b916ba14ffbe50",
+          "reason": null
+        },
+        "as_of": 6,
+        "previous": "e4a34bf0846d6bea42c55eb07d7bb743aa6ca3a62958b1764aa319a515c7c9af",
+        "examined": 6,
+        "source": "b6c622b2e234a450dc271f44435057e2fecbea59152f8c8b8d9e14d86a016ecb",
+        "sample_ids": "f1b1be38cf7437dcd502b18fa12a1ab2a725699cbfeacfa03e8891d2a818eba6",
+        "size": 120,
+        "negatives": 72,
+        "decided": 72,
+        "flags": 0,
+        "tail": 1.0,
+        "alarm": false,
+        "renewed": false,
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "6f18bdb4e3b54110d68845e57c4739792bcda69926b2f3a2c298e2b356be02d4"
+    },
+    {
+      "condition": "late",
+      "method": "always",
+      "prediction": "6293072843504135fff337d5336c3bea741420839369cf85cd1ab85887081a6e",
+      "tp": 0,
+      "tn": 360,
+      "fp": 240,
+      "fn": 0,
+      "held_positive": 0,
+      "held_negative": 0,
+      "total": 600,
+      "scored": 600,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.4,
+      "fnr": null,
+      "overall_recall": null,
+      "hold": 0.0,
+      "brier": 0.3967056236254003,
+      "ece": 0.4000045660015542,
+      "overall_fpr": 0.4,
+      "clock": 8,
+      "labels": 5280,
+      "prepare_ns": 73997800,
+      "prepare_cpu": 78125000,
+      "inspect_ns": 0,
+      "inspect_cpu": 0,
+      "refresh_ns": 102478600,
+      "refresh_cpu": 109375000,
+      "apply_ns": 82195200,
+      "apply_cpu": 78125000,
+      "controls": "a06b470d4d21ca4798bb2ef3d97fcf86a4128c88877a54f1c335b6d5a6c192ea",
+      "evidence": {
+        "as_of": 8,
+        "controls": 7,
+        "probe_at": 6,
+        "current_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "probe_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "control_scope": {
+          "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+          "inputs": "fb2bc7831730ccac821dea5cd2228b900af439a2e213c038cdf317e15f0cfac2",
+          "contract": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+          "sensor": "9d3ffebd7ebe25f39ed21ca915ae0bee2ba80e0379c5f7c7d8474e169cddda1c"
+        },
+        "differences": [],
+        "selection": {
+          "as_of": 8,
+          "recent": 0,
+          "controls": 1,
+          "max_age": 8,
+          "expired": false,
+          "changed_bins": [],
+          "compared_bins": 2,
+          "periods": [
+            [
+              0,
+              1,
+              "1a1467224c02a1219d582dd3927711f8eacb9d64e17f569177f17d879defd16f",
+              "1a5ba1ff82be69fa851b949ce95b7cf08fecbb48d1a55e0269ccb0dfda224386"
+            ],
+            [
+              2,
+              3,
+              "da24ece0e29b329ae13c9483d6c0446eb519d80d3be48ff598066548218b4360",
+              "11b1210d3fdf3ae2b123da1fe3ccbb49c139bbb399ce6e7c1cd820fc62c281fd"
+            ]
+          ],
+          "selected": 0,
+          "archive_ids": "f5c95f4f4a363aac681275151b2b6d58e5efcff6085ba47ea4af38eb18e2fcdd",
+          "probe": "712d70e631e2a031c98005dade42260de59d165c61f5796c6aca151ab1e6d2d7",
+          "probe_at": 6,
+          "max_probe_age": 2,
+          "minimum_probe": 30,
+          "rule": "loss",
+          "common": 240,
+          "labeled": 240,
+          "losses": [
+            1.1408749370048253e-05,
+            0.3967056236254031
+          ],
+          "distances": [
+            0.0,
+            0.0
+          ],
+          "loss_order": "exact-bin-brier-v1",
+          "probe_negatives": 144,
+          "probe_flags": 0,
+          "critical": 15,
+          "reason": null
+        },
+        "archive_ids": "b4ebb524016d5e25b2ef879869008d19055dc726ad8e6f516b07626f63b0c284",
+        "prior": "e4a34bf0846d6bea42c55eb07d7bb743aa6ca3a62958b1764aa319a515c7c9af",
+        "binding": "92759bc66feb44b986e7673af3d40c0b083f039cb50d618cbc149aeb3ba1add5",
+        "reason": null
+      },
+      "release": "2c1a09b24797a2e260a9e739504af5d78cdd7058d6bdd452e0f57f4b372adba4",
+      "sample": "6f18bdb4e3b54110d68845e57c4739792bcda69926b2f3a2c298e2b356be02d4"
+    }
+  ],
+  "criterion": "0eacb458566b62d6d9e4dd2593a81a77ec5e51fa703829255d4148bfb2153123",
+  "setup_ns": 65109400,
+  "setup_cpu": 62500000,
+  "wall_ns": 193388396700,
+  "cpu_ns": 153765625000,
+  "peak": 86728704
+}

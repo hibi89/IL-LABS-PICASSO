@@ -2,6 +2,10 @@
 
 이 폴더는 소유자용 시험 기록이다. 제품 실행기와 평가값은 공개 저장소로 옮기지 않는다. 개발과 최초 검증은 작성자가 수행했다. **독립 기술·디자인 검수 NOT_RUN, MODEL_UNVERIFIED, 공식 인수 UNASSESSED, 상용화 HOLD.** 원본 수정·자동 병합·상용 출시·게시 없음.
 
+## 재개 2차 · 사용자 요청으로 중지
+
+[중지 시점의 진척과 재현 경로](../QE17-013/PAUSE.md)를 먼저 읽는다. 아래 동결·대조표는 이전 인계 당시의 기록이다. 2차 전체 동결과 새 평가군 검증은 아직 하지 않았다.
+
 ## 마지막 확인 위치
 
 - 공개 hibi89/IL-LABS-Quality-Engine, feature/autonomous-quality-engine. [엔진 실행 코드](https://github.com/hibi89/IL-LABS-Quality-Engine/commit/65ce9ae4b3ae1cec900b519e8e19e3cbe5a79678) `65ce9ae4b3ae1cec900b519e8e19e3cbe5a79678`. [문서와 실행 절차](https://github.com/hibi89/IL-LABS-Quality-Engine/blob/4db1a793ca9f76144a641e4754fecea867d90456/HANDOFF.md) `4db1a793ca9f76144a641e4754fecea867d90456`. Windows CRLF engine_id `728e5dea2bb71f93e733a4966fd54f58716b65b1cc129bff9e449a7e1ad4c37b`.
