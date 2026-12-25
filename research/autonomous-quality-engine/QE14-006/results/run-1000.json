@@ -1,0 +1,464 @@
+{
+  "cpu_ns": 7734375000,
+  "engine": "bdaeac124b28c80ace2c651c6d8e028fcb1c01767b59cdcca85b7980e6af20b9",
+  "events": [
+    {
+      "child_cpu_ns": 421875000,
+      "child_peak": 27996160,
+      "event": "init",
+      "exit": 0,
+      "wall_ns": 721951000
+    },
+    {
+      "child_cpu_ns": 1703125000,
+      "child_peak": 38653952,
+      "event": "setup-baseline",
+      "exit": 0,
+      "wall_ns": 2202077200
+    },
+    {
+      "child_cpu_ns": 843750000,
+      "child_peak": 38469632,
+      "event": "restore-baseline",
+      "exit": 0,
+      "wall_ns": 1227852000
+    },
+    {
+      "child_cpu_ns": 1468750000,
+      "child_peak": 39395328,
+      "event": "read-baseline",
+      "exit": 0,
+      "wall_ns": 1911647700
+    },
+    {
+      "child_cpu_ns": 593750000,
+      "child_peak": 33759232,
+      "event": "compare-baseline",
+      "exit": 0,
+      "wall_ns": 770016400
+    },
+    {
+      "child_cpu_ns": 1437500000,
+      "child_peak": 38424576,
+      "event": "restore-before",
+      "exit": 71,
+      "wall_ns": 1655803900
+    },
+    {
+      "child_cpu_ns": 1000000000,
+      "child_peak": 37179392,
+      "event": "read-before",
+      "exit": 0,
+      "wall_ns": 1373998100
+    },
+    {
+      "child_cpu_ns": 1359375000,
+      "child_peak": 38633472,
+      "event": "restore-after",
+      "exit": 72,
+      "wall_ns": 1683970700
+    },
+    {
+      "child_cpu_ns": 1578125000,
+      "child_peak": 39768064,
+      "event": "read-after",
+      "exit": 0,
+      "wall_ns": 1964610000
+    },
+    {
+      "child_cpu_ns": 671875000,
+      "child_peak": 33873920,
+      "event": "compare-after",
+      "exit": 0,
+      "wall_ns": 846406100
+    },
+    {
+      "child_cpu_ns": 828125000,
+      "child_peak": 38293504,
+      "event": "restore-current",
+      "exit": 0,
+      "wall_ns": 1064238700
+    },
+    {
+      "child_cpu_ns": 1390625000,
+      "child_peak": 40062976,
+      "event": "read-current",
+      "exit": 0,
+      "wall_ns": 1604893300
+    },
+    {
+      "child_cpu_ns": 828125000,
+      "child_peak": 38883328,
+      "event": "compare-current",
+      "exit": 0,
+      "wall_ns": 983300500
+    },
+    {
+      "child_cpu_ns": 1359375000,
+      "child_peak": 39530496,
+      "event": "read-baseline",
+      "exit": 0,
+      "wall_ns": 1752764200
+    },
+    {
+      "child_cpu_ns": 515625000,
+      "child_peak": 33689600,
+      "event": "compare-baseline",
+      "exit": 0,
+      "wall_ns": 850101700
+    }
+  ],
+  "n": 1000,
+  "package": "a4e37f79b1b1ad16c6a14068fe45a4a65edf6ecd1b403e053113f74de68093a2",
+  "peak": 46456832,
+  "points": {
+    "latest": "ec9d92a0899ea557f25fd57ee760893d87e091079ae0d8b8644d657e4610d141",
+    "old": "e59da5fb67491a3f470b4d347c40bf76e70569f2d4222cd5c6f7df89f8d80042"
+  },
+  "python": "3.11.9",
+  "source": {
+    "example": "2d478fedc69925538480178f2beeb35c42d10adccfa78cfa8c48272c828bc971",
+    "independent": "dc39eae16c4e99997b9ae7f52782050fa9e6bf085b2803b3063983642d2c9cce",
+    "manual": "c7d19d2356a29dc72bfbca1bae78f6f3e97008fdca28e350288453295bacc580"
+  },
+  "totals": [
+    1001,
+    15016,
+    152398,
+    1
+  ],
+  "trace": [
+    {
+      "comparison": false,
+      "controls": {
+        "approved": [
+          "FAIL",
+          2,
+          {
+            "70ab47ec8fbd75027e36d5fae28639b51de6e7265220723cc99156dca295fcc5": 2
+          }
+        ],
+        "history": [
+          "FAIL",
+          2,
+          {
+            "bb36ccaec71d11614c756ea88170078c8d5cbe12115fa02c3a62acdea57bf167": 2
+          }
+        ],
+        "incomplete": [
+          "HOLD",
+          0,
+          {}
+        ],
+        "missing-boundary": [
+          "HOLD",
+          0,
+          {}
+        ],
+        "point": [
+          "FAIL",
+          0,
+          {}
+        ],
+        "result": [
+          "FAIL",
+          2,
+          {
+            "d9fd9a3d81d750e6edc61aec66e7c4112f7af7c34ebe0a0d20189464ec9df135": 2
+          }
+        ]
+      },
+      "prepare_ns": 380582000,
+      "quarantined": 0,
+      "readback": {
+        "copy": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "fe0b5642dd1a8491df77a81cc46fd7ca496512151cb56193c051eec8274b89eb",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "fe0b5642dd1a8491df77a81cc46fd7ca496512151cb56193c051eec8274b89eb",
+          "same_point": true,
+          "truncated": false
+        },
+        "evidence_id": "652b1b361f6cf42d1a2fe0bf2573696fee902864d6008980133e17aa07dabc81",
+        "expected_placement": "published",
+        "failures": [],
+        "incomplete": [],
+        "independent": "NOT_RUN",
+        "plan": {
+          "boundary": "normal",
+          "copy_rows": 1001,
+          "id": "restore-baseline",
+          "plan_id": "4be61fa07aeb6ab708b35e11f8dd4379b9a4d32010a5d24eb1580c804cc3f84c",
+          "source_rows": 1001
+        },
+        "published": true,
+        "quarantine": false,
+        "release": "NOT_AUTHORIZED",
+        "retry": false,
+        "schema": 1,
+        "source": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "same_point": true,
+          "truncated": false
+        },
+        "status": "PASS"
+      },
+      "review_ns": 488852700,
+      "stage": "baseline"
+    },
+    {
+      "comparison": null,
+      "controls": null,
+      "prepare_ns": 368754800,
+      "quarantined": 1,
+      "readback": {
+        "copy": null,
+        "evidence_id": "333eb92a3cc114ffa38535c83dcf14b2cdf9fb7520f754de1bb628e2b70abd07",
+        "expected_placement": "staged",
+        "failures": [],
+        "incomplete": [],
+        "independent": "NOT_RUN",
+        "plan": {
+          "boundary": "before",
+          "copy_rows": 1001,
+          "id": "restore-before",
+          "plan_id": "155feb72f064ca91e241fc108ffc01804dfe60a7bbf5e16b52f4d4db52a7a1b7",
+          "source_rows": 1001
+        },
+        "published": false,
+        "quarantine": true,
+        "release": "NOT_AUTHORIZED",
+        "retry": false,
+        "schema": 1,
+        "source": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "same_point": true,
+          "truncated": false
+        },
+        "status": "PASS"
+      },
+      "review_ns": 267929000,
+      "stage": "before"
+    },
+    {
+      "comparison": false,
+      "controls": null,
+      "prepare_ns": 379302600,
+      "quarantined": 1,
+      "readback": {
+        "copy": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "fe0b5642dd1a8491df77a81cc46fd7ca496512151cb56193c051eec8274b89eb",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "fe0b5642dd1a8491df77a81cc46fd7ca496512151cb56193c051eec8274b89eb",
+          "same_point": true,
+          "truncated": false
+        },
+        "evidence_id": "0e0884fbf523c281788850dcc8867877567b5969cbdd07786b75ab7d64fa71ce",
+        "expected_placement": "published",
+        "failures": [],
+        "incomplete": [],
+        "independent": "NOT_RUN",
+        "plan": {
+          "boundary": "after",
+          "copy_rows": 1001,
+          "id": "restore-after",
+          "plan_id": "6de26cd0a16bb2d44bb115616170e836508c3ff2f2af60690ef720fe7e4f0d04",
+          "source_rows": 1001
+        },
+        "published": true,
+        "quarantine": false,
+        "release": "NOT_AUTHORIZED",
+        "retry": false,
+        "schema": 1,
+        "source": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "same_point": true,
+          "truncated": false
+        },
+        "status": "PASS"
+      },
+      "review_ns": 425502200,
+      "stage": "after"
+    },
+    {
+      "comparison": true,
+      "controls": null,
+      "prepare_ns": 405071600,
+      "quarantined": 1,
+      "readback": {
+        "copy": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "2b6987f9833584131bdfc06032a7827d32cdfea15476ea83fff31e8d8c317c07",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "2b6987f9833584131bdfc06032a7827d32cdfea15476ea83fff31e8d8c317c07",
+          "same_point": true,
+          "truncated": false
+        },
+        "evidence_id": "a06e8131b670fff7e0bb68ae5577c151370bdf1de700abe3e18a91b72c155b30",
+        "expected_placement": "published",
+        "failures": [],
+        "incomplete": [],
+        "independent": "NOT_RUN",
+        "plan": {
+          "boundary": "normal",
+          "copy_rows": 1001,
+          "id": "restore-current",
+          "plan_id": "6565caf8227d6f19f177ad395036d89985f6e23a0dc38065184c6d789c2c7e69",
+          "source_rows": 1001
+        },
+        "published": true,
+        "quarantine": false,
+        "release": "NOT_AUTHORIZED",
+        "retry": false,
+        "schema": 1,
+        "source": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "same_point": true,
+          "truncated": false
+        },
+        "status": "PASS"
+      },
+      "review_ns": 416824800,
+      "stage": "current"
+    },
+    {
+      "comparison": false,
+      "controls": null,
+      "prepare_ns": 361700000,
+      "quarantined": 1,
+      "readback": {
+        "copy": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "fe0b5642dd1a8491df77a81cc46fd7ca496512151cb56193c051eec8274b89eb",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "fe0b5642dd1a8491df77a81cc46fd7ca496512151cb56193c051eec8274b89eb",
+          "same_point": true,
+          "truncated": false
+        },
+        "evidence_id": "652b1b361f6cf42d1a2fe0bf2573696fee902864d6008980133e17aa07dabc81",
+        "expected_placement": "published",
+        "failures": [],
+        "incomplete": [],
+        "independent": "NOT_RUN",
+        "plan": {
+          "boundary": "normal",
+          "copy_rows": 1001,
+          "id": "restore-baseline",
+          "plan_id": "4be61fa07aeb6ab708b35e11f8dd4379b9a4d32010a5d24eb1580c804cc3f84c",
+          "source_rows": 1001
+        },
+        "published": true,
+        "quarantine": false,
+        "release": "NOT_AUTHORIZED",
+        "retry": false,
+        "schema": 1,
+        "source": {
+          "changed": 0,
+          "complete": true,
+          "differences": [],
+          "duplicates": [],
+          "expected": 1001,
+          "expected_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "extra": [],
+          "field_counts": {},
+          "match": true,
+          "metadata": [],
+          "missing": [],
+          "observed": 1001,
+          "observed_id": "1f3616036e2bfb325303fa474a7f645173f6a85f2f8f05a07ffc496501c56980",
+          "same_point": true,
+          "truncated": false
+        },
+        "status": "PASS"
+      },
+      "review_ns": 462728900,
+      "stage": "reread"
+    }
+  ],
+  "wall_ns": 28966656100
+}
