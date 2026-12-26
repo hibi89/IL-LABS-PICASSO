@@ -1,5 +1,7 @@
 # IL LABS · Product Studio
 
+[프론트엔드 공통 디자인 기준](standards/frontend-design.md) · 신규·개선 화면은 편집 전 실제 조작으로 변화·이유·다음 행동을 검증한다.
+
 [백엔드 제작·본부 검수 B2](standards/backend-review.md) · 평균 95점 이상과 각 파트 90점 이상을 모두 충족한다. 98점·95점은 상향 목표다. 상품 종합 92점과 기존 필수 검사는 별도 유지한다. 설계에서 책임·입출력·의존 관계·실패 복구와 필수 항목 ID를 먼저 고정한다.
 
 **웹GPT 디자인 검수는 [여기서 시작](design-review/README.md)** · [001~010 화면 목록](design-review/manifest.json) · [FAST 기본 음성](standards/voice/README.md)
