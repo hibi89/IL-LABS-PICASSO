@@ -17,6 +17,8 @@
 
 ## 브랜치와 담당
 
+[Walt Poorman · 내부 연구 노트(접근 권한 필요)](https://github.com/hibi89/Walt-Poorman)
+
 - **main** — 최신 운영 문서, 판매 목록, 제품 등록부와 공통 검수 기준. 기존 제품 폴더는 각 제품의 개발 상태를 안내합니다.
 - **[product/009](https://github.com/hibi89/IL-LABS-PICASSO/tree/product/009)** — MatchDesk 정산 대조 구현과 인수 기록.
 - **[product/010](https://github.com/hibi89/IL-LABS-PICASSO/tree/product/010)** — RuleLens 규정 검색 구현과 인수 기록.
