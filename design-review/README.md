@@ -17,7 +17,7 @@
 
 시행일·조항 이동·근거 저장과 기록 열람을 구분하는가
 
-[제품 코드](https://github.com/hibi89/IL-LABS-Product-Studio/tree/product/010/products/010-knowledge) · [검수 상태](https://github.com/hibi89/IL-LABS-Product-Studio/blob/product/010/products/010-knowledge/review/ACCEPTANCE.md)
+[제품 코드](https://github.com/hibi89/IL-LABS-PICASSO/tree/product/010/products/010-knowledge) · [검수 상태](https://github.com/hibi89/IL-LABS-PICASSO/blob/product/010/products/010-knowledge/review/ACCEPTANCE.md)
 
 [06-compare.png · 1440×900](010-R1/06-compare.png)　[07-dark.png · 1440×900](010-R1/07-dark.png)　[10-reopen.png · 1440×900](010-R1/10-reopen.png)　
 
@@ -27,7 +27,7 @@
 
 수량 차이에서 반품·입고 근거를 확인하기 쉬운가
 
-[제품 코드](https://github.com/hibi89/IL-LABS-Product-Studio/tree/product/009/products/009-settlement) · [검수 상태](https://github.com/hibi89/IL-LABS-Product-Studio/blob/product/009/products/009-settlement/review/ACCEPTANCE.md)
+[제품 코드](https://github.com/hibi89/IL-LABS-PICASSO/tree/product/009/products/009-settlement) · [검수 상태](https://github.com/hibi89/IL-LABS-PICASSO/blob/product/009/products/009-settlement/review/ACCEPTANCE.md)
 
 [desk.png · 1440×940](009-D6/desk.png)　[edited.png · 1440×1060](009-D6/edited.png)　[mobile-edited.png · 390×844](009-D6/mobile-edited.png)　
 

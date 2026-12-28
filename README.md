@@ -1,26 +1,36 @@
-# IL LABS · Product Studio
+# IL LABS · PICASSO
 
-[S0V1A 브랜드 기준](https://github.com/hibi89/IL-LABS-SOVIA/blob/main/docs/BRAND.md) · 소비아 제품은 `S0V1A`로 기록하고 로고에서 숫자 0과 1을 O와 I처럼 그린다. 기존 코드와 주소는 유지한다.
+피카소가 전담하는 제품 개발과 외주 운영 저장소입니다. 고객이 맡기려는 일을 찾고, 실제 샘플로 해결 방법을 검증한 다음, 납품 범위와 가격을 정합니다.
 
-[AI 직접 사용 개발 기준](standards/agent-use.md) · AI가 호출할 업무, 사람에게 남길 결정, 중복·실패 복구와 검증 범위를 기록한다.
+[판매 상품과 샘플](channels/freelancer/catalog.md) · [입찰 문구](channels/freelancer/proposals.md) · [수요 조사](research/README.md) · [기존 실험 복구](archive/README.md)
 
-[프론트엔드 공통 디자인 기준](standards/frontend-design.md) · 신규·개선 화면은 편집 전 실제 조작으로 변화·이유·다음 행동을 검증한다.
+## 지금 할 일
 
-[백엔드 제작·본부 검수 B2](standards/backend-review.md) · 평균 95점 이상과 각 파트 90점 이상을 모두 충족한다. 98점·95점은 상향 목표다. 상품 종합 92점과 기존 필수 검사는 별도 유지한다. 설계에서 책임·입출력·의존 관계·실패 복구와 필수 항목 ID를 먼저 고정한다.
+| 순서 | 작업 | 판단 기준 |
+|---|---|---|
+| 1 | [Freelancer](channels/freelancer/)의 네 상품에 맞는 최근 의뢰 확인 | 예산, 납기, 사용 언어, 필요한 자료와 수수료 확인 |
+| 2 | 엑셀 대조와 한국어 영상 중 한 건을 골라 샘플 개선 | 의뢰문에서 확인한 문제를 합성 자료로 재현 |
+| 3 | 기존 제품과 공개 기술 비교 | 결과 정확성, 작업 시간, 비용과 상업 이용 조건 확인 |
+| 4 | [영업 기록](channels/freelancer/activity.csv) 갱신 | 문의, 제안, 수주, 정산, 실입금을 구분. 미확인은 빈칸 |
 
-**웹GPT 디자인 검수는 [여기서 시작](design-review/README.md)** · [001~010 화면 목록](design-review/manifest.json) · [FAST 기본 음성](standards/voice/README.md)
+[프로필](https://www.freelancer.com/u/hibi89) · [IL LABS 구매 화면](https://il-labs.pages.dev/#fixed) · [영문 구매 화면](https://il-labs.pages.dev/en/#fixed)
 
-[009 MatchDesk 기획 기록](https://github.com/hibi89/IL-LABS-Product-Studio/blob/product/009/products/009-settlement/START.md) · [제작·독립 인수 기준](standards/README.md) · [기획 인계](templates/BRIEF.md) · [인수 기록](templates/REVIEW.md)
+## 브랜치와 담당
 
-시작할 때 웹GPT와 Codex는 `main`의 최신 [공통 기준](standards/README.md)을 읽고, 해당 `product/NNN` 브랜치에서 아래 표의 제품 폴더를 연다. 기획은 `HANDOFF.md`, 현재 인수 요청과 판정은 `review/ACCEPTANCE.md`의 마지막 회차에서 확인한다.
+- **main** — 최신 운영 문서, 판매 목록, 제품 등록부와 공통 검수 기준. 기존 제품 폴더는 각 제품의 개발 상태를 안내합니다.
+- **[product/009](https://github.com/hibi89/IL-LABS-PICASSO/tree/product/009)** — MatchDesk 정산 대조 구현과 인수 기록.
+- **[product/010](https://github.com/hibi89/IL-LABS-PICASSO/tree/product/010)** — RuleLens 규정 검색 구현과 인수 기록.
+- 신규 변경은 필요할 때만 main에서 짧은 작업 브랜치를 만듭니다. 제품별 실험은 해당 제품 브랜치에서 시작하고, 검증 결과와 복구 지점을 남긴 뒤 정리합니다.
 
-**010부터 적용하는 분업**　웹GPT가 기획과 독립 인수, Codex Persistent가 기술 설계부터 납품 준비, 본부가 별도 재현과 가격 검산을 맡는다. 구현은 제품 브랜치에서 진행하며 기존 제품을 재개할 때도 기존 SHA와 판정을 보존한다.
+피카소가 수요 조사부터 구현·테스트·문서 관리까지 맡습니다. 독립 검수는 실제로 별도 재현한 경우에만 기록합니다. 공개 게시·유료 작업·계약 수락은 월트형이 허용한 범위에서 진행합니다.
 
-- 인수 전에는 기획 인계와 실제 구현 범위를 확인한다. 인수 요청 이후에는 `review/ACCEPTANCE.md` 마지막 회차의 최신 항목만 인수 상태로 읽는다. `STATUS.md`는 범위와 링크를 안내한다.
-- 통과하면 본부로 간다. 결함은 한 번에 모아 수정하고, 장비 증거만 부족하면 같은 구현에서 그 근거만 보완한다. 가격은 본부가 따로 검산한다.
-- 각 담당자가 작업을 시작할 때 GitHub에서 직접 이어받는다. 일반 인계에는 ZIP 전달이 없다. GitHub에는 공유 가능한 판정과 공개 재현만 남긴다.
+## 개발과 검수
 
-`main`은 관리 구조와 검수 완료본을 보관한다. 아래 제품 폴더는 등록부다. 기존 소스와 납품 파일은 이관하지 않았다. 검수와 승인 후 해당 제품 폴더만 병합하고 완성 버전에 태그를 붙인다. 작업 브랜치 정리는 별도 승인 범위에서 진행한다.
+[기획 양식](templates/BRIEF.md) · [인수 기록](templates/REVIEW.md) · [검수 기준](standards/README.md) · [화면 검수](design-review/README.md) · [프론트엔드](standards/frontend-design.md) · [백엔드](standards/backend-review.md) · [AI 호출](standards/agent-use.md) · [음성](standards/voice/README.md)
+
+기존 구현은 제품 브랜치의 해당 폴더에서 확인합니다. 범위는 HANDOFF.md와 STATUS.md, 판정은 review/ACCEPTANCE.md의 마지막 회차를 우선 확인합니다. 과거 판정은 덮어쓰지 않습니다.
+
+## 기존 제품 등록부
 
 번호 | 제품 | 아카이브 ID
 ---|---|---

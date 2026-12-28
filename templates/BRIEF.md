@@ -8,7 +8,7 @@
 
 제품 브랜치와 경로 / 기획일 / 검토한 main 기준 SHA / 기획 담당 / 다음 담당
 
-[공통 기준](https://github.com/hibi89/IL-LABS-Product-Studio/blob/main/standards/README.md) · 제품 폴더의 HANDOFF.md로 작성한다. 조사·설계·시험은 링크로 연결하고 중복해서 옮기지 않는다.
+[공통 기준](https://github.com/hibi89/IL-LABS-PICASSO/blob/main/standards/README.md) · 제품 폴더의 HANDOFF.md로 작성한다. 조사·설계·시험은 링크로 연결하고 중복해서 옮기지 않는다.
 
 ## 구매자가 끝낼 업무
 

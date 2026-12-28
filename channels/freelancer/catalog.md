@@ -16,3 +16,10 @@
 - Tutorial — What single task should viewers be able to complete? Please send a short test recording and the steps in order.
 - Excel — Which column is the shared order ID? Please share anonymized sample rows from both files and confirm the currency and rounding rule.
 - SaaS — Who is the buyer, and what result should they see at the end? Please send authorized test footage and approved product claims.
+
+## 공개 링크
+
+- 한국어 UI 검수 · [주문](https://www.freelancer.com/service/korean_translator/korean-ui-copy-review-for-your-app-or-website) · [샘플](https://www.freelancer.com/portfolio-items/13818838-korean-ui-review-booking-dialog)
+- 한국어 튜토리얼 · [주문](https://www.freelancer.com/service/korean_translator/korean-tutorial-video-with-captions-and-srt) · [샘플](https://www.freelancer.com/portfolio-items/13818841-korean-tutorial-export-a-csv)
+- 엑셀 대조 · [주문](https://www.freelancer.com/service/excel/excel-reconciliation-of-orders-and-payments) · [샘플](https://www.freelancer.com/portfolio-items/13818839-excel-reconciliation-order-ids)
+- SaaS 시연 · [주문](https://www.freelancer.com/service/video_editing/saas-product-demo-video-with-english-captions) · [샘플](https://www.freelancer.com/portfolio-items/13818840-saas-demo-release-checklist)
