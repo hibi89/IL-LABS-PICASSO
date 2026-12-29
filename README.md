@@ -4,6 +4,14 @@
 
 [판매 상품과 샘플](channels/freelancer/catalog.md) · [입찰 문구](channels/freelancer/proposals.md) · [수요 조사](research/README.md) · [기존 실험 복구](archive/README.md)
 
+## 구매팀의 하루 · 1차 개발 후보
+
+공급사 가격표를 정리하는 **PRICEFLOW**, 재고와 운임을 함께 계산하는 **BUYWISE**, 청구된 운임을 대조하는 **FREIGHT CHECK**를 순서대로 검토합니다. 첫 검증 범위는 공급사 한 곳의 엑셀 변환입니다.
+
+[제품 후보 17개와 CIMA 연구 1건](research/2026-12-29-picasso-portfolio.md) · [발주 시뮬레이터 실행법과 예상 결과](research/README.md#buywise)
+
+현재 공개한 시연은 합성 견적으로 구매 조합을 비교합니다. 실제 발주·송금은 하지 않으며, 세 제품의 출시와 L4 등급 검증은 아직 진행 전입니다.
+
 ## 지금 할 일
 
 | 순서 | 작업 | 판단 기준 |

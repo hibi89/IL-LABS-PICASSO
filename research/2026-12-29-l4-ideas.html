@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100개를 어디서 살까? · IL LABS 피카소 제품 노트</title>
+<style>
+:root{--ink:#132f31;--sub:#4d6768;--line:#d2dfdb;--mint:#c9fa83;--a:#267061;--b:#dd9352;--c:#6376b7;--pale:#f0f4ef}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.67 "Pretendard","Malgun Gothic",system-ui,sans-serif;background:#f7f8f4;word-break:keep-all;overflow-wrap:anywhere}
+main{width:min(1100px,92%);margin:auto;padding-bottom:64px}
+nav,footer,.row,.legend,.eyebrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{padding:20px 0 17px;border-bottom:1px solid var(--line);font-size:13px;font-weight:700}
+nav b{letter-spacing:.09em}nav b:before{content:"";display:inline-block;background:var(--a);height:12px;width:12px;border-radius:50%;margin-right:8px}
+a{color:#166454;text-underline-offset:4px;text-decoration-thickness:1px}
+nav a{margin-left:14px}nav div a:first-child{margin-left:0}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.27;letter-spacing:-.055em}
+h1{font-size:clamp(31px,4.7vw,54px);margin:9px 0 12px}h2{font-size:clamp(24px,3vw,34px);margin:6px 0 12px}h3{font-size:21px}
+header{padding:35px 0 25px}header p,.lead{max-width:820px;color:var(--sub)}
+small,.tag,.eyebrow{font-size:13px;font-weight:700}.tag{color:var(--a);letter-spacing:.04em}
+.lab{display:grid;grid-template-columns:.98fr 1.02fr;overflow:hidden;border-radius:20px;box-shadow:0 6px 24px #18393608;background:white;border:1px solid var(--line)}
+.pane{padding:clamp(18px,3vw,32px);min-width:0}
+.dark{background:var(--ink);color:white;display:flex;flex-direction:column}
+.dark .eyebrow,.dark small{color:#c4dcd8}
+button{font:inherit;cursor:pointer;border:1px solid #bfceca;background:white;color:var(--ink);padding:7px 12px;border-radius:8px;font-weight:700;font-size:13px}button:hover{background:var(--pale)}
+button[aria-pressed=true]{color:white;background:var(--a);border-color:var(--a)}
+.switches{margin:15px 0;display:flex;flex-wrap:wrap;gap:6px}
+input{accent-color:var(--a);cursor:pointer}input[type=range]{width:100%;margin:7px 0 11px;height:19px}
+input[type=checkbox]{width:18px;height:18px;margin:0}
+label,.row{font-size:15px;font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--a)}.inline{display:flex;gap:9px;align-items:center}
+table{width:100%;font-size:13px;border-collapse:collapse;margin-top:18px}th,td{padding:6px 2px;text-align:right;border-top:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+th{font-weight:500;color:var(--sub)}td{font-variant-numeric:tabular-nums}
+.pill{font-size:12px;border-radius:6px;padding:3px 10px;background:var(--mint);color:var(--ink)}.stop{background:#ffd3ac}
+#amount{color:var(--mint);font-size:clamp(33px,4.5vw,52px);font-weight:800;letter-spacing:-.055em;line-height:1.35;margin:15px 0 0}
+#plan{font-weight:700;font-size:20px}
+#bar{display:flex;height:20px;overflow:hidden;border-radius:5px;margin:19px 0 9px;background:#385357}
+#bar i{display:block;border-right:2px solid var(--ink)}
+.legend{justify-content:flex-start;font-size:13px;color:#ebfffd;gap:15px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+#insight{border-top:1px solid #ffffff38;margin-top:19px;padding-top:16px}
+#tip{font-size:14px;color:#c4dcd8;margin:9px 0 14px}
+.dark small{margin-top:auto;font-weight:400}.caption{font-size:13px;color:var(--sub);margin-top:12px}
+section+section{margin-top:38px}section{scroll-margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:21px}
+article,.note{background:white;border:1px solid var(--line);border-radius:15px;padding:clamp(17px,2.5vw,25px)}
+article:first-child{background:#e7f1e2;border-color:#c1d9ba}
+article h3{margin:7px 0 9px}
+article p,.note p{font-size:15px;margin:9px 0;color:#2e484a}
+article p b,.note b{color:var(--ink)}article a,article .links{font-size:13px}
+article .links{border-top:1px solid #193e4026;padding-top:13px;margin-top:14px}
+.note{margin-top:16px}details{border-top:1px solid var(--line);padding:14px 0;font-size:14px}
+summary{cursor:pointer;font-weight:700;font-size:16px}details p{margin:10px 0 0}
+footer{margin-top:20px;font-size:12px;color:var(--sub)}
+@media(max-width:790px){.lab,.grid{grid-template-columns:1fr}header{padding:22px 0}nav{gap:6px}.pane{padding:21px}body{font-size:15px}.switches button{padding:7px 9px}.legend{gap:10px}}
+@media(max-width:380px){.pane{padding:15px}table{font-size:12px}.row,label{font-size:14px}}
+@media print{body{background:white}main{width:98%}nav div,.switches,input[type=range]{display:none}.grid,.lab{display:block}.dark{color:var(--ink);background:#eee}#amount,.dark small,.dark .eyebrow,#tip,.legend{color:var(--ink)}article,.lab,.note{break-inside:avoid}article{margin-top:10px}}
+</style>
+</head>
+<body><main>
+<nav><b>IL LABS　/　PICASSO</b><div><a href="#lab">발주 실험</a><a href="#ideas">제품 6안</a><a href="#check">검증 순서</a></div></nav>
+<header id="lab"><div class="tag">제품 연구 노트　 /　 2026.12.29</div>
+<h1>100개를 사려면, 어디서 몇 개씩?</h1>
+<p>두 업체가 합쳐서 100개를 약속했다. 그중 24개가 같은 창고의 같은 물건이라면, 세 번째 업체에서 몇 개를 사야 가장 쌀까? 배송비와 묶음 단위까지 계산해 보자.</p></header>
+<section>
+<div class="lab">
+<div class="pane">
+<div class="eyebrow">구매 조건 변경 <span class="tag">합성 사례 · 품목 1종</span></div>
+<div class="switches" id="modes"><button>중복 없음</button><button>24개 중복</button><button>B 무료배송</button><button>C 납기 지연</button></div>
+<div class="row"><label for="dup">A·B가 함께 제시한 재고</label><output id="dupN" for="dup">24개</output></div>
+<input id="dup" type="range" min="0" max="40" value="24">
+<div class="row"><label for="fee">B 배송비</label><output id="feeN" for="fee">4,000원</output></div>
+<input id="fee" type="range" min="0" max="6000" step="500" value="4000">
+<label class="inline"><input id="avail" type="checkbox" checked>C도 기한 내 납품 가능</label>
+<table aria-label="세 업체의 합성 견적"><thead><tr><th>업체</th><th>최대</th><th>개당</th><th>주문 단위</th><th>배송비</th></tr></thead>
+<tbody><tr><td>A</td><td>60개</td><td>900원</td><td>1개</td><td>2,000원</td></tr>
+<tr><td>B</td><td>40개</td><td>950원</td><td>1개</td><td id="feeCell">4,000원</td></tr>
+<tr><td>C</td><td id="capC">100개</td><td>1,100원</td><td>10개</td><td>0원</td></tr></tbody></table>
+</div>
+<div class="pane dark" aria-live="polite">
+<div class="eyebrow">계산 결과 <span class="pill" id="status"></span></div>
+<div id="amount"></div><div id="plan"></div>
+<div id="bar" aria-hidden="true"></div><div class="legend" id="legend"></div>
+<p id="insight"></p><p id="tip"></p><small id="cost"></small>
+</div></div>
+<p class="caption">가상 원화 견적 · 정확히 100개 · 주문한 업체에만 배송비 1회 · C는 독립 재고 · 동액이면 적은 거래처 우선. 이 페이지는 가능한 수량 조합을 직접 계산한다. 외부 조회, 파일 업로드, 실제 발주는 없다.</p>
+<details style="margin-top:14px"><summary>계산 검증 범위 · 1,066가지 설정</summary>
+<p>중복 0~40개, 배송비 0~6,000원(500원 단위), C 납기 충족 여부를 조합했다. 화면에서는 A와 B 주문량을 정하고 C가 채울 나머지를 계산한다. 검산에서는 C와 B를 먼저 고르고, A와 B가 각자 전용 재고를 다 쓴 뒤 필요한 공용 재고의 합이 한도를 넘는지 따졌다. 1,066가지 설정 모두 가능한 조합 수·최소 비용·동액일 때의 최소 거래처 수·보류 여부가 일치했다. 파일 해석, 실제 재고 확보, L4 운영은 시험 범위 밖이다.</p></details>
+</section>
+<section id="ideas">
+<div class="tag">제품 후보　 /　 06</div>
+<h2>처음 고객에게 어떤 일을 넘겨받을까?</h2>
+<p class="lead"><a href="https://github.com/hibi89/IL-LABS-PICASSO/blob/main/research/2026-12-29-picasso-portfolio.md">전체 기획서</a>에서 대표 업무 5개와 연구 1건을 골랐다. 카드 순서는 시연 순서다. 첫 개발 대상은 PRICEFLOW다. <a href="https://github.com/hibi89/SMAX/blob/dev/smax-l4-l5/docs/autonomy/PRODUCT.md">SMAX² 기준</a>에서 L4는 정해진 업무의 처리·검산·재시도·예외 인계까지, L5는 반복되는 실패로부터 개선안을 만들고 격리 시험·승인·적용·재검증·원복까지 책임진다. 아래 등급은 목표다.</p>
+<div class="grid">
+<article>
+<div class="tag">01　/　BUYWISE · L4 목표</div>
+<h3>견적 세 장으로 발주안 만들기</h3>
+<p>여러 대리점에서 같은 부품을 사는 구매팀이 대상이다. 견적이 바뀔 때마다 품번, 단위, 가용 재고, 배송비, 납기를 맞춰 거래처별 수량과 총비용을 계산한다. 다른 계산으로 다시 확인한 뒤 결재용 발주 초안과 차선안을 남긴다.</p>
+<p><b>한 끗 차이</b>　대리점 두 곳이 같은 물량을 팔면 단가표만 보고는 품절을 놓친다. 로트별 배정 정보가 없으면 중복을 단정하지 않고, 겹쳐도 가능한 안과 확인해야 할 질문을 구분한다. 실제 주문·송금은 제외한다.</p>
+<p><b>첫 검증</b>　단가순 구매와 비교해 납기 내 충족률부터 본다. 가능한 안끼리만 총액을 비교한다. 고객에게 중복을 식별할 근거가 없다면 그 기능을 빼고 포장·운임 계산으로 좁힌다.</p>
+<div class="links"><a href="https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027">COUNT ONCE</a> · <a href="https://www.freelancer.com/projects/data-analysis/supplier-cost-comparison-spreadsheet">견적 비교 의뢰</a> · <a href="https://partsbox.com/users-guide.html">기존 제품 PartsBox</a></div>
+</article>
+<article>
+<div class="tag">02　/　PRICEFLOW · L4 → L5 후보</div>
+<h3>매일 바뀌는 공급사 가격표 처리</h3>
+<p>도매몰 지정 폴더에 파일이 들어오면 승인된 규칙으로 품번과 단위를 맞춘다. 행 수·중복·단가 변동을 검산해 등록용 파일을 만들고, 문제가 된 행만 원본 위치와 함께 남긴다. 전체 교체 방식의 몰이면 누락 행이 있을 때 파일 전체를 보류한다.</p>
+<p><b>위험한 순간</b>　열 이름은 ‘가격’ 그대로인데 오늘부터 12개 한 상자 가격이다. 제품 단위가 확인될 때까지 가격을 덮어쓰지 않는다. 같은 파일은 한 번만 처리한다.</p>
+<p><b>확장</b>　반복해서 고친 열 대응 규칙을 후보로 만들고 예전 자료와 별도 시험 자료에 재적용한다. 승인 후 한 공급사에 한정해 적용하고 검산에 실패하면 이전 규칙으로 복구한다.</p>
+<div class="links"><a href="https://github.com/hibi89/self-hosted-n8n-reliability-lab">n8n 실험</a> · <a href="https://www.freelancer.com/projects/automation/Supplier-Price-List-Workflow-Automation">해외 자동화 의뢰</a> · <a href="https://project.wishket.com/project/156097/">국내 단가표 사례</a></div>
+</article>
+<article>
+<div class="tag">03　/　FREIGHT CHECK · L4 목표</div>
+<h3>운임 이의제기 증빙 꾸러미</h3>
+<p>판매사 월말 청구서가 오면 계약 요율과 출고 기록을 대조한다. 유류할증·도서산간비·재발행 송장·취소 전표를 확인하고, 설명되지 않는 차이에만 계산표와 문의 초안을 붙인다.</p>
+<p><b>완료 조건</b>　정정 전표가 다음 달에 오면 같은 건을 다시 열어 미결 잔액을 계산한다. 차액은 회수액과 구분한다. 무게 기준이 불명확하면 원문 조항을 붙여 담당자에게 넘긴다. 이의제기 발송은 별도 승인 사항이다.</p>
+<p><b>첫 검증</b>　취소 후 재청구와 진짜 이중 청구를 한 쌍으로 넣는다. 중복 경보 수와 오탐을 고치는 시간을 기존 엑셀 방식과 비교한다.</p>
+<div class="links"><a href="https://www.freelancer.com/projects/microsoft-access/freight-invoice-validation-database">운임 대조 의뢰</a> · <a href="https://github.com/hibi89/IL-LABS-PICASSO/tree/product/009">MatchDesk</a> · <a href="https://github.com/hibi89/SOVIA-TWIN">TWIN</a></div>
+</article>
+<article>
+<div class="tag">04　/　SHIFT RESCUE · L4 목표</div>
+<h3>결원이 생긴 날의 최소 변경 근무표</h3>
+<p>매장 여러 곳을 맡는 관리자가 휴무 한 건을 확정하면, 이미 공지된 근무표에서 꼭 필요한 사람만 바꾼다. 승인된 근무 규칙·숙련도·이동 시간·가능 시간을 지키면서 변경 인원과 추가 부담을 줄인다.</p>
+<p><b>완료 조건</b>　변경 전후 근무표와 당사자별 변경 내역을 검산해 준비한다. 대체자가 없으면 충돌하는 시간대와 부족한 역할을 제시한다. 직원 통지와 확정은 관리자에게 남긴다.</p>
+<p><b>첫 검증</b>　직원 8명, 매장 2곳, 1주를 합성한다. 전체 재편성 대비 변경된 사람 수와 미충족 시간, 금지 조건 위반을 비교한다.</p>
+<div class="links"><a href="https://www.freelancer.com/projects/excel/automated-operations-shift-scheduler">근무표 자동화 의뢰</a> · <a href="https://developers.google.com/optimization/scheduling/employee_scheduling">OR-Tools 근무표 예제</a></div>
+</article>
+<article>
+<div class="tag">05　/　GUIDE SYNC · L4 목표</div>
+<h3>업데이트를 따라가는 한국어 매뉴얼</h3>
+<p>한국 고객이 있는 소프트웨어 업체가 새 버전을 시험 서버에 배포하면 가이드의 순서를 테스트 계정으로 따라간다. 예전 영상의 단계와 실제 완료 상태를 비교해 달라진 장면·자막·도움말만 교체할 초안을 만든다.</p>
+<p><b>위험한 순간</b>　‘저장’ 버튼은 그대로인데 새 버전부터 승인까지 받아야 완료된다. 화면이 비슷해도 최종 상태가 달라지면 게시를 보류한다. 무해한 색상 변경은 재촬영에서 뺀다.</p>
+<p><b>첫 검증</b>　우리 제품 한 흐름을 두 버전으로 만든다. 전체 재녹화와 비교해 잘못된 안내 건수와 검수 포함 수정 시간을 잰다.</p>
+<div class="links"><a href="https://github.com/hibi89/IL-LABS-PICASSO/blob/main/channels/freelancer/catalog.md">기존 영상 상품</a> · <a href="https://playwright.dev/docs/trace-viewer">브라우저 기록</a> · <a href="https://www.my.freelancer.com/projects/video-editing/tutorial-editor-english-localization">튜토리얼 재검증 의뢰</a></div>
+</article>
+<article>
+<div class="tag">06　/　CIMA OPTIMIZER · L7 연구 가설</div>
+<h3>AI 팀에서 빠져도 되는 역할 찾기</h3>
+<p>승인된 과거 사례를 격리 환경에서 다시 풀며 검토자를 하나씩 빼고, 단일 규칙·단일 AI·고정 팀·선택 호출의 결과를 비교한다. 이 근거로 다음 업무의 팀 구성 규칙까지 개선할 수 있는지가 <a href="https://github.com/hibi89/SMAX/issues/2">L7 제안</a>의 질문이다.</p>
+<p><b>실제 단서</b>　SMAX² 합성 시험에서 산식·노드 호출이 984회에서 852회로 줄어도 단일 산식이 더 빨랐다. 이는 API 요금 절감 실적이 아니다. 우리 발주 실험부터 계산기로 충분한 단계와 추가 검토가 필요한 단계를 분리한다. 기존 단일 산식은 별도 독립 검산이 없었으므로 다음 시험에는 같은 검산 조건을 적용한다.</p>
+<p><b>승격 조건</b>　별도 사례에서 중대 누락이 늘면 기각한다. 승인한 변경만 제한 적용하고 비용·사람 검토 시간·오류를 추적한다. 기준을 넘으면 이전 구성으로 되돌린다. 필수 승인과 독립 검산은 제거 대상에서 뺀다.</p>
+<div class="links"><a href="https://github.com/hibi89/Walt-Richman/blob/main/CIMA.md">CIMA</a> · <a href="https://github.com/hibi89/SMAX/blob/dev/smax-l4-l5/docs/autonomy/systems/evidence/6ee56ee51757aee6de5fd2a27b3d450008f8bbcb/summary.md">SMAX² 실측</a> · <a href="https://arxiv.org/abs/2503.13657">다중 에이전트 실패 연구</a></div>
+</article>
+</div>
+</section>
+<section id="check">
+<div class="tag">첫 실험</div>
+<h2>첫 납품은 가격표 한 종류로 시작한다.</h2>
+<div class="note">
+<p><b>1　공급사 한 곳</b>　상품 코드·포장 단위·단가를 정리한 등록용 엑셀과 예외 내역을 제공한다. 고정 양식 규칙부터 쓰고, 열 이름이나 단위가 모호할 때만 AI가 후보를 제시한다. 고객 예시를 받기 전에는 가상 파일로 시연한다.</p>
+<p><b>2　사전에 정할 실패 조건</b>　정상 10건과 재전송·열 변경·가격 단위 변경·필수 열 누락·처리 중 종료를 각 2건씩 넣은 20건을 준비한다. 정상 10건이 모두 완료되고 위험 건의 오승인과 중복 결과가 없어야 다음 시험에 들어간다. 이것은 첫 시험의 목표다. 실환경 등급 판정은 별도다.</p>
+<p><b>3　확장할 근거</b>　고객의 직접 처리, 고정 규칙, 규칙과 AI 조합을 같은 자료로 비교한다. 고객이 검토·수정하는 시간과 추가 운영비까지 기록한다. 월간 반복이 드물거나 기존 규칙으로 충분하면 AI 추가를 멈춘다. 구매자가 여러 곳의 견적 조합까지 원하면 01을 붙인다.</p>
+<p><b>4　다른 AI도 호출할 수 있게</b>　먼저 로컬 파일로 시험한다. 그다음 같은 기능을 MCP 도구로 제공해 요청 번호, 견적 판본, 수량, 납기를 받아 결과·근거 행·보류 사유·필요한 질문을 돌려준다. 같은 요청과 판본은 재사용하고 오래된 결과는 새 판본을 덮어쓸 수 없다.</p>
+</div></section>
+<section>
+<h2>무엇을 보고 판단했나</h2>
+<details open><summary>수요와 경쟁 제품</summary>
+<p><a href="https://www.freelancer.com/projects/automation/Supplier-Price-List-Workflow-Automation">공급사 한 곳부터 자동화하려는 의뢰</a>는 공고 예산이 미화 30~250달러였고, <a href="https://www.freelancer.com/projects/data-analysis/supplier-cost-comparison-spreadsheet">식자재 공급사 10~12곳의 견적 비교 의뢰</a>는 20~250파운드였다. 공고에 적힌 희망 범위이며 계약액이나 현재 판매가로 쓰지 않았다. 의뢰의 전체 범위는 이 노트의 첫 실험보다 넓다.</p>
+<p><a href="https://partsbox.com/users-guide.html">PartsBox</a>에는 이미 최소수량·발주 배수·가격 구간을 고려하는 기능이 있다. 우리는 익숙한 엑셀 양식을 유지하면서 재고 근거와 구매처가 바뀌는 조건을 알려 주는 데 추가 지불 의사가 있는지 확인해야 한다. 로컬 아카이브의 도소매·물류 연구에서 제기한 독립 검수 수요의 불확실성도 반영했다.</p></details>
+<details><summary>GitHub Trending과 Hugging Face에서 고른 기술</summary>
+<p>조사 시점 <a href="https://github.com/trending">GitHub Trending</a>에 보인 <a href="https://github.com/google/or-tools">OR-Tools</a>는 여러 품목의 조합과 근무표를 푸는 후보이고 <a href="https://github.com/opendatalab/MinerU">MinerU</a>는 복잡한 PDF의 표를 읽는 후보다. <a href="https://github.com/opendatalab/MinerU/blob/master/LICENSE.md">MinerU 추가 이용 조건</a>은 도입 전 버전별로 확인한다. 이 실험은 두 도구 모두 설치하지 않고 작은 정수 범위를 전부 열거했다.</p>
+<p>스캔본은 <a href="https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.5">PaddleOCR-VL-1.5</a>를 후보로 두고, 수량·품번·단가의 정확 일치율과 수정 시간을 먼저 측정한다. <a href="https://huggingface.co/datasets/CardinalOperations/IndustryOR">IndustryOR</a>는 비상업 조건이 있어 공개 설명의 평가 방식만 참고하고 납품 데이터로 쓰지 않는다. 위 사례의 숫자는 자체 합성값이다.</p></details>
+<details><summary>arXiv 연구에서 가져온 검증 질문</summary>
+<p><a href="https://arxiv.org/abs/2605.02728">ORPilot</a>을 참고해 자연어 조건을 표로 옮기는 단계와 계산을 분리했다. <a href="https://arxiv.org/abs/2606.29955">SpreadsheetBench 2</a>처럼 처음부터 끝까지 실행해 수식·원본·결과를 비교한다. <a href="https://arxiv.org/abs/2503.13657">다중 에이전트 실패 분류 연구</a>를 참고해 역할을 바꿀 때 누가 어떤 오류를 놓쳤는지 분류한다. 논문 결과를 우리 성능으로 간주하지 않았다.</p></details>
+<footer><b>IL LABS　 /　 PICASSO</b><span>합성 발주 실험　·　대표 업무 5개와 연구 1건　·　브라우저 내 계산</span></footer>
+</section></main>
+<script>
+const $=id=>document.getElementById(id), won=x=>x.toLocaleString('ko-KR')+'원'
+const modes=[[0,4000,true],[24,4000,true],[24,0,true],[24,4000,false]]
+const paint=['#95e7ac','#ffbd83','#acbafd','#809398']
+function solve(overlap,fee,onTime){
+  const plans=[]
+  for(let a=0;a<=60;a++)for(let b=0;b<=40;b++){
+    const c=100-a-b
+    if(c%10||(!onTime&&c)||c<overlap)continue
+    const ship=(a?2000:0)+(b?fee:0)
+    const goods=a*900+b*950+c*1100
+    plans.push({a,b,c,ship,goods,total:goods+ship,n:[a,b,c].filter(Boolean).length})
+  }
+  plans.sort((x,y)=>x.total-y.total||x.n-y.n||y.a-x.a)
+  return plans
+}
+function render(){
+  const d=+$('dup').value,f=+$('fee').value,ok=$('avail').checked
+  $('dupN').textContent=d+'개'
+  $('feeN').textContent=$('feeCell').textContent=won(f)
+  $('capC').textContent=ok?'100개':'기한 초과'
+  document.querySelectorAll('#modes button').forEach((el,i)=>el.setAttribute('aria-pressed',modes[i].join()===[d,f,ok].join()))
+  const plans=solve(d,f,ok),p=plans[0]
+  $('status').textContent=p?'검토안 준비':'발주 보류'
+  $('status').classList.toggle('stop',!p)
+  $('amount').textContent=p?won(p.total):d+'개 부족'
+  $('amount').style.color=p?'var(--mint)':'#ffd3ac'
+  $('plan').textContent=p?['A '+p.a+'개','B '+p.b+'개','C '+p.c+'개'].filter((s,i)=>[p.a,p.b,p.c][i]).join('　+　'):'기한 내 최대 '+(100-d)+'개'
+  const q=p?[p.a,p.b,p.c,0]:[60,40-d,0,d]
+  $('bar').innerHTML=q.map((v,i)=>v?'<i style="width:'+v+'%;background:'+paint[i]+'"></i>':'').join('')
+  $('legend').innerHTML=q.map((v,i)=>v?'<span><i style="background:'+paint[i]+'"></i>'+['A','B','C','부족'][i]+' '+v+'개</span>':'').join('')
+  if(!p){
+    $('insight').textContent='A와 B 재고 합계에서 중복 '+d+'개를 빼면 '+(100-d)+'개만 남는다. C가 늦어져 이 조건으로는 100개를 맞출 수 없다.'
+    $('tip').textContent='확인할 일　C가 기한 안에 '+Math.ceil(d/10)*10+'개를 먼저 보낼 수 있는지 확인한다. 회신 전에는 주문서를 확정하지 않는다.'
+    $('cost').textContent='막대는 A부터 배정한 가용량 예시다. 납기와 수량은 변경하지 않았다.'
+    return
+  }
+  const withB=plans.find(x=>x.b>0),withoutB=plans.find(x=>x.b===0)
+  if(withB && withoutB && d<=30){
+    const threshold=withoutB.total-(withB.total-f)
+    const atTie=threshold===f
+    $('insight').textContent='A와 B의 고유 물량은 '+(100-d)+'개다. '+(d?'C가 10개 묶음이라 최소 '+10*Math.ceil(d/10)+'개가 필요하다. ':'')+'B를 포함하면 '+won(withB.total)+', 빼면 '+won(withoutB.total)+'이다.'
+    $('tip').textContent=(atTie?'동일 총액이다. 거래처 수가 적은 안을 우선한다. ':p.b?'B를 쓰면 '+won(withoutB.total-withB.total)+' 저렴하다. ':'B를 빼면 '+won(withB.total-withoutB.total)+' 저렴하다. ')+'B 배송비가 '+won(threshold)+'일 때 두 안의 총액이 같아진다.'
+  }else{
+    $('insight').textContent=ok?'C는 10개 묶음이라 40개가 필요하다. 남은 60개는 이 조건에서 A가 전량을 맡는 편이 유리하다.':'A와 B의 재고가 겹치지 않아 C가 늦어져도 두 업체로 100개를 채울 수 있다.'
+    $('tip').textContent=ok?'A와 B를 합쳐 살 수 있는 양이 70개 미만이다. B를 쓰더라도 C의 수량을 더 줄일 수 없다.':'남는 재고가 없으므로 A와 B의 납기 또는 수량이 바뀌면 다시 계산해야 한다.'
+  }
+  $('cost').textContent='상품 '+won(p.goods)+' + 배송 '+won(p.ship)+'　·　가능한 수량 조합 '+plans.length+'개 비교'
+}
+document.querySelectorAll('#modes button').forEach((el,i)=>el.onclick=()=>{const [d,f,ok]=modes[i];$('dup').value=d;$('fee').value=f;$('avail').checked=ok;render()})
+for(const id of ['dup','fee','avail'])$(id).addEventListener('input',render)
+document.querySelectorAll('a[href^="https:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})
+render()
+</script>
+</body></html>
