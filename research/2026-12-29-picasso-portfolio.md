@@ -8,6 +8,10 @@
 
 ## 1차 개발 순서와 통과 기준
 
+**Plan01 상세 설계** · [014 PRICEFLOW](../products/014-priceflow/design/BLUEPRINT.md) · [015 BUYWISE](../products/015-buywise/design/BLUEPRINT.md) · [016 FREIGHT CHECK](../products/016-freight-check/design/BLUEPRINT.md) · [공통 계약과 검증](../shared/purchasing-v1/README.md)
+
+이 문서의 01~17은 검토 순위다. 저장소의 014~016은 제품 고정 번호다. SHIFT RESCUE는 후보로만 남겨 둔다.
+
 예상 개발 비중은 PRICEFLOW 45%, BUYWISE 35%, FREIGHT CHECK 20%다. 이 비율은 작업 배분 제안이다. 현재 실행 가능한 예시는 BUYWISE의 합성 발주 계산이며, 아래 표의 엑셀 연동과 각 제품의 인수 시험은 계획 단계다.
 
 | 순서 | 고객이 넘기는 일 | 첫 산출물 목표 | 다음 단계로 넘어갈 조건 |

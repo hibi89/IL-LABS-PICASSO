@@ -1,0 +1,103 @@
+{
+  "schema": "picasso.freight.plan01",
+  "synthetic": true,
+  "as_of": "2027-01-05T17:00:00+09:00",
+  "carrier": "K",
+  "account": "DEMO",
+  "service": "STD",
+  "waybill": "W001",
+  "currency": "KRW",
+  "tax_basis": "NET",
+  "shipment": {
+    "shipment_id": "S01",
+    "box_id": "BX01",
+    "zone": "Z1",
+    "handoff_at": "2026-12-30T16:00:00+09:00",
+    "actual_g": 1600,
+    "length_mm": 300,
+    "width_mm": 200,
+    "height_mm": 180,
+    "dispatch_proof": "H01"
+  },
+  "contract": {
+    "contract_id": "T1",
+    "version": 1,
+    "effective_from": "2026-12-01",
+    "effective_to": "2027-01-01",
+    "basis_date": "handoff_at",
+    "zone_version": "zone-v1",
+    "weight_rule": "MAX_ACTUAL_VOLUME",
+    "divisor": 6000,
+    "rounding_g": 500,
+    "tiers": [
+      [
+        2000,
+        2000
+      ],
+      [
+        5000,
+        3500
+      ]
+    ],
+    "remote_zones": [
+      "Z2"
+    ],
+    "remote_fee": 800
+  },
+  "line_fields": [
+    "invoice_id",
+    "line_id",
+    "line_revision",
+    "kind",
+    "reference_line",
+    "charge_code",
+    "amount_krw",
+    "issued_at"
+  ],
+  "lines": [
+    [
+      "I12",
+      "L1",
+      1,
+      "CHARGE",
+      null,
+      "BASE",
+      2000,
+      "2026-12-31"
+    ],
+    [
+      "I01",
+      "L2",
+      1,
+      "VOID",
+      "I12/L1/1",
+      "BASE",
+      -2000,
+      "2027-01-02"
+    ],
+    [
+      "I01",
+      "L3",
+      1,
+      "REBILL",
+      "I01/L2/1",
+      "BASE",
+      2000,
+      "2027-01-02"
+    ]
+  ],
+  "expected": {
+    "outcome": "READY",
+    "state": "RECONCILED",
+    "volume_g": 1800,
+    "billable_g": 2000,
+    "expected_krw": 2000,
+    "net_krw": 2000,
+    "delta_krw": 0,
+    "recovered_krw": null,
+    "period_delta": {
+      "2026-12": 2000,
+      "2027-01": 0
+    }
+  }
+}

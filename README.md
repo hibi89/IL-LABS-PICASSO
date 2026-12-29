@@ -2,11 +2,17 @@
 
 피카소가 전담하는 제품 개발과 외주 운영 저장소입니다. 고객이 맡기려는 일을 찾고, 실제 샘플로 해결 방법을 검증한 다음, 납품 범위와 가격을 정합니다.
 
-[판매 상품과 샘플](channels/freelancer/catalog.md) · [입찰 문구](channels/freelancer/proposals.md) · [수요 조사](research/README.md) · [기존 실험 복구](archive/README.md)
+[제품·채널 관리](channels/README.md) · [판매 상품과 샘플](channels/freelancer/catalog.md) · [입찰 문구](channels/freelancer/proposals.md) · [수요 조사](research/README.md) · [기존 실험 복구](archive/README.md)
 
 ## 구매팀의 하루 · 1차 개발 후보
 
-공급사 가격표를 정리하는 **PRICEFLOW**, 재고와 운임을 함께 계산하는 **BUYWISE**, 청구된 운임을 대조하는 **FREIGHT CHECK**를 순서대로 검토합니다. 첫 검증 범위는 공급사 한 곳의 엑셀 변환입니다.
+| 설계도 | 맡길 업무 | 검토자가 받을 결과 |
+|---|---|---|
+| [014 · PRICEFLOW](products/014-priceflow/design/BLUEPRINT.md) | 공급사 가격표를 쇼핑몰 양식에 맞추기 | 단위 환산 근거, 변경 품목, 등록 전 검토본 |
+| [015 · BUYWISE](products/015-buywise/design/BLUEPRINT.md) | 중복 재고와 배송비까지 반영해 구매처 고르기 | 가능한 수량 조합, 차선안, 납기·예산 제약 |
+| [016 · FREIGHT CHECK](products/016-freight-check/design/BLUEPRINT.md) | 계약과 실제 운임 청구를 대조하기 | 전표별 계산 근거, 정정 이력, 확인할 금액 |
+
+[공통 설계와 자료 연결](shared/purchasing-v1/README.md) · [합성 예시와 검산 범위](shared/purchasing-v1/CHECKS.md)
 
 [제품 후보 17개와 CIMA 연구 1건](research/2026-12-29-picasso-portfolio.md) · [발주 시뮬레이터 실행법과 예상 결과](research/README.md#buywise)
 
@@ -57,3 +63,6 @@
 |011|[ActionGate · 승인·장애 복구 시뮬레이션](products/011-agent-control/)|il-actiongate|
 |012|[DeltaBrief · 월간 매출·환불 변동 분석](products/012-decision/)|il-deltabrief|
 |013|[FieldQueue · 현장 작업 접수·진행 관리](products/013-voice/)|il-fieldqueue|
+|014|[PRICEFLOW · 공급사 가격표 변환 설계](products/014-priceflow/)|il-priceflow|
+|015|[BUYWISE · 구매 조합 최적화 설계](products/015-buywise/)|il-buywise|
+|016|[FREIGHT CHECK · 계약 운임 대조 설계](products/016-freight-check/)|il-freight-check|

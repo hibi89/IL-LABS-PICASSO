@@ -1,0 +1,113 @@
+{
+  "schema": "picasso.priceflow.plan01",
+  "synthetic": true,
+  "supplier_id": "C",
+  "catalog_id": "CAT-C",
+  "revision": 2,
+  "previous_revision": 1,
+  "profile_version": "price-C-v1",
+  "effective_from": "2026-12-29",
+  "effective_to": "2027-01-01",
+  "received_at": "2026-12-29T08:00:00+09:00",
+  "as_of": "2026-12-29T09:00:00+09:00",
+  "mode": "FULL",
+  "tax_basis": "NET",
+  "currency": "KRW",
+  "max_change_bps": 2000,
+  "decimal_policy": "HOLD",
+  "required_set": [
+    "P01",
+    "P02",
+    "P03"
+  ],
+  "mapping": [
+    [
+      "0007",
+      "P01"
+    ],
+    [
+      "0012",
+      "P02"
+    ],
+    [
+      "0024",
+      "P03"
+    ]
+  ],
+  "approved_dictionary": "D2",
+  "previous_unit_price": {
+    "P01": 1100,
+    "P02": 1000,
+    "P03": 1000
+  },
+  "input_fields": [
+    "row",
+    "sku_raw",
+    "basis",
+    "pack_price",
+    "units_per_pack",
+    "order_step"
+  ],
+  "input_sheet": "Prices",
+  "rows": [
+    [
+      2,
+      "0007",
+      "BOX",
+      11000,
+      10,
+      10
+    ],
+    [
+      3,
+      "0012",
+      "BOX",
+      12000,
+      12,
+      1
+    ],
+    [
+      4,
+      "0024",
+      "EA",
+      1200,
+      1,
+      1
+    ]
+  ],
+  "target_fields": [
+    "internal_sku",
+    "supplier_sku",
+    "unit_price_krw",
+    "order_step"
+  ],
+  "expected": {
+    "outcome": "READY",
+    "upload_rows": [
+      [
+        "P01",
+        "0007",
+        1100,
+        10
+      ],
+      [
+        "P02",
+        "0012",
+        1000,
+        1
+      ],
+      [
+        "P03",
+        "0024",
+        1200,
+        1
+      ]
+    ],
+    "accepted": 3,
+    "held": 0,
+    "excluded": 0,
+    "changed": [
+      "P03"
+    ]
+  }
+}

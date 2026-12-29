@@ -1,0 +1,143 @@
+{
+  "schema": "picasso.buywise.plan01",
+  "synthetic": true,
+  "demand_id": "D100",
+  "revision": 1,
+  "sku": "P01",
+  "unit": "EA",
+  "destination": "Z1",
+  "quantity": 100,
+  "due_at": "2026-12-31T17:00:00+09:00",
+  "as_of": "2026-12-29T10:00:00+09:00",
+  "budget_krw": 110000,
+  "max_suppliers": 3,
+  "target_currency": "KRW",
+  "quantity_rule": "EXACT",
+  "tax_basis": "NET",
+  "policy_version": "bw1",
+  "valid_from": "2026-12-29T08:00:00+09:00",
+  "valid_to": "2026-12-30T18:00:00+09:00",
+  "dispatch_cutoff": "2026-12-30T11:00:00+09:00",
+  "arrival_at": "2026-12-31T10:00:00+09:00",
+  "offer_fields": [
+    "offer_id",
+    "supplier",
+    "unit_price",
+    "min_qty",
+    "step",
+    "capacity",
+    "freight",
+    "source_ref"
+  ],
+  "offers": [
+    [
+      "QA",
+      "A",
+      900,
+      1,
+      1,
+      60,
+      2000,
+      "S-A"
+    ],
+    [
+      "QB",
+      "B",
+      950,
+      1,
+      1,
+      40,
+      4000,
+      "S-B"
+    ],
+    [
+      "QC",
+      "C",
+      1100,
+      10,
+      10,
+      100,
+      0,
+      "CAT-C-r2:Prices!2"
+    ]
+  ],
+  "pool_fields": [
+    "pool_id",
+    "unique_qty",
+    "proof_ref",
+    "cap_by_supplier"
+  ],
+  "pools": [
+    [
+      "only-A",
+      36,
+      "LA",
+      {
+        "A": 36
+      }
+    ],
+    [
+      "only-B",
+      16,
+      "LB",
+      {
+        "B": 16
+      }
+    ],
+    [
+      "shared",
+      24,
+      "LAB",
+      {
+        "A": 24,
+        "B": 24
+      }
+    ],
+    [
+      "only-C",
+      100,
+      "LC",
+      {
+        "C": 100
+      }
+    ]
+  ],
+  "pool_defaults": {
+    "available_at": "2026-12-29T09:00:00+09:00",
+    "expires_at": "2026-12-30T18:00:00+09:00",
+    "revision": 1
+  },
+  "expected": {
+    "outcome": "READY",
+    "quantities": [
+      60,
+      0,
+      40
+    ],
+    "goods": 98000,
+    "freight": 2000,
+    "total": 100000,
+    "runner_up": [
+      50,
+      0,
+      50
+    ],
+    "runner_up_total": 102000,
+    "best_with_B": [
+      60,
+      10,
+      30
+    ],
+    "best_with_B_total": 102500,
+    "B_fee_tie": 1500,
+    "allocation": {
+      "A": {
+        "only-A": 36,
+        "shared": 24
+      },
+      "C": {
+        "only-C": 40
+      }
+    }
+  }
+}
