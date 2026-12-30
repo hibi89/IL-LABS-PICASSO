@@ -1,5 +1,7 @@
 # IL LABS · PICASSO
 
+[피카소 L4+ 독립 설계 2.0과 로컬 연결 시험](products/l4-plus/README.md)
+
 피카소가 전담하는 제품 개발과 외주 운영 저장소입니다. 고객이 맡기려는 일을 찾고, 실제 샘플로 해결 방법을 검증한 다음, 납품 범위와 가격을 정합니다.
 
 [제품·채널 관리](channels/README.md) · [판매 상품과 샘플](channels/freelancer/catalog.md) · [입찰 문구](channels/freelancer/proposals.md) · [수요 조사](research/README.md) · [기존 실험 복구](archive/README.md)
