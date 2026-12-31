@@ -20,12 +20,14 @@
 
 ## 지금 할 일
 
+[첫 고객을 찾는 14일 전략과 상품별 검증 기준](channels/freelancer/strategy-2027-01/README.md)
+
 | 순서 | 작업 | 판단 기준 |
 |---|---|---|
 | 1 | [Freelancer](channels/freelancer/)의 네 상품에 맞는 최근 의뢰 확인 | 예산, 납기, 사용 언어, 필요한 자료와 수수료 확인 |
-| 2 | 엑셀 대조와 한국어 영상 중 한 건을 골라 샘플 개선 | 의뢰문에서 확인한 문제를 합성 자료로 재현 |
+| 2 | 엑셀 대조를 먼저 검증하고 한국어 UI 검수를 비교 | 의뢰문에서 확인한 문제를 합성 자료로 재현 |
 | 3 | 기존 제품과 공개 기술 비교 | 결과 정확성, 작업 시간, 비용과 상업 이용 조건 확인 |
-| 4 | [영업 기록](channels/freelancer/activity.csv) 갱신 | 문의, 제안, 수주, 정산, 실입금을 구분. 미확인은 빈칸 |
+| 4 | [영업 기록 양식](channels/freelancer/activity.csv)을 로컬 전용 폴더에 복사해 갱신 | 문의, 제안, 수주, 정산, 실입금을 구분. 미확인은 빈칸 |
 
 [프로필](https://www.freelancer.com/u/hibi89) · [IL LABS 구매 화면](https://il-labs.pages.dev/#fixed) · [영문 구매 화면](https://il-labs.pages.dev/en/#fixed)
 
