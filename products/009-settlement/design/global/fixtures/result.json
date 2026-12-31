@@ -1,0 +1,8 @@
+{
+  "run_id":"R1", "request_key":"december-synthetic-r1",
+  "status":"COMMITTED", "decision":"REVIEW_REQUIRED", "retry_allowed":false,
+  "keys":5, "matched":1, "review_required":4, "unidentified_rows":0,
+  "currency":"KRW", "orders_minor":124000, "payments_minor":98300,
+  "raw_difference_minor":-25700, "short_minor":3000, "over_minor":0,
+  "non_comparable_keys":3, "artifact_id":null
+}

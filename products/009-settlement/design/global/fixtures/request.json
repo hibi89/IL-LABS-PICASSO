@@ -1,0 +1,7 @@
+{
+  "action": "compare", "contract": "sales-pair/v1.0",
+  "workspace_id": "demo", "request_key": "december-synthetic-r1",
+  "profile": {"id":"demo-gross","revision":1},
+  "sources": {"orders":"demo-orders","payments":"demo-payments"},
+  "currency":"KRW", "period":{"from":"2026-12-01","until_exclusive":"2027-01-01","zone":"Asia/Seoul"}
+}

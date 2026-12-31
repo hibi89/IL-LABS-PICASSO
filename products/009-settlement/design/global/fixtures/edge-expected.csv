@@ -1,0 +1,8 @@
+order_id,order_count,payment_count,primary_code,delta_minor
+01,1,1,MATCH,0
+001,1,1,MATCH,0
+A,1,1,SHORT,-500
+B,1,1,OVER,500
+C,2,2,DUPLICATE,
+D,1,0,ORDER_ONLY,
+E,0,1,PAYMENT_ONLY,
