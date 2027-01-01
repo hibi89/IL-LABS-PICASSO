@@ -4,6 +4,12 @@
 
 [제품·채널 관리](channels/README.md) · [판매 상품과 샘플](channels/freelancer/catalog.md) · [입찰 문구](channels/freelancer/proposals.md) · [수요 조사](research/README.md) · [기존 실험 복구](archive/README.md)
 
+## 해커톤 · 다음 대회 시작
+
+[제작과 수상작 비교 절차](hackathons/README.md) · [홈즈 검토와 영상 인계](hackathons/PRODUCTION.md) · [결과 분석](hackathons/REVIEW.md)
+
+새 대회는 `python hackathons/round.py new 2027-example`에서 대회 ID를 바꿔 시작합니다. 직전 대회의 개선안을 확인하고 아이디어 선정 전과 영상 편집 전에 각각 검토합니다. 제출 전 예상을 보존하고 발표 후 같은 트랙의 수상작과 비교합니다.
+
 ## 구매팀의 하루 · 1차 개발 후보
 
 | 설계도 | 맡길 업무 | 검토자가 받을 결과 |

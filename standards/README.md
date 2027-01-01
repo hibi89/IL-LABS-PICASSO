@@ -1,5 +1,7 @@
 # IL LABS 제품 제작과 독립 인수
 
+[해커톤 운영 기준](../hackathons/README.md) · 다음 신규 대회부터 후보 검토와 시연 검수를 분리하고 발표 후 비교 결과를 다음 기획에 반영한다.
+
 [S0V1A 브랜드 기준](https://github.com/hibi89/IL-LABS-SOVIA/blob/main/docs/BRAND.md) · 소비아 제품은 `S0V1A`로 기록하고 로고에서 숫자 0과 1을 O와 I처럼 그린다. 기존 코드와 주소는 유지한다.
 
 [AI 직접 사용 개발 기준](agent-use.md) · AI가 호출할 업무, 사람에게 남길 결정, 중복·실패 복구와 검증 범위를 기록한다.
