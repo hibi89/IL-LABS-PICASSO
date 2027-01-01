@@ -41,11 +41,30 @@ class RoundTest(unittest.TestCase):
         self.assertIn("07-review", self.call("status"))
         self.call("freeze", False)
 
-    def test_history(self):
+    def checked(self):
         self.call("new")
         self.call("freeze", False)
         for note in sorted(self.folder.glob("*.md"))[:6]:
             note.write_text(note.read_text(encoding="utf-8").replace("[ ]", "[x]"), encoding="utf-8")
+
+    def test_legacy(self):
+        self.checked()
+        (self.folder / ".workflow").unlink()
+        for note in self.folder.glob("*.md"):
+            lines = note.read_text(encoding="utf-8").splitlines()
+            note.write_text("\n".join(x for x in lines if not x.endswith(" |")), encoding="utf-8")
+        self.call("freeze")
+
+    def test_history(self):
+        self.checked()
+        errors = self.call("freeze", False)
+        for key, field in [("03", "사용자 결정"), ("04", "기술 근거"), ("05", "도입 검토")]:
+            self.assertIn("missing: " + field, errors)
+            note = next(self.folder.glob(key + "-*.md"))
+            value = note.read_text(encoding="utf-8").replace(field + " |", field + " | synthetic")
+            note.write_text(value, encoding="utf-8")
+        with (self.folder / "01-rules.md").open("a", encoding="utf-8") as out:
+            out.write("\n- [source](https://example.com)\n")
         self.call("freeze")
         self.assertIn("001 matches", self.call("status"))
         with (self.folder / "02-ideas.md").open("a", encoding="utf-8") as out:

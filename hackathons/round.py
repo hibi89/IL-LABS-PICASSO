@@ -11,6 +11,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get("PICASSO_ROUNDS", HERE.parent / "private" / "hackathons"))
 FILES = sorted((HERE / "templates").glob("*.md"))
 PRE = FILES[:-1]
+FIELDS = {"03-holmes.md": "사용자 결정", "04-build.md": "기술 근거", "05-test.md": "도입 검토"}
 
 
 def digest(path):
@@ -26,11 +27,18 @@ def pending(path):
     if not path.is_file():
         return ["missing"]
     text = path.read_text(encoding="utf-8")
-    lines = [line for line in text.splitlines() if line.startswith("- [")]
+    lines = [line for line in text.splitlines() if re.match(r"^- \[[ xX]\] ", line)]
     template = (HERE / "templates" / path.name).read_text(encoding="utf-8")
     if len(lines) < template.count("- [ ] "):
         return ["missing checklist"]
-    return [line for line in lines if not line.lower().startswith("- [x] ")]
+    todo = [line for line in lines if not line.lower().startswith("- [x] ")]
+    field = FIELDS.get(path.name)
+    if field and (path.parent / ".workflow").is_file():
+        prefix = field + " |"
+        if not any(line.startswith(prefix) and line[len(prefix):].strip()
+                   for line in text.splitlines()):
+            todo.append("missing: " + field)
+    return todo
 
 
 def run(action, name):
@@ -43,6 +51,8 @@ def run(action, name):
         if folder.exists():
             raise SystemExit("Already exists. Existing notes preserved.")
         folder.mkdir(parents=True)
+        if action == "new":
+            (folder / ".workflow").write_text("1.1\n", encoding="utf-8")
         for source in FILES if action == "new" else FILES[-1:]:
             copy_once(source, folder / source.name)
         if not (ROOT / "pilot.md").exists():
@@ -54,7 +64,7 @@ def run(action, name):
     snapshots = folder / "snapshots"
     versions = sorted((int(p.name), p) for p in snapshots.glob("*") if p.name.isdigit())
     if action == "freeze":
-        todo = [p.name for p in PRE if pending(folder / p.name)]
+        todo = [f"{p.name} {item}" for p in PRE for item in pending(folder / p.name)]
         if todo:
             raise SystemExit("Check first: " + ", ".join(todo))
         number = versions[-1][0] + 1 if versions else 1
